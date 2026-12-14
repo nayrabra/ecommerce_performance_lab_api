@@ -1,0 +1,14 @@
+[
+  { "categoria": "Electronics", "precoMax": 3000, "limite": 20, "paginasMax": 4 },
+  { "categoria": "Computers", "precoMin": 500, "precoMax": 4000, "limite": 20, "paginasMax": 4 },
+  { "categoria": "Gaming", "limite": 20, "paginasMax": 5 },
+  { "categoria": "Audio", "precoMin": 1000, "limite": 20, "paginasMax": 4 },
+  { "categoria": "Books", "precoMax": 2500, "limite": 20, "paginasMax": 4 },
+  { "categoria": "Kitchen", "precoMin": 200, "precoMax": 5000, "limite": 20, "paginasMax": 5 },
+  { "categoria": "Fashion", "limite": 20, "paginasMax": 5 },
+  { "categoria": "Sports", "precoMin": 100, "precoMax": 3500, "limite": 20, "paginasMax": 4 },
+  { "categoria": "Home", "limite": 20, "paginasMax": 5 },
+  { "categoria": "Smartphones", "precoMin": 300, "limite": 20, "paginasMax": 4 },
+  { "categoria": "Electronics 2", "limite": 20, "paginasMax": 5 },
+  { "categoria": "Gaming 3", "precoMax": 2000, "limite": 20, "paginasMax": 2 }
+]

@@ -1,0 +1,92 @@
+# Relatório por endpoint — smoke
+
+Gerado por `test/k6/scripts/relatorio-slo.mjs` a partir de `metricas-brutas.json.gz` (amostras da fase de carga; o setup fica de fora).
+
+- Execução: 2026-12-14T00:26:49+0000 → 2026-12-14T00:27:22+0000 · k6 v1.8.3 (commit/58bbfd8e48, go1.26.11, linux/amd64) · código de saída do k6: **0**
+- Janela com tráfego: 31 s · requisições: **42** (+6 no setup) · vazão média: **1,3 req/s**
+- Iterações: 2 · VUs ativos (máx.): 1 · VUs alocados (máx.): 1 · dropped_iterations: **0**
+
+## SLO por endpoint (média ≤ 400 ms · erros da aplicação ≤ 1%)
+
+| Endpoint | Rota | Req. | Média (ms) | p95 (ms) | Máx (ms) | Erros aplicação | Erros script | Falhas transporte | SLO média | SLO erros |
+|---|---|---:|---:|---:|---:|---:|---:|---:|:---:|:---:|
+| `auth_login` | POST /auth/login | 2 | 19,6 | 20,0 | 20,0 | 0,00% (0) | 0,00% (0) | 0,00% (0) | ✅ ok | ✅ ok |
+| `auth_me` | GET /auth/me | 2 | 1,8 | 2,3 | 2,4 | 0,00% (0) | 0,00% (0) | 0,00% (0) | ✅ ok | ✅ ok |
+| `auth_register` | POST /auth/register | 2 | 19,3 | 20,1 | 20,2 | 0,00% (0) | 0,00% (0) | 0,00% (0) | ✅ ok | ✅ ok |
+| `cart_add_item` | POST /cart/items | 4 | 2,4 | 2,8 | 2,9 | 0,00% (0) | 0,00% (0) | 0,00% (0) | ✅ ok | ✅ ok |
+| `cart_clear` | DELETE /cart | 2 | 1,2 | 1,3 | 1,3 | 0,00% (0) | 0,00% (0) | 0,00% (0) | ✅ ok | ✅ ok |
+| `cart_get` | GET /cart | 4 | 1,4 | 1,6 | 1,6 | 0,00% (0) | 0,00% (0) | 0,00% (0) | ✅ ok | ✅ ok |
+| `categories_list` | GET /categories | 2 | 1,2 | 1,4 | 1,4 | 0,00% (0) | 0,00% (0) | 0,00% (0) | ✅ ok | ✅ ok |
+| `orders_create` | POST /orders | 2 | 52,4 | 52,7 | 52,7 | 0,00% (0) | 0,00% (0) | 0,00% (0) | ✅ ok | ✅ ok |
+| `orders_get` | GET /orders/{id} | 2 | 1,6 | 1,7 | 1,7 | 0,00% (0) | 0,00% (0) | 0,00% (0) | ✅ ok | ✅ ok |
+| `orders_list` | GET /orders | 2 | 52,3 | 52,7 | 52,8 | 0,00% (0) | 0,00% (0) | 0,00% (0) | ✅ ok | ✅ ok |
+| `products_get` | GET /products/{id} | 4 | 1,6 | 2,6 | 2,7 | 0,00% (0) | 0,00% (0) | 0,00% (0) | ✅ ok | ✅ ok |
+| `products_list` | GET /products | 4 | 52,9 | 55,1 | 55,6 | 0,00% (0) | 0,00% (0) | 0,00% (0) | ✅ ok | ✅ ok |
+| `products_stock` | GET /products/{id}/stock | 4 | 1,3 | 1,6 | 1,6 | 0,00% (0) | 0,00% (0) | 0,00% (0) | ✅ ok | ✅ ok |
+| `search_products` | GET /search/products | 4 | 53,9 | 54,9 | 55,0 | 0,00% (0) | 0,00% (0) | 0,00% (0) | ✅ ok | ✅ ok |
+| `users_me` | GET /users/me | 2 | 1,8 | 2,1 | 2,1 | 0,00% (0) | 0,00% (0) | 0,00% (0) | ✅ ok | ✅ ok |
+
+**Nenhum endpoint violou o SLO nesta execução.**
+
+## Status HTTP por endpoint
+
+| Endpoint | 200 | 201 | 204 |
+|---|---:|---:|---:|
+| `auth_login` | 2 | 0 | 0 |
+| `auth_me` | 2 | 0 | 0 |
+| `auth_register` | 0 | 2 | 0 |
+| `cart_add_item` | 0 | 4 | 0 |
+| `cart_clear` | 0 | 0 | 2 |
+| `cart_get` | 4 | 0 | 0 |
+| `categories_list` | 2 | 0 | 0 |
+| `orders_create` | 0 | 2 | 0 |
+| `orders_get` | 2 | 0 | 0 |
+| `orders_list` | 2 | 0 | 0 |
+| `products_get` | 4 | 0 | 0 |
+| `products_list` | 4 | 0 | 0 |
+| `products_stock` | 4 | 0 | 0 |
+| `search_products` | 4 | 0 | 0 |
+| `users_me` | 2 | 0 | 0 |
+
+## Jornadas (tempo de espera = soma dos tempos de resposta, sem think time)
+
+| Jornada | Resultado | Execuções | Média (ms) | p95 (ms) |
+|---|---|---:|---:|---:|
+| abandono_carrinho | sucesso | 2 | 56,8 | 56,9 |
+| cadastro | sucesso | 2 | 42,4 | 44,5 |
+| compra | sucesso | 2 | 165,9 | 165,9 |
+| navegacao | sucesso | 2 | 113,3 | 116,0 |
+
+## Métricas de negócio
+
+- `usuarios_cadastrados`: 2
+- `pedidos_criados`: 2
+- `itens_adicionados_carrinho`: 4
+- `reuso_token_jwt`: 20
+- `compras_evitadas_por_estoque`: 0
+- `valor_pedido`: 2 pedidos, média R$ 4017,48
+
+## Conferência com o resumo do k6 (resumo.json)
+
+No `--summary-export`, cada threshold vale `true` quando foi **violado** e `false` quando foi atendido.
+
+| Endpoint | avg k6 (ms) | threshold avg violado? | rate erros_aplicacao k6 | threshold rate violado? |
+|---|---:|:---:|---:|:---:|
+| `auth_login` | 19,6 | não | 0,00% | não |
+| `auth_me` | 1,8 | não | 0,00% | não |
+| `auth_register` | 19,3 | não | 0,00% | não |
+| `cart_add_item` | 2,4 | não | 0,00% | não |
+| `cart_clear` | 1,2 | não | 0,00% | não |
+| `cart_get` | 1,4 | não | 0,00% | não |
+| `categories_list` | 1,2 | não | 0,00% | não |
+| `orders_create` | 52,4 | não | 0,00% | não |
+| `orders_get` | 1,6 | não | 0,00% | não |
+| `orders_list` | 52,3 | não | 0,00% | não |
+| `products_get` | 1,6 | não | 0,00% | não |
+| `products_list` | 52,9 | não | 0,00% | não |
+| `products_stock` | 1,3 | não | 0,00% | não |
+| `search_products` | 53,9 | não | 0,00% | não |
+| `users_me` | 1,8 | não | 0,00% | não |
+- `erros_script`: 0,00% · threshold violado? não
+- `falhas_transporte`: 0,00% · threshold violado? não
+- `checks`: 100,00% · threshold violado? não

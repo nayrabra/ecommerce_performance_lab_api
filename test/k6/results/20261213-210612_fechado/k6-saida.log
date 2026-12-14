@@ -1,0 +1,1136 @@
+
+         /\      Grafana   /‾‾/  
+    /\  /  \     |\  __   /  /   
+   /  \/    \    | |/ /  /   ‾‾\ 
+  /          \   |   (  |  (‾)  |
+ / __________ \  |_|\_\  \_____/ 
+
+
+     execution: local
+        script: tests/carga-modelo-fechado.test.js
+ web dashboard: http://127.0.0.1:5665
+        output: json (results/20261213-210612_fechado/metricas-brutas.json.gz)
+
+     scenarios: (100.00%) 1 scenario, 150 max VUs, 5m0s max duration (incl. graceful stop):
+              * modelo_fechado: Up to 150 looping VUs for 4m30s over 3 stages (gracefulRampDown: 30s, exec: modeloFechado, gracefulStop: 30s)
+
+
+Run              [ 100% ] setup()
+modelo_fechado   [   0% ]
+
+Run              [ 100% ] setup()
+modelo_fechado   [   0% ]
+
+Run              [ 100% ] setup()
+modelo_fechado   [   0% ]
+
+Run              [ 100% ] setup()
+modelo_fechado   [   0% ]
+
+Run              [ 100% ] setup()
+modelo_fechado   [   0% ]
+
+Run              [ 100% ] setup()
+modelo_fechado   [   0% ]
+
+Run              [ 100% ] setup()
+modelo_fechado   [   0% ]
+
+running (0m07.7s), 000/150 VUs, 0 complete and 0 interrupted iterations
+modelo_fechado   [   0% ] 000/150 VUs  0m00.3s/4m30.0s
+
+running (0m08.7s), 003/150 VUs, 0 complete and 0 interrupted iterations
+modelo_fechado   [   0% ] 003/150 VUs  0m01.3s/4m30.0s
+
+running (0m09.7s), 005/150 VUs, 0 complete and 0 interrupted iterations
+modelo_fechado   [   1% ] 005/150 VUs  0m02.3s/4m30.0s
+
+running (0m10.7s), 008/150 VUs, 0 complete and 0 interrupted iterations
+modelo_fechado   [   1% ] 008/150 VUs  0m03.3s/4m30.0s
+
+running (0m11.7s), 010/150 VUs, 0 complete and 0 interrupted iterations
+modelo_fechado   [   2% ] 010/150 VUs  0m04.3s/4m30.0s
+
+running (0m12.7s), 013/150 VUs, 1 complete and 0 interrupted iterations
+modelo_fechado   [   2% ] 013/150 VUs  0m05.3s/4m30.0s
+
+running (0m13.7s), 015/150 VUs, 1 complete and 0 interrupted iterations
+modelo_fechado   [   2% ] 015/150 VUs  0m06.3s/4m30.0s
+
+running (0m14.7s), 018/150 VUs, 1 complete and 0 interrupted iterations
+modelo_fechado   [   3% ] 018/150 VUs  0m07.3s/4m30.0s
+
+running (0m15.7s), 020/150 VUs, 2 complete and 0 interrupted iterations
+modelo_fechado   [   3% ] 020/150 VUs  0m08.3s/4m30.0s
+
+running (0m16.7s), 023/150 VUs, 5 complete and 0 interrupted iterations
+modelo_fechado   [   3% ] 023/150 VUs  0m09.3s/4m30.0s
+
+running (0m17.7s), 025/150 VUs, 5 complete and 0 interrupted iterations
+modelo_fechado   [   4% ] 025/150 VUs  0m10.3s/4m30.0s
+
+running (0m18.7s), 028/150 VUs, 6 complete and 0 interrupted iterations
+modelo_fechado   [   4% ] 028/150 VUs  0m11.3s/4m30.0s
+
+running (0m19.7s), 030/150 VUs, 7 complete and 0 interrupted iterations
+modelo_fechado   [   5% ] 030/150 VUs  0m12.3s/4m30.0s
+
+running (0m20.7s), 033/150 VUs, 9 complete and 0 interrupted iterations
+modelo_fechado   [   5% ] 033/150 VUs  0m13.3s/4m30.0s
+
+running (0m21.7s), 035/150 VUs, 12 complete and 0 interrupted iterations
+modelo_fechado   [   5% ] 035/150 VUs  0m14.3s/4m30.0s
+
+running (0m22.7s), 038/150 VUs, 15 complete and 0 interrupted iterations
+modelo_fechado   [   6% ] 038/150 VUs  0m15.3s/4m30.0s
+
+running (0m23.7s), 040/150 VUs, 20 complete and 0 interrupted iterations
+modelo_fechado   [   6% ] 040/150 VUs  0m16.3s/4m30.0s
+
+running (0m24.7s), 043/150 VUs, 22 complete and 0 interrupted iterations
+modelo_fechado   [   6% ] 043/150 VUs  0m17.3s/4m30.0s
+
+running (0m25.7s), 045/150 VUs, 27 complete and 0 interrupted iterations
+modelo_fechado   [   7% ] 045/150 VUs  0m18.3s/4m30.0s
+
+running (0m26.7s), 048/150 VUs, 31 complete and 0 interrupted iterations
+modelo_fechado   [   7% ] 048/150 VUs  0m19.3s/4m30.0s
+
+running (0m27.7s), 050/150 VUs, 37 complete and 0 interrupted iterations
+modelo_fechado   [   8% ] 050/150 VUs  0m20.3s/4m30.0s
+
+running (0m28.7s), 053/150 VUs, 43 complete and 0 interrupted iterations
+modelo_fechado   [   8% ] 053/150 VUs  0m21.3s/4m30.0s
+
+running (0m29.7s), 055/150 VUs, 46 complete and 0 interrupted iterations
+modelo_fechado   [   8% ] 055/150 VUs  0m22.3s/4m30.0s
+
+running (0m30.7s), 058/150 VUs, 53 complete and 0 interrupted iterations
+modelo_fechado   [   9% ] 058/150 VUs  0m23.3s/4m30.0s
+
+running (0m31.7s), 060/150 VUs, 57 complete and 0 interrupted iterations
+modelo_fechado   [   9% ] 060/150 VUs  0m24.3s/4m30.0s
+
+running (0m32.7s), 063/150 VUs, 61 complete and 0 interrupted iterations
+modelo_fechado   [   9% ] 063/150 VUs  0m25.3s/4m30.0s
+
+running (0m33.7s), 065/150 VUs, 68 complete and 0 interrupted iterations
+modelo_fechado   [  10% ] 065/150 VUs  0m26.3s/4m30.0s
+
+running (0m34.7s), 068/150 VUs, 74 complete and 0 interrupted iterations
+modelo_fechado   [  10% ] 068/150 VUs  0m27.3s/4m30.0s
+
+running (0m35.7s), 070/150 VUs, 84 complete and 0 interrupted iterations
+modelo_fechado   [  10% ] 070/150 VUs  0m28.3s/4m30.0s
+
+running (0m36.7s), 073/150 VUs, 90 complete and 0 interrupted iterations
+modelo_fechado   [  11% ] 073/150 VUs  0m29.3s/4m30.0s
+
+running (0m37.7s), 075/150 VUs, 90 complete and 0 interrupted iterations
+modelo_fechado   [  11% ] 075/150 VUs  0m30.3s/4m30.0s
+
+running (0m38.7s), 078/150 VUs, 98 complete and 0 interrupted iterations
+modelo_fechado   [  12% ] 078/150 VUs  0m31.3s/4m30.0s
+
+running (0m39.7s), 080/150 VUs, 108 complete and 0 interrupted iterations
+modelo_fechado   [  12% ] 080/150 VUs  0m32.3s/4m30.0s
+
+running (0m40.7s), 083/150 VUs, 118 complete and 0 interrupted iterations
+modelo_fechado   [  12% ] 083/150 VUs  0m33.3s/4m30.0s
+
+running (0m41.7s), 085/150 VUs, 127 complete and 0 interrupted iterations
+modelo_fechado   [  13% ] 085/150 VUs  0m34.3s/4m30.0s
+
+running (0m42.7s), 088/150 VUs, 138 complete and 0 interrupted iterations
+modelo_fechado   [  13% ] 088/150 VUs  0m35.3s/4m30.0s
+
+running (0m43.7s), 090/150 VUs, 143 complete and 0 interrupted iterations
+modelo_fechado   [  13% ] 090/150 VUs  0m36.3s/4m30.0s
+
+running (0m44.7s), 093/150 VUs, 151 complete and 0 interrupted iterations
+modelo_fechado   [  14% ] 093/150 VUs  0m37.3s/4m30.0s
+
+running (0m45.7s), 095/150 VUs, 160 complete and 0 interrupted iterations
+modelo_fechado   [  14% ] 095/150 VUs  0m38.3s/4m30.0s
+
+running (0m46.7s), 098/150 VUs, 175 complete and 0 interrupted iterations
+modelo_fechado   [  15% ] 098/150 VUs  0m39.3s/4m30.0s
+
+running (0m47.7s), 100/150 VUs, 185 complete and 0 interrupted iterations
+modelo_fechado   [  15% ] 100/150 VUs  0m40.3s/4m30.0s
+
+running (0m48.7s), 103/150 VUs, 193 complete and 0 interrupted iterations
+modelo_fechado   [  15% ] 103/150 VUs  0m41.3s/4m30.0s
+
+running (0m49.7s), 105/150 VUs, 206 complete and 0 interrupted iterations
+modelo_fechado   [  16% ] 105/150 VUs  0m42.3s/4m30.0s
+
+running (0m50.7s), 108/150 VUs, 217 complete and 0 interrupted iterations
+modelo_fechado   [  16% ] 108/150 VUs  0m43.3s/4m30.0s
+
+running (0m51.7s), 110/150 VUs, 224 complete and 0 interrupted iterations
+modelo_fechado   [  16% ] 110/150 VUs  0m44.3s/4m30.0s
+
+running (0m52.7s), 113/150 VUs, 230 complete and 0 interrupted iterations
+modelo_fechado   [  17% ] 113/150 VUs  0m45.3s/4m30.0s
+
+running (0m53.7s), 115/150 VUs, 242 complete and 0 interrupted iterations
+modelo_fechado   [  17% ] 115/150 VUs  0m46.3s/4m30.0s
+
+running (0m54.7s), 118/150 VUs, 261 complete and 0 interrupted iterations
+modelo_fechado   [  18% ] 118/150 VUs  0m47.3s/4m30.0s
+
+running (0m55.7s), 120/150 VUs, 267 complete and 0 interrupted iterations
+modelo_fechado   [  18% ] 120/150 VUs  0m48.3s/4m30.0s
+
+running (0m56.7s), 123/150 VUs, 278 complete and 0 interrupted iterations
+modelo_fechado   [  18% ] 123/150 VUs  0m49.3s/4m30.0s
+
+running (0m57.7s), 125/150 VUs, 286 complete and 0 interrupted iterations
+modelo_fechado   [  19% ] 125/150 VUs  0m50.3s/4m30.0s
+
+running (0m58.7s), 128/150 VUs, 302 complete and 0 interrupted iterations
+modelo_fechado   [  19% ] 128/150 VUs  0m51.3s/4m30.0s
+
+running (0m59.7s), 130/150 VUs, 312 complete and 0 interrupted iterations
+modelo_fechado   [  19% ] 130/150 VUs  0m52.3s/4m30.0s
+
+running (1m00.7s), 133/150 VUs, 317 complete and 0 interrupted iterations
+modelo_fechado   [  20% ] 133/150 VUs  0m53.3s/4m30.0s
+
+running (1m01.7s), 135/150 VUs, 335 complete and 0 interrupted iterations
+modelo_fechado   [  20% ] 135/150 VUs  0m54.3s/4m30.0s
+
+running (1m02.7s), 138/150 VUs, 348 complete and 0 interrupted iterations
+modelo_fechado   [  20% ] 138/150 VUs  0m55.3s/4m30.0s
+
+running (1m03.7s), 140/150 VUs, 357 complete and 0 interrupted iterations
+modelo_fechado   [  21% ] 140/150 VUs  0m56.3s/4m30.0s
+
+running (1m04.7s), 143/150 VUs, 365 complete and 0 interrupted iterations
+modelo_fechado   [  21% ] 143/150 VUs  0m57.3s/4m30.0s
+
+running (1m05.7s), 145/150 VUs, 379 complete and 0 interrupted iterations
+modelo_fechado   [  22% ] 145/150 VUs  0m58.3s/4m30.0s
+
+running (1m06.7s), 148/150 VUs, 387 complete and 0 interrupted iterations
+modelo_fechado   [  22% ] 148/150 VUs  0m59.3s/4m30.0s
+
+running (1m07.7s), 150/150 VUs, 405 complete and 0 interrupted iterations
+modelo_fechado   [  22% ] 150/150 VUs  1m00.3s/4m30.0s
+
+running (1m08.7s), 150/150 VUs, 419 complete and 0 interrupted iterations
+modelo_fechado   [  23% ] 150/150 VUs  1m01.3s/4m30.0s
+
+running (1m09.7s), 150/150 VUs, 434 complete and 0 interrupted iterations
+modelo_fechado   [  23% ] 150/150 VUs  1m02.3s/4m30.0s
+
+running (1m10.7s), 150/150 VUs, 448 complete and 0 interrupted iterations
+modelo_fechado   [  23% ] 150/150 VUs  1m03.3s/4m30.0s
+
+running (1m11.7s), 150/150 VUs, 455 complete and 0 interrupted iterations
+modelo_fechado   [  24% ] 150/150 VUs  1m04.3s/4m30.0s
+
+running (1m12.7s), 150/150 VUs, 467 complete and 0 interrupted iterations
+modelo_fechado   [  24% ] 150/150 VUs  1m05.3s/4m30.0s
+
+running (1m13.7s), 150/150 VUs, 486 complete and 0 interrupted iterations
+modelo_fechado   [  25% ] 150/150 VUs  1m06.3s/4m30.0s
+
+running (1m14.7s), 150/150 VUs, 498 complete and 0 interrupted iterations
+modelo_fechado   [  25% ] 150/150 VUs  1m07.3s/4m30.0s
+
+running (1m15.7s), 150/150 VUs, 514 complete and 0 interrupted iterations
+modelo_fechado   [  25% ] 150/150 VUs  1m08.3s/4m30.0s
+
+running (1m16.7s), 150/150 VUs, 526 complete and 0 interrupted iterations
+modelo_fechado   [  26% ] 150/150 VUs  1m09.3s/4m30.0s
+
+running (1m17.7s), 150/150 VUs, 541 complete and 0 interrupted iterations
+modelo_fechado   [  26% ] 150/150 VUs  1m10.3s/4m30.0s
+
+running (1m18.7s), 150/150 VUs, 559 complete and 0 interrupted iterations
+modelo_fechado   [  26% ] 150/150 VUs  1m11.3s/4m30.0s
+
+running (1m19.7s), 150/150 VUs, 569 complete and 0 interrupted iterations
+modelo_fechado   [  27% ] 150/150 VUs  1m12.3s/4m30.0s
+
+running (1m20.7s), 150/150 VUs, 581 complete and 0 interrupted iterations
+modelo_fechado   [  27% ] 150/150 VUs  1m13.3s/4m30.0s
+
+running (1m21.7s), 150/150 VUs, 595 complete and 0 interrupted iterations
+modelo_fechado   [  28% ] 150/150 VUs  1m14.3s/4m30.0s
+
+running (1m22.7s), 150/150 VUs, 607 complete and 0 interrupted iterations
+modelo_fechado   [  28% ] 150/150 VUs  1m15.3s/4m30.0s
+
+running (1m23.7s), 150/150 VUs, 616 complete and 0 interrupted iterations
+modelo_fechado   [  28% ] 150/150 VUs  1m16.3s/4m30.0s
+
+running (1m24.7s), 150/150 VUs, 627 complete and 0 interrupted iterations
+modelo_fechado   [  29% ] 150/150 VUs  1m17.3s/4m30.0s
+
+running (1m25.7s), 150/150 VUs, 645 complete and 0 interrupted iterations
+modelo_fechado   [  29% ] 150/150 VUs  1m18.3s/4m30.0s
+
+running (1m26.7s), 150/150 VUs, 657 complete and 0 interrupted iterations
+modelo_fechado   [  29% ] 150/150 VUs  1m19.3s/4m30.0s
+
+running (1m27.7s), 150/150 VUs, 670 complete and 0 interrupted iterations
+modelo_fechado   [  30% ] 150/150 VUs  1m20.3s/4m30.0s
+
+running (1m28.7s), 150/150 VUs, 688 complete and 0 interrupted iterations
+modelo_fechado   [  30% ] 150/150 VUs  1m21.3s/4m30.0s
+
+running (1m29.7s), 150/150 VUs, 705 complete and 0 interrupted iterations
+modelo_fechado   [  30% ] 150/150 VUs  1m22.3s/4m30.0s
+
+running (1m30.7s), 150/150 VUs, 723 complete and 0 interrupted iterations
+modelo_fechado   [  31% ] 150/150 VUs  1m23.3s/4m30.0s
+
+running (1m31.7s), 150/150 VUs, 736 complete and 0 interrupted iterations
+modelo_fechado   [  31% ] 150/150 VUs  1m24.3s/4m30.0s
+
+running (1m32.7s), 150/150 VUs, 744 complete and 0 interrupted iterations
+modelo_fechado   [  32% ] 150/150 VUs  1m25.3s/4m30.0s
+
+running (1m33.7s), 150/150 VUs, 758 complete and 0 interrupted iterations
+modelo_fechado   [  32% ] 150/150 VUs  1m26.3s/4m30.0s
+
+running (1m34.7s), 150/150 VUs, 769 complete and 0 interrupted iterations
+modelo_fechado   [  32% ] 150/150 VUs  1m27.3s/4m30.0s
+
+running (1m35.7s), 150/150 VUs, 784 complete and 0 interrupted iterations
+modelo_fechado   [  33% ] 150/150 VUs  1m28.3s/4m30.0s
+
+running (1m36.7s), 150/150 VUs, 798 complete and 0 interrupted iterations
+modelo_fechado   [  33% ] 150/150 VUs  1m29.3s/4m30.0s
+
+running (1m37.7s), 150/150 VUs, 815 complete and 0 interrupted iterations
+modelo_fechado   [  33% ] 150/150 VUs  1m30.3s/4m30.0s
+
+running (1m38.7s), 150/150 VUs, 828 complete and 0 interrupted iterations
+modelo_fechado   [  34% ] 150/150 VUs  1m31.3s/4m30.0s
+
+running (1m39.7s), 150/150 VUs, 839 complete and 0 interrupted iterations
+modelo_fechado   [  34% ] 150/150 VUs  1m32.3s/4m30.0s
+
+running (1m40.7s), 150/150 VUs, 854 complete and 0 interrupted iterations
+modelo_fechado   [  35% ] 150/150 VUs  1m33.3s/4m30.0s
+
+running (1m41.7s), 150/150 VUs, 865 complete and 0 interrupted iterations
+modelo_fechado   [  35% ] 150/150 VUs  1m34.3s/4m30.0s
+
+running (1m42.7s), 150/150 VUs, 882 complete and 0 interrupted iterations
+modelo_fechado   [  35% ] 150/150 VUs  1m35.3s/4m30.0s
+
+running (1m43.7s), 150/150 VUs, 894 complete and 0 interrupted iterations
+modelo_fechado   [  36% ] 150/150 VUs  1m36.3s/4m30.0s
+
+running (1m44.7s), 150/150 VUs, 910 complete and 0 interrupted iterations
+modelo_fechado   [  36% ] 150/150 VUs  1m37.3s/4m30.0s
+
+running (1m45.7s), 150/150 VUs, 921 complete and 0 interrupted iterations
+modelo_fechado   [  36% ] 150/150 VUs  1m38.3s/4m30.0s
+
+running (1m46.7s), 150/150 VUs, 933 complete and 0 interrupted iterations
+modelo_fechado   [  37% ] 150/150 VUs  1m39.3s/4m30.0s
+
+running (1m47.7s), 150/150 VUs, 951 complete and 0 interrupted iterations
+modelo_fechado   [  37% ] 150/150 VUs  1m40.3s/4m30.0s
+
+running (1m48.7s), 150/150 VUs, 962 complete and 0 interrupted iterations
+modelo_fechado   [  38% ] 150/150 VUs  1m41.3s/4m30.0s
+
+running (1m49.7s), 150/150 VUs, 977 complete and 0 interrupted iterations
+modelo_fechado   [  38% ] 150/150 VUs  1m42.3s/4m30.0s
+
+running (1m50.7s), 150/150 VUs, 992 complete and 0 interrupted iterations
+modelo_fechado   [  38% ] 150/150 VUs  1m43.3s/4m30.0s
+
+running (1m51.7s), 150/150 VUs, 1005 complete and 0 interrupted iterations
+modelo_fechado   [  39% ] 150/150 VUs  1m44.3s/4m30.0s
+
+running (1m52.7s), 150/150 VUs, 1021 complete and 0 interrupted iterations
+modelo_fechado   [  39% ] 150/150 VUs  1m45.3s/4m30.0s
+
+running (1m53.7s), 150/150 VUs, 1032 complete and 0 interrupted iterations
+modelo_fechado   [  39% ] 150/150 VUs  1m46.3s/4m30.0s
+
+running (1m54.7s), 150/150 VUs, 1042 complete and 0 interrupted iterations
+modelo_fechado   [  40% ] 150/150 VUs  1m47.3s/4m30.0s
+
+running (1m55.7s), 150/150 VUs, 1056 complete and 0 interrupted iterations
+modelo_fechado   [  40% ] 150/150 VUs  1m48.3s/4m30.0s
+
+running (1m56.7s), 150/150 VUs, 1073 complete and 0 interrupted iterations
+modelo_fechado   [  40% ] 150/150 VUs  1m49.3s/4m30.0s
+
+running (1m57.7s), 150/150 VUs, 1082 complete and 0 interrupted iterations
+modelo_fechado   [  41% ] 150/150 VUs  1m50.3s/4m30.0s
+
+running (1m58.7s), 150/150 VUs, 1099 complete and 0 interrupted iterations
+modelo_fechado   [  41% ] 150/150 VUs  1m51.3s/4m30.0s
+
+running (1m59.7s), 150/150 VUs, 1115 complete and 0 interrupted iterations
+modelo_fechado   [  42% ] 150/150 VUs  1m52.3s/4m30.0s
+
+running (2m00.7s), 150/150 VUs, 1136 complete and 0 interrupted iterations
+modelo_fechado   [  42% ] 150/150 VUs  1m53.3s/4m30.0s
+
+running (2m01.7s), 150/150 VUs, 1149 complete and 0 interrupted iterations
+modelo_fechado   [  42% ] 150/150 VUs  1m54.3s/4m30.0s
+
+running (2m02.7s), 150/150 VUs, 1159 complete and 0 interrupted iterations
+modelo_fechado   [  43% ] 150/150 VUs  1m55.3s/4m30.0s
+
+running (2m03.7s), 150/150 VUs, 1173 complete and 0 interrupted iterations
+modelo_fechado   [  43% ] 150/150 VUs  1m56.3s/4m30.0s
+
+running (2m04.7s), 150/150 VUs, 1189 complete and 0 interrupted iterations
+modelo_fechado   [  43% ] 150/150 VUs  1m57.3s/4m30.0s
+
+running (2m05.7s), 150/150 VUs, 1207 complete and 0 interrupted iterations
+modelo_fechado   [  44% ] 150/150 VUs  1m58.3s/4m30.0s
+
+running (2m06.7s), 150/150 VUs, 1217 complete and 0 interrupted iterations
+modelo_fechado   [  44% ] 150/150 VUs  1m59.3s/4m30.0s
+
+running (2m07.7s), 150/150 VUs, 1230 complete and 0 interrupted iterations
+modelo_fechado   [  45% ] 150/150 VUs  2m00.3s/4m30.0s
+
+running (2m08.7s), 150/150 VUs, 1237 complete and 0 interrupted iterations
+modelo_fechado   [  45% ] 150/150 VUs  2m01.3s/4m30.0s
+
+running (2m09.7s), 150/150 VUs, 1250 complete and 0 interrupted iterations
+modelo_fechado   [  45% ] 150/150 VUs  2m02.3s/4m30.0s
+
+running (2m10.7s), 150/150 VUs, 1263 complete and 0 interrupted iterations
+modelo_fechado   [  46% ] 150/150 VUs  2m03.3s/4m30.0s
+
+running (2m11.7s), 150/150 VUs, 1279 complete and 0 interrupted iterations
+modelo_fechado   [  46% ] 150/150 VUs  2m04.3s/4m30.0s
+
+running (2m12.7s), 150/150 VUs, 1291 complete and 0 interrupted iterations
+modelo_fechado   [  46% ] 150/150 VUs  2m05.3s/4m30.0s
+
+running (2m13.7s), 150/150 VUs, 1306 complete and 0 interrupted iterations
+modelo_fechado   [  47% ] 150/150 VUs  2m06.3s/4m30.0s
+
+running (2m14.7s), 150/150 VUs, 1325 complete and 0 interrupted iterations
+modelo_fechado   [  47% ] 150/150 VUs  2m07.3s/4m30.0s
+
+running (2m15.7s), 150/150 VUs, 1346 complete and 0 interrupted iterations
+modelo_fechado   [  48% ] 150/150 VUs  2m08.3s/4m30.0s
+
+running (2m16.7s), 150/150 VUs, 1355 complete and 0 interrupted iterations
+modelo_fechado   [  48% ] 150/150 VUs  2m09.3s/4m30.0s
+
+running (2m17.7s), 150/150 VUs, 1367 complete and 0 interrupted iterations
+modelo_fechado   [  48% ] 150/150 VUs  2m10.3s/4m30.0s
+
+running (2m18.7s), 150/150 VUs, 1380 complete and 0 interrupted iterations
+modelo_fechado   [  49% ] 150/150 VUs  2m11.3s/4m30.0s
+
+running (2m19.7s), 150/150 VUs, 1394 complete and 0 interrupted iterations
+modelo_fechado   [  49% ] 150/150 VUs  2m12.3s/4m30.0s
+
+running (2m20.7s), 150/150 VUs, 1410 complete and 0 interrupted iterations
+modelo_fechado   [  49% ] 150/150 VUs  2m13.3s/4m30.0s
+
+running (2m21.7s), 150/150 VUs, 1423 complete and 0 interrupted iterations
+modelo_fechado   [  50% ] 150/150 VUs  2m14.3s/4m30.0s
+
+running (2m22.7s), 150/150 VUs, 1436 complete and 0 interrupted iterations
+modelo_fechado   [  50% ] 150/150 VUs  2m15.3s/4m30.0s
+
+running (2m23.7s), 150/150 VUs, 1450 complete and 0 interrupted iterations
+modelo_fechado   [  50% ] 150/150 VUs  2m16.3s/4m30.0s
+
+running (2m24.7s), 150/150 VUs, 1468 complete and 0 interrupted iterations
+modelo_fechado   [  51% ] 150/150 VUs  2m17.3s/4m30.0s
+
+running (2m25.7s), 150/150 VUs, 1476 complete and 0 interrupted iterations
+modelo_fechado   [  51% ] 150/150 VUs  2m18.3s/4m30.0s
+
+running (2m26.7s), 150/150 VUs, 1488 complete and 0 interrupted iterations
+modelo_fechado   [  52% ] 150/150 VUs  2m19.3s/4m30.0s
+
+running (2m27.7s), 150/150 VUs, 1506 complete and 0 interrupted iterations
+modelo_fechado   [  52% ] 150/150 VUs  2m20.3s/4m30.0s
+
+running (2m28.7s), 150/150 VUs, 1521 complete and 0 interrupted iterations
+modelo_fechado   [  52% ] 150/150 VUs  2m21.3s/4m30.0s
+
+running (2m29.7s), 150/150 VUs, 1532 complete and 0 interrupted iterations
+modelo_fechado   [  53% ] 150/150 VUs  2m22.3s/4m30.0s
+
+running (2m30.7s), 150/150 VUs, 1546 complete and 0 interrupted iterations
+modelo_fechado   [  53% ] 150/150 VUs  2m23.3s/4m30.0s
+
+running (2m31.7s), 150/150 VUs, 1557 complete and 0 interrupted iterations
+modelo_fechado   [  53% ] 150/150 VUs  2m24.3s/4m30.0s
+
+running (2m32.7s), 150/150 VUs, 1569 complete and 0 interrupted iterations
+modelo_fechado   [  54% ] 150/150 VUs  2m25.3s/4m30.0s
+
+running (2m33.7s), 150/150 VUs, 1589 complete and 0 interrupted iterations
+modelo_fechado   [  54% ] 150/150 VUs  2m26.3s/4m30.0s
+
+running (2m34.7s), 150/150 VUs, 1602 complete and 0 interrupted iterations
+modelo_fechado   [  55% ] 150/150 VUs  2m27.3s/4m30.0s
+
+running (2m35.7s), 150/150 VUs, 1618 complete and 0 interrupted iterations
+modelo_fechado   [  55% ] 150/150 VUs  2m28.3s/4m30.0s
+
+running (2m36.7s), 150/150 VUs, 1630 complete and 0 interrupted iterations
+modelo_fechado   [  55% ] 150/150 VUs  2m29.3s/4m30.0s
+
+running (2m37.7s), 150/150 VUs, 1638 complete and 0 interrupted iterations
+modelo_fechado   [  56% ] 150/150 VUs  2m30.3s/4m30.0s
+
+running (2m38.7s), 150/150 VUs, 1648 complete and 0 interrupted iterations
+modelo_fechado   [  56% ] 150/150 VUs  2m31.3s/4m30.0s
+
+running (2m39.7s), 150/150 VUs, 1668 complete and 0 interrupted iterations
+modelo_fechado   [  56% ] 150/150 VUs  2m32.3s/4m30.0s
+
+running (2m40.7s), 150/150 VUs, 1682 complete and 0 interrupted iterations
+modelo_fechado   [  57% ] 150/150 VUs  2m33.3s/4m30.0s
+
+running (2m41.7s), 150/150 VUs, 1695 complete and 0 interrupted iterations
+modelo_fechado   [  57% ] 150/150 VUs  2m34.3s/4m30.0s
+
+running (2m42.7s), 150/150 VUs, 1704 complete and 0 interrupted iterations
+modelo_fechado   [  58% ] 150/150 VUs  2m35.3s/4m30.0s
+
+running (2m43.7s), 150/150 VUs, 1715 complete and 0 interrupted iterations
+modelo_fechado   [  58% ] 150/150 VUs  2m36.3s/4m30.0s
+
+running (2m44.7s), 150/150 VUs, 1728 complete and 0 interrupted iterations
+modelo_fechado   [  58% ] 150/150 VUs  2m37.3s/4m30.0s
+
+running (2m45.7s), 150/150 VUs, 1744 complete and 0 interrupted iterations
+modelo_fechado   [  59% ] 150/150 VUs  2m38.3s/4m30.0s
+
+running (2m46.7s), 150/150 VUs, 1759 complete and 0 interrupted iterations
+modelo_fechado   [  59% ] 150/150 VUs  2m39.3s/4m30.0s
+
+running (2m47.7s), 150/150 VUs, 1779 complete and 0 interrupted iterations
+modelo_fechado   [  59% ] 150/150 VUs  2m40.3s/4m30.0s
+
+running (2m48.7s), 150/150 VUs, 1793 complete and 0 interrupted iterations
+modelo_fechado   [  60% ] 150/150 VUs  2m41.3s/4m30.0s
+
+running (2m49.7s), 150/150 VUs, 1805 complete and 0 interrupted iterations
+modelo_fechado   [  60% ] 150/150 VUs  2m42.3s/4m30.0s
+
+running (2m50.7s), 150/150 VUs, 1820 complete and 0 interrupted iterations
+modelo_fechado   [  60% ] 150/150 VUs  2m43.3s/4m30.0s
+
+running (2m51.7s), 150/150 VUs, 1835 complete and 0 interrupted iterations
+modelo_fechado   [  61% ] 150/150 VUs  2m44.3s/4m30.0s
+
+running (2m52.7s), 150/150 VUs, 1849 complete and 0 interrupted iterations
+modelo_fechado   [  61% ] 150/150 VUs  2m45.3s/4m30.0s
+
+running (2m53.7s), 150/150 VUs, 1864 complete and 0 interrupted iterations
+modelo_fechado   [  62% ] 150/150 VUs  2m46.3s/4m30.0s
+
+running (2m54.7s), 150/150 VUs, 1880 complete and 0 interrupted iterations
+modelo_fechado   [  62% ] 150/150 VUs  2m47.3s/4m30.0s
+
+running (2m55.7s), 150/150 VUs, 1896 complete and 0 interrupted iterations
+modelo_fechado   [  62% ] 150/150 VUs  2m48.3s/4m30.0s
+
+running (2m56.7s), 150/150 VUs, 1909 complete and 0 interrupted iterations
+modelo_fechado   [  63% ] 150/150 VUs  2m49.3s/4m30.0s
+
+running (2m57.7s), 150/150 VUs, 1920 complete and 0 interrupted iterations
+modelo_fechado   [  63% ] 150/150 VUs  2m50.3s/4m30.0s
+
+running (2m58.7s), 150/150 VUs, 1933 complete and 0 interrupted iterations
+modelo_fechado   [  63% ] 150/150 VUs  2m51.3s/4m30.0s
+
+running (2m59.7s), 150/150 VUs, 1946 complete and 0 interrupted iterations
+modelo_fechado   [  64% ] 150/150 VUs  2m52.3s/4m30.0s
+
+running (3m00.7s), 150/150 VUs, 1957 complete and 0 interrupted iterations
+modelo_fechado   [  64% ] 150/150 VUs  2m53.3s/4m30.0s
+
+running (3m01.7s), 150/150 VUs, 1969 complete and 0 interrupted iterations
+modelo_fechado   [  65% ] 150/150 VUs  2m54.3s/4m30.0s
+
+running (3m02.7s), 150/150 VUs, 1984 complete and 0 interrupted iterations
+modelo_fechado   [  65% ] 150/150 VUs  2m55.3s/4m30.0s
+
+running (3m03.7s), 150/150 VUs, 1997 complete and 0 interrupted iterations
+modelo_fechado   [  65% ] 150/150 VUs  2m56.3s/4m30.0s
+
+running (3m04.7s), 150/150 VUs, 2016 complete and 0 interrupted iterations
+modelo_fechado   [  66% ] 150/150 VUs  2m57.3s/4m30.0s
+
+running (3m05.7s), 150/150 VUs, 2030 complete and 0 interrupted iterations
+modelo_fechado   [  66% ] 150/150 VUs  2m58.3s/4m30.0s
+
+running (3m06.7s), 150/150 VUs, 2043 complete and 0 interrupted iterations
+modelo_fechado   [  66% ] 150/150 VUs  2m59.3s/4m30.0s
+
+running (3m07.7s), 150/150 VUs, 2051 complete and 0 interrupted iterations
+modelo_fechado   [  67% ] 150/150 VUs  3m00.3s/4m30.0s
+
+running (3m08.7s), 150/150 VUs, 2066 complete and 0 interrupted iterations
+modelo_fechado   [  67% ] 150/150 VUs  3m01.3s/4m30.0s
+
+running (3m09.7s), 150/150 VUs, 2082 complete and 0 interrupted iterations
+modelo_fechado   [  68% ] 150/150 VUs  3m02.3s/4m30.0s
+
+running (3m10.7s), 150/150 VUs, 2091 complete and 0 interrupted iterations
+modelo_fechado   [  68% ] 150/150 VUs  3m03.3s/4m30.0s
+
+running (3m11.7s), 150/150 VUs, 2111 complete and 0 interrupted iterations
+modelo_fechado   [  68% ] 150/150 VUs  3m04.3s/4m30.0s
+
+running (3m12.7s), 150/150 VUs, 2129 complete and 0 interrupted iterations
+modelo_fechado   [  69% ] 150/150 VUs  3m05.3s/4m30.0s
+
+running (3m13.7s), 150/150 VUs, 2138 complete and 0 interrupted iterations
+modelo_fechado   [  69% ] 150/150 VUs  3m06.3s/4m30.0s
+
+running (3m14.7s), 150/150 VUs, 2149 complete and 0 interrupted iterations
+modelo_fechado   [  69% ] 150/150 VUs  3m07.3s/4m30.0s
+
+running (3m15.7s), 150/150 VUs, 2163 complete and 0 interrupted iterations
+modelo_fechado   [  70% ] 150/150 VUs  3m08.3s/4m30.0s
+
+running (3m16.7s), 150/150 VUs, 2174 complete and 0 interrupted iterations
+modelo_fechado   [  70% ] 150/150 VUs  3m09.3s/4m30.0s
+
+running (3m17.7s), 150/150 VUs, 2191 complete and 0 interrupted iterations
+modelo_fechado   [  70% ] 150/150 VUs  3m10.3s/4m30.0s
+
+running (3m18.7s), 150/150 VUs, 2202 complete and 0 interrupted iterations
+modelo_fechado   [  71% ] 150/150 VUs  3m11.3s/4m30.0s
+
+running (3m19.7s), 150/150 VUs, 2221 complete and 0 interrupted iterations
+modelo_fechado   [  71% ] 150/150 VUs  3m12.3s/4m30.0s
+
+running (3m20.7s), 150/150 VUs, 2234 complete and 0 interrupted iterations
+modelo_fechado   [  72% ] 150/150 VUs  3m13.3s/4m30.0s
+
+running (3m21.7s), 150/150 VUs, 2242 complete and 0 interrupted iterations
+modelo_fechado   [  72% ] 150/150 VUs  3m14.3s/4m30.0s
+
+running (3m22.7s), 150/150 VUs, 2256 complete and 0 interrupted iterations
+modelo_fechado   [  72% ] 150/150 VUs  3m15.3s/4m30.0s
+
+running (3m23.7s), 150/150 VUs, 2273 complete and 0 interrupted iterations
+modelo_fechado   [  73% ] 150/150 VUs  3m16.3s/4m30.0s
+
+running (3m24.7s), 150/150 VUs, 2292 complete and 0 interrupted iterations
+modelo_fechado   [  73% ] 150/150 VUs  3m17.3s/4m30.0s
+
+running (3m25.7s), 150/150 VUs, 2307 complete and 0 interrupted iterations
+modelo_fechado   [  73% ] 150/150 VUs  3m18.3s/4m30.0s
+
+running (3m26.7s), 150/150 VUs, 2323 complete and 0 interrupted iterations
+modelo_fechado   [  74% ] 150/150 VUs  3m19.3s/4m30.0s
+
+running (3m27.7s), 150/150 VUs, 2336 complete and 0 interrupted iterations
+modelo_fechado   [  74% ] 150/150 VUs  3m20.3s/4m30.0s
+
+running (3m28.7s), 150/150 VUs, 2350 complete and 0 interrupted iterations
+modelo_fechado   [  75% ] 150/150 VUs  3m21.3s/4m30.0s
+
+running (3m29.7s), 150/150 VUs, 2361 complete and 0 interrupted iterations
+modelo_fechado   [  75% ] 150/150 VUs  3m22.3s/4m30.0s
+
+running (3m30.7s), 150/150 VUs, 2372 complete and 0 interrupted iterations
+modelo_fechado   [  75% ] 150/150 VUs  3m23.3s/4m30.0s
+
+running (3m31.7s), 150/150 VUs, 2388 complete and 0 interrupted iterations
+modelo_fechado   [  76% ] 150/150 VUs  3m24.3s/4m30.0s
+
+running (3m32.7s), 150/150 VUs, 2402 complete and 0 interrupted iterations
+modelo_fechado   [  76% ] 150/150 VUs  3m25.3s/4m30.0s
+
+running (3m33.7s), 150/150 VUs, 2415 complete and 0 interrupted iterations
+modelo_fechado   [  76% ] 150/150 VUs  3m26.3s/4m30.0s
+
+running (3m34.7s), 150/150 VUs, 2437 complete and 0 interrupted iterations
+modelo_fechado   [  77% ] 150/150 VUs  3m27.3s/4m30.0s
+
+running (3m35.7s), 150/150 VUs, 2451 complete and 0 interrupted iterations
+modelo_fechado   [  77% ] 150/150 VUs  3m28.3s/4m30.0s
+
+running (3m36.7s), 150/150 VUs, 2466 complete and 0 interrupted iterations
+modelo_fechado   [  78% ] 150/150 VUs  3m29.3s/4m30.0s
+
+running (3m37.7s), 150/150 VUs, 2476 complete and 0 interrupted iterations
+modelo_fechado   [  78% ] 150/150 VUs  3m30.3s/4m30.0s
+
+running (3m38.7s), 150/150 VUs, 2491 complete and 0 interrupted iterations
+modelo_fechado   [  78% ] 150/150 VUs  3m31.3s/4m30.0s
+
+running (3m39.7s), 150/150 VUs, 2503 complete and 0 interrupted iterations
+modelo_fechado   [  79% ] 150/150 VUs  3m32.3s/4m30.0s
+
+running (3m40.7s), 150/150 VUs, 2512 complete and 0 interrupted iterations
+modelo_fechado   [  79% ] 150/150 VUs  3m33.3s/4m30.0s
+
+running (3m41.7s), 150/150 VUs, 2523 complete and 0 interrupted iterations
+modelo_fechado   [  79% ] 150/150 VUs  3m34.3s/4m30.0s
+
+running (3m42.7s), 150/150 VUs, 2538 complete and 0 interrupted iterations
+modelo_fechado   [  80% ] 150/150 VUs  3m35.3s/4m30.0s
+
+running (3m43.7s), 150/150 VUs, 2553 complete and 0 interrupted iterations
+modelo_fechado   [  80% ] 150/150 VUs  3m36.3s/4m30.0s
+
+running (3m44.7s), 150/150 VUs, 2565 complete and 0 interrupted iterations
+modelo_fechado   [  80% ] 150/150 VUs  3m37.3s/4m30.0s
+
+running (3m45.7s), 150/150 VUs, 2575 complete and 0 interrupted iterations
+modelo_fechado   [  81% ] 150/150 VUs  3m38.3s/4m30.0s
+
+running (3m46.7s), 150/150 VUs, 2593 complete and 0 interrupted iterations
+modelo_fechado   [  81% ] 150/150 VUs  3m39.3s/4m30.0s
+
+running (3m47.7s), 150/150 VUs, 2612 complete and 0 interrupted iterations
+modelo_fechado   [  82% ] 150/150 VUs  3m40.3s/4m30.0s
+
+running (3m48.7s), 150/150 VUs, 2626 complete and 0 interrupted iterations
+modelo_fechado   [  82% ] 150/150 VUs  3m41.3s/4m30.0s
+
+running (3m49.7s), 150/150 VUs, 2636 complete and 0 interrupted iterations
+modelo_fechado   [  82% ] 150/150 VUs  3m42.3s/4m30.0s
+
+running (3m50.7s), 150/150 VUs, 2651 complete and 0 interrupted iterations
+modelo_fechado   [  83% ] 150/150 VUs  3m43.3s/4m30.0s
+
+running (3m51.7s), 150/150 VUs, 2660 complete and 0 interrupted iterations
+modelo_fechado   [  83% ] 150/150 VUs  3m44.3s/4m30.0s
+
+running (3m52.7s), 150/150 VUs, 2673 complete and 0 interrupted iterations
+modelo_fechado   [  83% ] 150/150 VUs  3m45.3s/4m30.0s
+
+running (3m53.7s), 150/150 VUs, 2685 complete and 0 interrupted iterations
+modelo_fechado   [  84% ] 150/150 VUs  3m46.3s/4m30.0s
+
+running (3m54.7s), 150/150 VUs, 2702 complete and 0 interrupted iterations
+modelo_fechado   [  84% ] 150/150 VUs  3m47.3s/4m30.0s
+
+running (3m55.7s), 150/150 VUs, 2725 complete and 0 interrupted iterations
+modelo_fechado   [  85% ] 150/150 VUs  3m48.3s/4m30.0s
+
+running (3m56.7s), 150/150 VUs, 2740 complete and 0 interrupted iterations
+modelo_fechado   [  85% ] 150/150 VUs  3m49.3s/4m30.0s
+
+running (3m57.7s), 150/150 VUs, 2748 complete and 0 interrupted iterations
+modelo_fechado   [  85% ] 150/150 VUs  3m50.3s/4m30.0s
+
+running (3m58.7s), 150/150 VUs, 2763 complete and 0 interrupted iterations
+modelo_fechado   [  86% ] 150/150 VUs  3m51.3s/4m30.0s
+
+running (3m59.7s), 150/150 VUs, 2770 complete and 0 interrupted iterations
+modelo_fechado   [  86% ] 150/150 VUs  3m52.3s/4m30.0s
+
+running (4m00.7s), 150/150 VUs, 2781 complete and 0 interrupted iterations
+modelo_fechado   [  86% ] 150/150 VUs  3m53.3s/4m30.0s
+
+running (4m01.7s), 150/150 VUs, 2801 complete and 0 interrupted iterations
+modelo_fechado   [  87% ] 150/150 VUs  3m54.3s/4m30.0s
+
+running (4m02.7s), 150/150 VUs, 2817 complete and 0 interrupted iterations
+modelo_fechado   [  87% ] 150/150 VUs  3m55.3s/4m30.0s
+
+running (4m03.7s), 150/150 VUs, 2826 complete and 0 interrupted iterations
+modelo_fechado   [  88% ] 150/150 VUs  3m56.3s/4m30.0s
+
+running (4m04.7s), 150/150 VUs, 2840 complete and 0 interrupted iterations
+modelo_fechado   [  88% ] 150/150 VUs  3m57.3s/4m30.0s
+
+running (4m05.7s), 150/150 VUs, 2854 complete and 0 interrupted iterations
+modelo_fechado   [  88% ] 150/150 VUs  3m58.3s/4m30.0s
+
+running (4m06.7s), 150/150 VUs, 2872 complete and 0 interrupted iterations
+modelo_fechado   [  89% ] 150/150 VUs  3m59.3s/4m30.0s
+
+running (4m07.7s), 150/150 VUs, 2889 complete and 0 interrupted iterations
+modelo_fechado   [  89% ] 150/150 VUs  4m00.3s/4m30.0s
+
+running (4m08.7s), 150/150 VUs, 2901 complete and 0 interrupted iterations
+modelo_fechado   [  89% ] 150/150 VUs  4m01.3s/4m30.0s
+
+running (4m09.7s), 150/150 VUs, 2914 complete and 0 interrupted iterations
+modelo_fechado   [  90% ] 150/150 VUs  4m02.3s/4m30.0s
+
+running (4m10.7s), 148/150 VUs, 2928 complete and 0 interrupted iterations
+modelo_fechado   [  90% ] 148/150 VUs  4m03.3s/4m30.0s
+
+running (4m11.7s), 146/150 VUs, 2937 complete and 0 interrupted iterations
+modelo_fechado   [  90% ] 146/150 VUs  4m04.3s/4m30.0s
+
+running (4m12.7s), 144/150 VUs, 2945 complete and 0 interrupted iterations
+modelo_fechado   [  91% ] 144/150 VUs  4m05.3s/4m30.0s
+
+running (4m13.7s), 140/150 VUs, 2960 complete and 0 interrupted iterations
+modelo_fechado   [  91% ] 140/150 VUs  4m06.3s/4m30.0s
+
+running (4m14.7s), 138/150 VUs, 2976 complete and 0 interrupted iterations
+modelo_fechado   [  92% ] 138/150 VUs  4m07.3s/4m30.0s
+
+running (4m15.7s), 136/150 VUs, 2987 complete and 0 interrupted iterations
+modelo_fechado   [  92% ] 136/150 VUs  4m08.3s/4m30.0s
+
+running (4m16.7s), 133/150 VUs, 3004 complete and 0 interrupted iterations
+modelo_fechado   [  92% ] 133/150 VUs  4m09.3s/4m30.0s
+
+running (4m17.7s), 129/150 VUs, 3023 complete and 0 interrupted iterations
+modelo_fechado   [  93% ] 129/150 VUs  4m10.3s/4m30.0s
+
+running (4m18.7s), 120/150 VUs, 3045 complete and 0 interrupted iterations
+modelo_fechado   [  93% ] 120/150 VUs  4m11.3s/4m30.0s
+
+running (4m19.7s), 115/150 VUs, 3056 complete and 0 interrupted iterations
+modelo_fechado   [  93% ] 115/150 VUs  4m12.3s/4m30.0s
+
+running (4m20.7s), 110/150 VUs, 3068 complete and 0 interrupted iterations
+modelo_fechado   [  94% ] 110/150 VUs  4m13.3s/4m30.0s
+
+running (4m21.7s), 104/150 VUs, 3081 complete and 0 interrupted iterations
+modelo_fechado   [  94% ] 104/150 VUs  4m14.3s/4m30.0s
+
+running (4m22.7s), 100/150 VUs, 3093 complete and 0 interrupted iterations
+modelo_fechado   [  95% ] 100/150 VUs  4m15.3s/4m30.0s
+
+running (4m23.7s), 095/150 VUs, 3102 complete and 0 interrupted iterations
+modelo_fechado   [  95% ] 095/150 VUs  4m16.3s/4m30.0s
+
+running (4m24.7s), 091/150 VUs, 3113 complete and 0 interrupted iterations
+modelo_fechado   [  95% ] 091/150 VUs  4m17.3s/4m30.0s
+
+running (4m25.7s), 087/150 VUs, 3124 complete and 0 interrupted iterations
+modelo_fechado   [  96% ] 087/150 VUs  4m18.3s/4m30.0s
+
+running (4m26.7s), 081/150 VUs, 3134 complete and 0 interrupted iterations
+modelo_fechado   [  96% ] 081/150 VUs  4m19.3s/4m30.0s
+
+running (4m27.7s), 074/150 VUs, 3149 complete and 0 interrupted iterations
+modelo_fechado   [  96% ] 074/150 VUs  4m20.3s/4m30.0s
+
+running (4m28.7s), 069/150 VUs, 3155 complete and 0 interrupted iterations
+modelo_fechado   [  97% ] 069/150 VUs  4m21.3s/4m30.0s
+
+running (4m29.7s), 066/150 VUs, 3164 complete and 0 interrupted iterations
+modelo_fechado   [  97% ] 066/150 VUs  4m22.3s/4m30.0s
+
+running (4m30.7s), 060/150 VUs, 3173 complete and 0 interrupted iterations
+modelo_fechado   [  98% ] 060/150 VUs  4m23.3s/4m30.0s
+
+running (4m31.7s), 052/150 VUs, 3183 complete and 0 interrupted iterations
+modelo_fechado   [  98% ] 052/150 VUs  4m24.3s/4m30.0s
+
+running (4m32.7s), 046/150 VUs, 3193 complete and 0 interrupted iterations
+modelo_fechado   [  98% ] 046/150 VUs  4m25.3s/4m30.0s
+
+running (4m33.7s), 045/150 VUs, 3196 complete and 0 interrupted iterations
+modelo_fechado   [  99% ] 045/150 VUs  4m26.3s/4m30.0s
+
+running (4m34.7s), 040/150 VUs, 3203 complete and 0 interrupted iterations
+modelo_fechado   [  99% ] 040/150 VUs  4m27.3s/4m30.0s
+
+running (4m35.7s), 034/150 VUs, 3212 complete and 0 interrupted iterations
+modelo_fechado   [  99% ] 034/150 VUs  4m28.3s/4m30.0s
+
+running (4m36.7s), 029/150 VUs, 3219 complete and 0 interrupted iterations
+modelo_fechado   [ 100% ] 029/150 VUs  4m29.3s/4m30.0s
+
+running (4m37.7s), 026/150 VUs, 3222 complete and 0 interrupted iterations
+modelo_fechado ↓ [ 100% ] 026/150 VUs  4m30s
+
+running (4m38.7s), 022/150 VUs, 3226 complete and 0 interrupted iterations
+modelo_fechado ↓ [ 100% ] 026/150 VUs  4m30s
+
+running (4m39.7s), 020/150 VUs, 3228 complete and 0 interrupted iterations
+modelo_fechado ↓ [ 100% ] 026/150 VUs  4m30s
+
+running (4m40.7s), 016/150 VUs, 3232 complete and 0 interrupted iterations
+modelo_fechado ↓ [ 100% ] 026/150 VUs  4m30s
+
+running (4m41.7s), 011/150 VUs, 3237 complete and 0 interrupted iterations
+modelo_fechado ↓ [ 100% ] 026/150 VUs  4m30s
+
+running (4m42.7s), 009/150 VUs, 3239 complete and 0 interrupted iterations
+modelo_fechado ↓ [ 100% ] 026/150 VUs  4m30s
+
+running (4m43.7s), 006/150 VUs, 3242 complete and 0 interrupted iterations
+modelo_fechado ↓ [ 100% ] 026/150 VUs  4m30s
+
+running (4m44.7s), 004/150 VUs, 3244 complete and 0 interrupted iterations
+modelo_fechado ↓ [ 100% ] 026/150 VUs  4m30s
+
+running (4m45.7s), 004/150 VUs, 3244 complete and 0 interrupted iterations
+modelo_fechado ↓ [ 100% ] 026/150 VUs  4m30s
+
+running (4m46.7s), 003/150 VUs, 3245 complete and 0 interrupted iterations
+modelo_fechado ↓ [ 100% ] 026/150 VUs  4m30s
+
+running (4m47.7s), 003/150 VUs, 3245 complete and 0 interrupted iterations
+modelo_fechado ↓ [ 100% ] 026/150 VUs  4m30s
+
+running (4m48.7s), 001/150 VUs, 3247 complete and 0 interrupted iterations
+modelo_fechado ↓ [ 100% ] 026/150 VUs  4m30s
+
+running (4m49.7s), 001/150 VUs, 3247 complete and 0 interrupted iterations
+modelo_fechado ↓ [ 100% ] 026/150 VUs  4m30s
+
+
+  █ THRESHOLDS 
+
+    erros_aplicacao{endpoint:auth_login}
+    ✓ 'rate<=0.01' rate=0.00%
+
+    erros_aplicacao{endpoint:auth_me}
+    ✓ 'rate<=0.01' rate=0.00%
+
+    erros_aplicacao{endpoint:auth_register}
+    ✓ 'rate<=0.01' rate=0.00%
+
+    erros_aplicacao{endpoint:cart_add_item}
+    ✓ 'rate<=0.01' rate=0.00%
+
+    erros_aplicacao{endpoint:cart_clear}
+    ✓ 'rate<=0.01' rate=0.00%
+
+    erros_aplicacao{endpoint:cart_get}
+    ✓ 'rate<=0.01' rate=0.00%
+
+    erros_aplicacao{endpoint:categories_list}
+    ✓ 'rate<=0.01' rate=0.00%
+
+    erros_aplicacao{endpoint:orders_create}
+    ✗ 'rate<=0.01' rate=88.70%
+
+    erros_aplicacao{endpoint:orders_get}
+    ✓ 'rate<=0.01' rate=0.00%
+
+    erros_aplicacao{endpoint:orders_list}
+    ✗ 'rate<=0.01' rate=27.40%
+
+    erros_aplicacao{endpoint:products_get}
+    ✓ 'rate<=0.01' rate=0.00%
+
+    erros_aplicacao{endpoint:products_list}
+    ✓ 'rate<=0.01' rate=0.00%
+
+    erros_aplicacao{endpoint:products_stock}
+    ✓ 'rate<=0.01' rate=0.00%
+
+    erros_aplicacao{endpoint:search_products}
+    ✓ 'rate<=0.01' rate=0.00%
+
+    erros_aplicacao{endpoint:users_me}
+    ✓ 'rate<=0.01' rate=0.00%
+
+    erros_script
+    ✓ 'rate==0' rate=0.00%
+
+    falhas_transporte
+    ✓ 'rate<=0.01' rate=0.00%
+
+    http_req_duration{endpoint:auth_login}
+    ✓ 'avg<=400' avg=19.28ms
+
+    http_req_duration{endpoint:auth_me}
+    ✓ 'avg<=400' avg=1.54ms
+
+    http_req_duration{endpoint:auth_register}
+    ✓ 'avg<=400' avg=19.92ms
+
+    http_req_duration{endpoint:cart_add_item}
+    ✓ 'avg<=400' avg=1.82ms
+
+    http_req_duration{endpoint:cart_clear}
+    ✓ 'avg<=400' avg=1.16ms
+
+    http_req_duration{endpoint:cart_get}
+    ✓ 'avg<=400' avg=1.59ms
+
+    http_req_duration{endpoint:categories_list}
+    ✓ 'avg<=400' avg=792.63µs
+
+    http_req_duration{endpoint:orders_create}
+    ✓ 'avg<=400' avg=52.75ms
+
+    http_req_duration{endpoint:orders_get}
+    ✓ 'avg<=400' avg=1.55ms
+
+    http_req_duration{endpoint:orders_list}
+    ✓ 'avg<=400' avg=52.51ms
+
+    http_req_duration{endpoint:products_get}
+    ✓ 'avg<=400' avg=1.36ms
+
+    http_req_duration{endpoint:products_list}
+    ✗ 'avg<=400' avg=743.84ms
+
+    http_req_duration{endpoint:products_stock}
+    ✓ 'avg<=400' avg=1.43ms
+
+    http_req_duration{endpoint:search_products}
+    ✗ 'avg<=400' avg=1.77s
+
+    http_req_duration{endpoint:users_me}
+    ✓ 'avg<=400' avg=1.67ms
+
+
+  █ TOTAL RESULTS 
+
+    checks_total.......: 68547  236.035353/s
+    checks_succeeded...: 98.06% 67221 out of 68547
+    checks_failed......: 1.93%  1326 out of 68547
+
+    ✓ setup_status: status 200
+    ✓ setup_status: corpo é JSON
+    ✓ setup_status: API reporta status ok
+    ✓ setup_auth_login: status 200
+    ✓ setup_auth_login: corpo é JSON
+    ✓ setup_auth_login: retorna token JWT
+    ✓ setup_auth_login: retorna o usuário autenticado
+    ✓ setup_auth_me: status 200
+    ✓ setup_auth_me: corpo é JSON
+    ✓ setup_auth_me: token identifica o usuário correto
+    ✓ setup_categories_list: status 200
+    ✓ setup_categories_list: corpo é JSON
+    ✓ setup_categories_list: retorna categorias
+    ✓ setup_categories_list: categorias têm id e nome
+    ✓ setup_auth_register: status 201
+    ✓ setup_auth_register: corpo é JSON
+    ✓ setup_auth_register: retorna o id do usuário
+    ✓ setup_auth_register: e-mail confere com o enviado
+    ✓ setup_auth_register: não expõe a senha
+    ✓ search_products: status 200
+    ✓ search_products: corpo é JSON
+    ✓ search_products: retorna página de resultados
+    ✓ search_products: resultados contêm o termo buscado
+    ✓ search_products: total condiz com a massa de dados
+    ✓ products_list: status 200
+    ✓ products_list: corpo é JSON
+    ✓ products_list: retorna página de produtos
+    ✓ products_list: respeita page e limit
+    ✓ products_list: itens são da categoria filtrada
+    ✓ products_list: itens respeitam a faixa de preço
+    ✓ categories_list: status 200
+    ✓ categories_list: corpo é JSON
+    ✓ categories_list: retorna categorias
+    ✓ categories_list: categorias têm id e nome
+    ✓ products_get: status 200
+    ✓ products_get: corpo é JSON
+    ✓ products_get: retorna o produto solicitado
+    ✓ products_get: preço e estoque válidos
+    ✓ auth_register: status 201
+    ✓ auth_register: corpo é JSON
+    ✓ auth_register: retorna o id do usuário
+    ✓ auth_register: e-mail confere com o enviado
+    ✓ auth_register: não expõe a senha
+    ✓ cart_add_item: status 201
+    ✓ cart_add_item: corpo é JSON
+    ✓ cart_add_item: carrinho contém o produto adicionado
+    ✓ cart_get: status 200
+    ✓ cart_get: corpo é JSON
+    ✓ cart_get: carrinho do usuário contém o item adicionado
+    ✓ auth_login: status 200
+    ✓ auth_login: corpo é JSON
+    ✓ auth_login: retorna token JWT
+    ✓ auth_login: retorna o usuário autenticado
+    ✓ products_stock: status 200
+    ✓ products_stock: corpo é JSON
+    ✓ products_stock: estoque do produto solicitado
+    ✓ cart_clear: status 204
+    ✓ auth_me: status 200
+    ✓ auth_me: corpo é JSON
+    ✓ auth_me: token identifica o usuário correto
+    ✓ users_me: status 200
+    ✓ users_me: corpo é JSON
+    ✓ users_me: perfil pertence ao usuário do token
+    ✗ orders_create: status 201
+      ↳  11% — ✓ 129 / ✗ 1013
+    ✓ orders_create: corpo é JSON
+    ✓ orders_create: retorna o id do pedido
+    ✓ orders_create: pedido pertence ao usuário
+    ✓ orders_create: pedido contém o produto do carrinho
+    ✓ orders_create: status inicial PENDING
+    ✓ orders_create: total confere com os itens
+    ✗ orders_list: status 200
+      ↳  72% — ✓ 829 / ✗ 313
+    ✓ orders_list: corpo é JSON
+    ✓ orders_list: pedidos pertencem ao usuário
+    ✓ orders_list: histórico contém o pedido recém-criado
+    ✓ orders_get: status 200
+    ✓ orders_get: corpo é JSON
+    ✓ orders_get: retorna o pedido solicitado
+
+    CUSTOM
+    duracao_jornada..................: count=3248  avg=1.73s       min=35.22ms  med=2.11s    p(90)=2.8s     p(95)=2.81s    p(99)=2.82s    max=4.52s  
+    erros_aplicacao..................: 6.95%  1326 out of 19064
+      { endpoint:auth_login }........: 0.00%  0 out of 527
+      { endpoint:auth_me }...........: 0.00%  0 out of 527
+      { endpoint:auth_register }.....: 0.00%  0 out of 527
+      { endpoint:cart_add_item }.....: 0.00%  0 out of 1446
+      { endpoint:cart_clear }........: 0.00%  0 out of 1317
+      { endpoint:cart_get }..........: 0.00%  0 out of 1446
+      { endpoint:categories_list }...: 0.00%  0 out of 1275
+      { endpoint:orders_create }.....: 88.70% 1013 out of 1142
+      { endpoint:orders_get }........: 0.00%  0 out of 129
+      { endpoint:orders_list }.......: 27.40% 313 out of 1142
+      { endpoint:products_get }......: 0.00%  0 out of 2417
+      { endpoint:products_list }.....: 0.00%  0 out of 1579
+      { endpoint:products_stock }....: 0.00%  0 out of 2342
+      { endpoint:search_products }...: 0.00%  0 out of 2417
+      { endpoint:users_me }..........: 0.00%  0 out of 527
+    erros_script.....................: 0.00%  0 out of 19064
+    falhas_transporte................: 0.00%  0 out of 19064
+    itens_adicionados_carrinho.......: 1446   4.979169/s
+    pedidos_criados..................: 129    0.4442/s
+    reuso_token_jwt..................: 7676   26.431607/s
+    usuarios_cadastrados.............: 527    1.814677/s
+    valor_pedido.....................: count=129   avg=2665.647674 min=49.9     med=2595.14  p(90)=4968.202 p(95)=5305.072 p(99)=5514.68  max=5589.54
+
+    HTTP
+    http_req_duration................: count=19064 avg=295.48ms    min=172µs    med=1.2ms    p(90)=2s       p(95)=2s       p(99)=2s       max=2.5s   
+      { endpoint:auth_login }........: count=527   avg=19.28ms     min=16.9ms   med=17.98ms  p(90)=22.81ms  p(95)=27.48ms  p(99)=34.85ms  max=52.56ms
+      { endpoint:auth_me }...........: count=527   avg=1.54ms      min=313.78µs med=910.09µs p(90)=1.49ms   p(95)=4.91ms   p(99)=15.98ms  max=19.85ms
+      { endpoint:auth_register }.....: count=527   avg=19.92ms     min=16.85ms  med=18.41ms  p(90)=22.18ms  p(95)=34.56ms  p(99)=40.78ms  max=54.53ms
+      { endpoint:cart_add_item }.....: count=1446  avg=1.82ms      min=539.6µs  med=1.15ms   p(90)=1.91ms   p(95)=6.26ms   p(99)=16.53ms  max=45.22ms
+      { endpoint:cart_clear }........: count=1317  avg=1.16ms      min=297.05µs med=683.2µs  p(90)=1.18ms   p(95)=1.93ms   p(99)=16.81ms  max=34.9ms 
+      { endpoint:cart_get }..........: count=1446  avg=1.59ms      min=317.66µs med=915.09µs p(90)=1.62ms   p(95)=5.32ms   p(99)=16.43ms  max=28.03ms
+      { endpoint:categories_list }...: count=1275  avg=792.63µs    min=172µs    med=411µs    p(90)=835.82µs p(95)=1.19ms   p(99)=17.08ms  max=22.41ms
+      { endpoint:orders_create }.....: count=1142  avg=52.75ms     min=49.95ms  med=51.44ms  p(90)=57.59ms  p(95)=62.12ms  p(99)=68.8ms   max=84.76ms
+      { endpoint:orders_get }........: count=129   avg=1.55ms      min=499.13µs med=900.01µs p(90)=1.41ms   p(95)=5.4ms    p(99)=12.5ms   max=23.35ms
+      { endpoint:orders_list }.......: count=1142  avg=52.51ms     min=49.93ms  med=51.35ms  p(90)=55.66ms  p(95)=61.33ms  p(99)=68.49ms  max=95.54ms
+      { endpoint:products_get }......: count=2417  avg=1.36ms      min=209.42µs med=679.21µs p(90)=1.45ms   p(95)=5.63ms   p(99)=16.09ms  max=28.77ms
+      { endpoint:products_list }.....: count=1579  avg=743.84ms    min=50.02ms  med=801.06ms p(90)=806.84ms p(95)=812.98ms p(99)=826.65ms max=2.5s   
+      { endpoint:products_stock }....: count=2342  avg=1.43ms      min=209.7µs  med=647.61µs p(90)=1.52ms   p(95)=6.93ms   p(99)=17.05ms  max=37.39ms
+      { endpoint:search_products }...: count=2417  avg=1.77s       min=50.3ms   med=2s       p(90)=2s       p(95)=2.01s    p(99)=2.01s    max=2.03s  
+      { endpoint:users_me }..........: count=527   avg=1.67ms      min=405.37µs med=904.56µs p(90)=1.8ms    p(95)=7.55ms   p(99)=16.77ms  max=20.98ms
+      { expected_response:true }.....: count=17738 avg=313.62ms    min=172µs    med=1.07ms   p(90)=2s       p(95)=2s       p(99)=2s       max=2.5s   
+    http_req_failed..................: 6.95%  1326 out of 19064
+    http_reqs........................: 19064  65.645148/s
+
+    EXECUTION
+    iteration_duration...............: count=3248  avg=10.63s      min=3.42s    med=10.84s   p(90)=15s      p(95)=15.95s   p(99)=17.45s   max=19.88s 
+    iterations.......................: 3248   11.184192/s
+    vus..............................: 1      min=0             max=150
+    vus_max..........................: 150    min=150           max=150
+
+    NETWORK
+    data_received....................: 17 MB  58 kB/s
+    data_sent........................: 4.2 MB 15 kB/s
+
+
+
+
+running (4m50.4s), 000/150 VUs, 3248 complete and 0 interrupted iterations
+modelo_fechado ✓ [ 100% ] 000/150 VUs  4m30s
+time="2026-12-13T21:11:03-03:00" level=error msg="thresholds on metrics 'erros_aplicacao{endpoint:orders_create}, erros_aplicacao{endpoint:orders_list}, http_req_duration{endpoint:products_list}, http_req_duration{endpoint:search_products}' have been crossed"

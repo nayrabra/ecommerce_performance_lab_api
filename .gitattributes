@@ -1,0 +1,5 @@
+# run.sh roda dentro do container Linux (Docker Compose): manter LF mesmo em clones no Windows
+*.sh text eol=lf
+*.mjs text eol=lf
+*.js text eol=lf
+*.json text eol=lf

@@ -1,0 +1,88 @@
+# =============================================================================
+# Execução simplificada com Docker Compose (API + k6)
+# -----------------------------------------------------------------------------
+#   docker compose up -d --build api            # sobe a API em http://localhost:3000
+#   docker compose run --rm k6 smoke            # smoke test
+#   docker compose run --rm k6 fechado          # carga - modelo fechado (ramping-vus)
+#   docker compose run --rm k6 aberto           # carga - modelo aberto (constant-arrival-rate)
+#   docker compose run --rm relatorio results/<pasta-da-execucao>
+#   docker compose down
+#
+# Intensidade e credenciais: -e NOME=valor no "docker compose run"
+#   docker compose run --rm -e CLOSED_VUS=80 -e STEADY=2m k6 fechado
+# Dashboard ao vivo (http://localhost:5665): acrescente --service-ports.
+# As evidências ficam em test/k6/results/<data>_<teste>/ na sua máquina.
+# Para medir com a API em estado limpo, recrie-a entre execuções:
+#   docker compose up -d --force-recreate api
+# =============================================================================
+name: ecommerce-performance-lab
+
+services:
+  api:
+    build: .
+    image: ecommerce-performance-lab-api:local
+    ports:
+      - "3000:3000"
+    healthcheck:
+      test:
+        - CMD
+        - node
+        - -e
+        - fetch('http://127.0.0.1:3000/status').then(r=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))
+      interval: 5s
+      timeout: 3s
+      start_period: 5s
+      retries: 12
+
+  k6:
+    image: grafana/k6:1.8.3
+    profiles: ["testes"]
+    depends_on:
+      api:
+        condition: service_healthy
+    # root apenas para gravar no volume montado; ao final, run.sh devolve os
+    # arquivos ao dono da pasta test/k6 da máquina hospedeira.
+    user: "0:0"
+    working_dir: /suite
+    entrypoint: ["sh", "/suite/scripts/run.sh"]
+    command: ["smoke"]
+    environment:
+      - BASE_URL=http://api:3000
+      - K6_WEB_DASHBOARD_HOST=0.0.0.0
+      # Repassadas do seu shell (ou de -e) somente se estiverem definidas:
+      - ADMIN_EMAIL
+      - ADMIN_PASSWORD
+      - USER_PASSWORD
+      - THINK_TIME_MIN
+      - THINK_TIME_MAX
+      - STOCK_RESERVE
+      - PAUSA_POS_SETUP
+      - HTTP_TIMEOUT
+      - SMOKE_VUS
+      - SMOKE_ITERATIONS
+      - CLOSED_VUS
+      - RAMP_UP
+      - STEADY
+      - RAMP_DOWN
+      - OPEN_RATE
+      - OPEN_TIME_UNIT
+      - OPEN_DURATION
+      - OPEN_PREALLOCATED_VUS
+      - OPEN_MAX_VUS
+      - MIX_CADASTRO
+      - MIX_NAVEGACAO
+      - MIX_COMPRA
+      - MIX_ABANDONO
+    ports:
+      - "5665:5665"
+    volumes:
+      - ./test/k6:/suite
+
+  relatorio:
+    image: ecommerce-performance-lab-api:local
+    profiles: ["testes"]
+    user: "0:0"
+    working_dir: /suite
+    entrypoint: ["node", "/suite/scripts/relatorio-slo.mjs"]
+    volumes:
+      - ./test/k6:/suite

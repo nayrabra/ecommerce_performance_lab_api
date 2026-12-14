@@ -1,0 +1,1866 @@
+{
+    "metrics": {
+        "http_req_blocked": {
+            "p(90)": 0.010165,
+            "p(95)": 0.011673699999999997,
+            "p(99)": 0.05711350999999981,
+            "max": 6.622103,
+            "count": 18944,
+            "avg": 0.012201743982263522,
+            "min": 0.001167,
+            "med": 0.006587
+        },
+        "http_req_duration{endpoint:cart_add_item}": {
+            "p(99)": 16.921359399999986,
+            "max": 36.706328,
+            "count": 1515,
+            "avg": 1.8710071115511586,
+            "min": 0.550702,
+            "med": 1.17909,
+            "p(90)": 1.975518600000001,
+            "p(95)": 5.635302399999996,
+            "thresholds": {
+                "avg<=400": false
+            }
+        },
+        "valor_pedido": {
+            "max": 5589.54,
+            "count": 134,
+            "avg": 2379.219179104479,
+            "min": 49.9,
+            "med": 2183.41,
+            "p(90)": 4466.64,
+            "p(95)": 4979.431,
+            "p(99)": 5477.624299999999
+        },
+        "erros_aplicacao{endpoint:orders_list}": {
+            "passes": 331,
+            "fails": 829,
+            "thresholds": {
+                "rate<=0.01": true
+            },
+            "value": 0.2853448275862069
+        },
+        "erros_script": {
+            "passes": 0,
+            "fails": 18944,
+            "thresholds": {
+                "rate==0": false
+            },
+            "value": 0
+        },
+        "iterations": {
+            "count": 3206,
+            "rate": 11.037348365401922
+        },
+        "http_req_duration{endpoint:products_list}": {
+            "p(95)": 811.3852066,
+            "p(99)": 820.78015504,
+            "max": 2501.802084,
+            "count": 1593,
+            "avg": 736.2230096403023,
+            "min": 50.496448,
+            "med": 801.092495,
+            "p(90)": 803.8130152,
+            "thresholds": {
+                "avg<=400": true
+            }
+        },
+        "erros_aplicacao{endpoint:categories_list}": {
+            "fails": 1238,
+            "passes": 0,
+            "thresholds": {
+                "rate<=0.01": false
+            },
+            "value": 0
+        },
+        "erros_aplicacao{endpoint:auth_register}": {
+            "passes": 0,
+            "fails": 453,
+            "thresholds": {
+                "rate<=0.01": false
+            },
+            "value": 0
+        },
+        "erros_aplicacao{endpoint:users_me}": {
+            "passes": 0,
+            "fails": 453,
+            "thresholds": {
+                "rate<=0.01": false
+            },
+            "value": 0
+        },
+        "erros_aplicacao{endpoint:auth_login}": {
+            "passes": 0,
+            "fails": 453,
+            "thresholds": {
+                "rate<=0.01": false
+            },
+            "value": 0
+        },
+        "http_req_duration{endpoint:auth_register}": {
+            "max": 53.37114,
+            "count": 453,
+            "avg": 20.153447660044147,
+            "min": 16.968287,
+            "med": 19.028301,
+            "p(90)": 22.6888456,
+            "p(95)": 27.7027038,
+            "p(99)": 38.8447786,
+            "thresholds": {
+                "avg<=400": false
+            }
+        },
+        "erros_aplicacao": {
+            "fails": 17587,
+            "passes": 1357,
+            "value": 0.07163217905405406
+        },
+        "http_req_duration{endpoint:categories_list}": {
+            "avg": 0.6543750129240704,
+            "min": 0.173851,
+            "med": 0.448863,
+            "p(90)": 0.8185656,
+            "p(95)": 1.115206849999999,
+            "p(99)": 3.9339843599999322,
+            "max": 21.085362,
+            "count": 1238,
+            "thresholds": {
+                "avg<=400": false
+            }
+        },
+        "http_req_duration{endpoint:auth_login}": {
+            "p(99)": 37.56898424000005,
+            "max": 43.699685,
+            "count": 453,
+            "avg": 19.681368443708593,
+            "min": 17.076487,
+            "med": 18.553889,
+            "p(90)": 22.5322626,
+            "p(95)": 27.119035999999987,
+            "thresholds": {
+                "avg<=400": false
+            }
+        },
+        "erros_aplicacao{endpoint:cart_get}": {
+            "passes": 0,
+            "fails": 1515,
+            "thresholds": {
+                "rate<=0.01": false
+            },
+            "value": 0
+        },
+        "falhas_transporte": {
+            "passes": 0,
+            "fails": 18944,
+            "thresholds": {
+                "rate<=0.01": false
+            },
+            "value": 0
+        },
+        "http_req_sending": {
+            "max": 3.215759,
+            "count": 18944,
+            "avg": 0.03254709137457789,
+            "min": 0.003347,
+            "med": 0.028047,
+            "p(90)": 0.050455,
+            "p(95)": 0.06352769999999999,
+            "p(99)": 0.11123550999999973
+        },
+        "http_req_duration{endpoint:cart_clear}": {
+            "p(90)": 1.129474,
+            "p(95)": 1.547884,
+            "p(99)": 13.386193600000091,
+            "max": 32.389752,
+            "count": 1381,
+            "avg": 1.0326943787110785,
+            "min": 0.293915,
+            "med": 0.707245,
+            "thresholds": {
+                "avg<=400": false
+            }
+        },
+        "erros_aplicacao{endpoint:orders_get}": {
+            "passes": 0,
+            "fails": 134,
+            "thresholds": {
+                "rate<=0.01": false
+            },
+            "value": 0
+        },
+        "pedidos_criados": {
+            "count": 134,
+            "rate": 0.4613239803380716
+        },
+        "http_req_duration{endpoint:auth_me}": {
+            "p(90)": 1.6906716000000002,
+            "p(95)": 8.515057399999977,
+            "p(99)": 16.454794040000024,
+            "max": 28.983879,
+            "count": 453,
+            "avg": 1.730781953642386,
+            "min": 0.368831,
+            "med": 0.94005,
+            "thresholds": {
+                "avg<=400": false
+            }
+        },
+        "erros_aplicacao{endpoint:cart_add_item}": {
+            "passes": 0,
+            "fails": 1515,
+            "thresholds": {
+                "rate<=0.01": false
+            },
+            "value": 0
+        },
+        "http_req_duration{endpoint:orders_create}": {
+            "med": 51.4812025,
+            "p(90)": 54.25226900000002,
+            "p(95)": 61.255346149999994,
+            "p(99)": 66.67617111,
+            "max": 93.686667,
+            "count": 1160,
+            "avg": 52.43235576206897,
+            "min": 49.947086,
+            "thresholds": {
+                "avg<=400": false
+            }
+        },
+        "http_req_duration{endpoint:products_get}": {
+            "p(95)": 6.17105495000003,
+            "p(99)": 16.254351540000044,
+            "max": 24.287269,
+            "count": 2398,
+            "avg": 1.4313718532110087,
+            "min": 0.219025,
+            "med": 0.6909259999999999,
+            "p(90)": 1.3812924000000004,
+            "thresholds": {
+                "avg<=400": false
+            }
+        },
+        "erros_aplicacao{endpoint:auth_me}": {
+            "passes": 0,
+            "fails": 453,
+            "thresholds": {
+                "rate<=0.01": false
+            },
+            "value": 0
+        },
+        "http_req_failed": {
+            "passes": 1357,
+            "fails": 17587,
+            "value": 0.07163217905405406
+        },
+        "erros_aplicacao{endpoint:products_stock}": {
+            "passes": 0,
+            "fails": 2336,
+            "thresholds": {
+                "rate<=0.01": false
+            },
+            "value": 0
+        },
+        "http_req_duration{endpoint:search_products}": {
+            "med": 2001.5553525,
+            "p(90)": 2004.5307653,
+            "p(95)": 2012.3406559999999,
+            "p(99)": 2019.16170603,
+            "max": 2030.792948,
+            "count": 2398,
+            "avg": 1781.6136033519601,
+            "min": 50.206747,
+            "thresholds": {
+                "avg<=400": true
+            }
+        },
+        "http_reqs": {
+            "count": 18944,
+            "rate": 65.21881704122707
+        },
+        "http_req_duration{endpoint:orders_list}": {
+            "p(95)": 62.74457524999999,
+            "p(99)": 69.13499994000001,
+            "max": 79.890743,
+            "count": 1160,
+            "avg": 52.579172260344876,
+            "min": 49.765716,
+            "med": 51.3654075,
+            "p(90)": 55.00070250000001,
+            "thresholds": {
+                "avg<=400": false
+            }
+        },
+        "http_req_tls_handshaking": {
+            "p(90)": 0,
+            "p(95)": 0,
+            "p(99)": 0,
+            "max": 0,
+            "count": 18944,
+            "avg": 0,
+            "min": 0,
+            "med": 0
+        },
+        "checks": {
+            "fails": 1357,
+            "passes": 66386,
+            "value": 0.9799684100202235
+        },
+        "iteration_duration": {
+            "count": 3206,
+            "avg": 10776.732401889582,
+            "min": 3448.178598,
+            "med": 10994.2084255,
+            "p(90)": 15139.528297500001,
+            "p(95)": 15982.5707555,
+            "p(99)": 17473.5551611,
+            "max": 20313.909839
+        },
+        "usuarios_cadastrados": {
+            "count": 453,
+            "rate": 1.5595504708443764
+        },
+        "http_req_duration{expected_response:true}": {
+            "p(90)": 2001.0667398,
+            "p(95)": 2001.8360814,
+            "p(99)": 2008.84068704,
+            "max": 2501.802084,
+            "count": 17587,
+            "avg": 314.7317765900381,
+            "min": 0.173851,
+            "med": 1.092119
+        },
+        "http_req_duration{endpoint:orders_get}": {
+            "p(95)": 4.234807549999973,
+            "p(99)": 17.37449452,
+            "max": 18.242785,
+            "count": 134,
+            "avg": 1.786976156716418,
+            "min": 0.513395,
+            "med": 1.025748,
+            "p(90)": 1.9128246000000002,
+            "thresholds": {
+                "avg<=400": false
+            }
+        },
+        "http_req_duration{endpoint:users_me}": {
+            "p(99)": 18.428181920000004,
+            "max": 23.979567,
+            "count": 453,
+            "avg": 1.7928756512141268,
+            "min": 0.446078,
+            "med": 0.943635,
+            "p(90)": 1.867817,
+            "p(95)": 7.034458199999989,
+            "thresholds": {
+                "avg<=400": false
+            }
+        },
+        "http_req_waiting": {
+            "max": 2501.740317,
+            "count": 18944,
+            "avg": 295.8405426113285,
+            "min": 0.1405,
+            "med": 1.094506,
+            "p(90)": 2000.7702005,
+            "p(95)": 2001.6474675,
+            "p(99)": 2007.7838271
+        },
+        "vus": {
+            "min": 0,
+            "max": 150,
+            "value": 1
+        },
+        "vus_max": {
+            "max": 150,
+            "value": 150,
+            "min": 150
+        },
+        "data_sent": {
+            "count": 4229749,
+            "rate": 14561.825705305806
+        },
+        "data_received": {
+            "count": 16804404,
+            "rate": 57852.795078276205
+        },
+        "erros_aplicacao{endpoint:orders_create}": {
+            "passes": 1026,
+            "fails": 134,
+            "thresholds": {
+                "rate<=0.01": true
+            },
+            "value": 0.8844827586206897
+        },
+        "erros_aplicacao{endpoint:cart_clear}": {
+            "passes": 0,
+            "fails": 1381,
+            "thresholds": {
+                "rate<=0.01": false
+            },
+            "value": 0
+        },
+        "itens_adicionados_carrinho": {
+            "count": 1515,
+            "rate": 5.215715150837153
+        },
+        "http_req_duration{endpoint:products_stock}": {
+            "p(99)": 16.41903875000001,
+            "max": 29.994943,
+            "count": 2336,
+            "avg": 1.3873997084760257,
+            "min": 0.243621,
+            "med": 0.6667514999999999,
+            "p(90)": 1.407575,
+            "p(95)": 6.21865625,
+            "thresholds": {
+                "avg<=400": false
+            }
+        },
+        "duracao_jornada": {
+            "p(95)": 2818.251104,
+            "p(99)": 2828.4798418,
+            "max": 4517.976446,
+            "count": 3206,
+            "avg": 1747.0515887925753,
+            "min": 36.372434,
+            "med": 2111.0668365,
+            "p(90)": 2809.2745945
+        },
+        "http_req_connecting": {
+            "avg": 0.004105928103885132,
+            "min": 0,
+            "med": 0,
+            "p(90)": 0,
+            "p(95)": 0,
+            "p(99)": 0,
+            "max": 6.52017,
+            "count": 18944
+        },
+        "http_req_receiving": {
+            "avg": 0.07594325242820935,
+            "min": 0.007337,
+            "med": 0.060962,
+            "p(90)": 0.12259060000000004,
+            "p(95)": 0.15035084999999995,
+            "p(99)": 0.34706900999999984,
+            "max": 3.195016,
+            "count": 18944
+        },
+        "erros_aplicacao{endpoint:products_list}": {
+            "passes": 0,
+            "fails": 1593,
+            "thresholds": {
+                "rate<=0.01": false
+            },
+            "value": 0
+        },
+        "http_req_duration{endpoint:cart_get}": {
+            "count": 1515,
+            "avg": 1.6476991240924073,
+            "min": 0.37474,
+            "med": 0.952665,
+            "p(90)": 1.6357282000000026,
+            "p(95)": 5.407318699999991,
+            "p(99)": 17.270997679999976,
+            "max": 25.674737,
+            "thresholds": {
+                "avg<=400": false
+            }
+        },
+        "erros_aplicacao{endpoint:search_products}": {
+            "passes": 0,
+            "fails": 2398,
+            "thresholds": {
+                "rate<=0.01": false
+            },
+            "value": 0
+        },
+        "http_req_duration": {
+            "avg": 295.9490329551312,
+            "min": 0.173851,
+            "med": 1.2212390000000002,
+            "p(90)": 2000.8778733000001,
+            "p(95)": 2001.77148545,
+            "p(99)": 2007.88817194,
+            "max": 2501.802084,
+            "count": 18944
+        },
+        "reuso_token_jwt": {
+            "rate": 26.75334814333697,
+            "count": 7771
+        },
+        "erros_aplicacao{endpoint:products_get}": {
+            "passes": 0,
+            "fails": 2398,
+            "thresholds": {
+                "rate<=0.01": false
+            },
+            "value": 0
+        }
+    },
+    "setup_data": {
+        "runId": "mxmhjeup3ya",
+        "categoriasPorNome": {
+            "Sports 5": 47,
+            "Audio": 8,
+            "Books 3": 25,
+            "Books 5": 45,
+            "Fashion": 10,
+            "Home 5": 46,
+            "Smartphones": 3,
+            "Sports 2": 17,
+            "Books 2": 15,
+            "Computers": 2,
+            "Fashion 4": 40,
+            "Fashion 5": 50,
+            "Gaming 3": 24,
+            "Home 2": 16,
+            "Home 3": 26,
+            "Kitchen 3": 29,
+            "Audio 2": 18,
+            "Computers 5": 42,
+            "Electronics 4": 31,
+            "Electronics 5": 41,
+            "Gaming 5": 44,
+            "Kitchen 5": 49,
+            "Sports": 7,
+            "Sports 4": 37,
+            "Computers 2": 12,
+            "Computers 4": 32,
+            "Electronics": 1,
+            "Kitchen 4": 39,
+            "Audio 3": 28,
+            "Audio 5": 48,
+            "Electronics 2": 11,
+            "Fashion 3": 30,
+            "Gaming 2": 14,
+            "Home": 6,
+            "Home 4": 36,
+            "Kitchen 2": 19,
+            "Computers 3": 22,
+            "Fashion 2": 20,
+            "Smartphones 5": 43,
+            "Electronics 3": 21,
+            "Kitchen": 9,
+            "Smartphones 4": 33,
+            "Sports 3": 27,
+            "Audio 4": 38,
+            "Books": 5,
+            "Books 4": 35,
+            "Gaming": 4,
+            "Gaming 4": 34,
+            "Smartphones 2": 13,
+            "Smartphones 3": 23
+        },
+        "compradores": [
+            {
+                "userId": 101,
+                "email": "k6.mxmhjeup3ya.setup.vu0.1.tfod@k6.perf.test",
+                "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjEwMSwiaWF0IjoxNzk3MjA1MTQyLCJleHAiOjE3OTcyMzM5NDJ9.Q6_2uJBaTyJr4onhMyCUBu_2HmySQpLzaO1mgWXaEbg"
+            },
+            {
+                "email": "k6.mxmhjeup3ya.setup.vu0.2.i161@k6.perf.test",
+                "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjEwMiwiaWF0IjoxNzk3MjA1MTQyLCJleHAiOjE3OTcyMzM5NDJ9.fLb3PUCBArHT6jYTNx3LPAXr3yO7VmXQqNjsbRstoMg",
+                "userId": 102
+            },
+            {
+                "email": "k6.mxmhjeup3ya.setup.vu0.3.otnd@k6.perf.test",
+                "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjEwMywiaWF0IjoxNzk3MjA1MTQyLCJleHAiOjE3OTcyMzM5NDJ9.kzZIfEVgq8fGao0npfnxWYp_RUx3_RCercKhy8qPRhs",
+                "userId": 103
+            },
+            {
+                "email": "k6.mxmhjeup3ya.setup.vu0.4.cv56@k6.perf.test",
+                "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjEwNCwiaWF0IjoxNzk3MjA1MTQyLCJleHAiOjE3OTcyMzM5NDJ9.bwpu_fE4XlOdrJ8-exGaUQca2ZdAGxlNINAO97NBArw",
+                "userId": 104
+            },
+            {
+                "email": "k6.mxmhjeup3ya.setup.vu0.5.7o5x@k6.perf.test",
+                "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjEwNSwiaWF0IjoxNzk3MjA1MTQyLCJleHAiOjE3OTcyMzM5NDJ9.-Wyx0taKsgB8lBzXqTofPUEgRYJZXGjZfq-sCUSXRpk",
+                "userId": 105
+            },
+            {
+                "email": "k6.mxmhjeup3ya.setup.vu0.6.ofqt@k6.perf.test",
+                "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjEwNiwiaWF0IjoxNzk3MjA1MTQyLCJleHAiOjE3OTcyMzM5NDJ9.KO1VeeQGno5hzqrTR2VIA0Ph5r9cTYEpgnDtiTe_KYc",
+                "userId": 106
+            },
+            {
+                "email": "k6.mxmhjeup3ya.setup.vu0.7.g1g2@k6.perf.test",
+                "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjEwNywiaWF0IjoxNzk3MjA1MTQyLCJleHAiOjE3OTcyMzM5NDJ9.bpT0XUH2Baj6tuwALAQSrTerek1TnmFvBWWnSxiWDeU",
+                "userId": 107
+            },
+            {
+                "userId": 108,
+                "email": "k6.mxmhjeup3ya.setup.vu0.8.3a10@k6.perf.test",
+                "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjEwOCwiaWF0IjoxNzk3MjA1MTQyLCJleHAiOjE3OTcyMzM5NDJ9.WIRzWhUbcYRLhXSfMYtpZM9kczP5Tckc54vfr8i27Rw"
+            },
+            {
+                "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjEwOSwiaWF0IjoxNzk3MjA1MTQyLCJleHAiOjE3OTcyMzM5NDJ9.c8MaOtnBhUclOeC8TvjQNVHX6kBCSBplwHfMvzuotjQ",
+                "userId": 109,
+                "email": "k6.mxmhjeup3ya.setup.vu0.9.1nru@k6.perf.test"
+            },
+            {
+                "email": "k6.mxmhjeup3ya.setup.vu0.10.hm09@k6.perf.test",
+                "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjExMCwiaWF0IjoxNzk3MjA1MTQyLCJleHAiOjE3OTcyMzM5NDJ9.d-KTUzSNbhsB7jACzqngscuXasNOD52TjdDhYh9WHyE",
+                "userId": 110
+            },
+            {
+                "userId": 111,
+                "email": "k6.mxmhjeup3ya.setup.vu0.11.azam@k6.perf.test",
+                "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjExMSwiaWF0IjoxNzk3MjA1MTQyLCJleHAiOjE3OTcyMzM5NDJ9.ty209Y1z4OZxkCKOyWypxZDLSiw0-Aw8UcBRRRBYok4"
+            },
+            {
+                "email": "k6.mxmhjeup3ya.setup.vu0.12.by35@k6.perf.test",
+                "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjExMiwiaWF0IjoxNzk3MjA1MTQyLCJleHAiOjE3OTcyMzM5NDJ9.GRprh5o5nEQOtDiWs9r7_DZ1xvASNIZ6l7rTxaWhtqk",
+                "userId": 112
+            },
+            {
+                "userId": 113,
+                "email": "k6.mxmhjeup3ya.setup.vu0.13.46tw@k6.perf.test",
+                "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjExMywiaWF0IjoxNzk3MjA1MTQyLCJleHAiOjE3OTcyMzM5NDJ9.Sd0_WFpdLha_bQx02vLmapmw3LCVc-ORICTPXRp15YM"
+            },
+            {
+                "email": "k6.mxmhjeup3ya.setup.vu0.14.yovj@k6.perf.test",
+                "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjExNCwiaWF0IjoxNzk3MjA1MTQyLCJleHAiOjE3OTcyMzM5NDJ9.NF19-6s3dIH6b1VRnbh_PJT4RAswk1774Iqwn9f-exw",
+                "userId": 114
+            },
+            {
+                "userId": 115,
+                "email": "k6.mxmhjeup3ya.setup.vu0.15.zpu1@k6.perf.test",
+                "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjExNSwiaWF0IjoxNzk3MjA1MTQyLCJleHAiOjE3OTcyMzM5NDJ9._3je_R-UpuggkOelDZqHuF4sntpEiryaUlFwdpdzKFo"
+            },
+            {
+                "email": "k6.mxmhjeup3ya.setup.vu0.16.upze@k6.perf.test",
+                "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjExNiwiaWF0IjoxNzk3MjA1MTQyLCJleHAiOjE3OTcyMzM5NDJ9.SdwyaVKtAnxTLMHWWOYXmxbelL2inPlEDEqC2KVR8m4",
+                "userId": 116
+            },
+            {
+                "email": "k6.mxmhjeup3ya.setup.vu0.17.ihde@k6.perf.test",
+                "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjExNywiaWF0IjoxNzk3MjA1MTQyLCJleHAiOjE3OTcyMzM5NDJ9.D0uFphCuc7Yz--eg4U7Z6KHKJQln2NvxqxEhbEztZIM",
+                "userId": 117
+            },
+            {
+                "email": "k6.mxmhjeup3ya.setup.vu0.18.jrtz@k6.perf.test",
+                "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjExOCwiaWF0IjoxNzk3MjA1MTQyLCJleHAiOjE3OTcyMzM5NDJ9.ZghtDxHAzvpS0a2ZljKTny6XtFgCdHc1htKC1wWpHLA",
+                "userId": 118
+            },
+            {
+                "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjExOSwiaWF0IjoxNzk3MjA1MTQyLCJleHAiOjE3OTcyMzM5NDJ9.zimr1xkkOHBPzCqXi-n_Y2WFu2-eFP2uV7I2c2q6ewQ",
+                "userId": 119,
+                "email": "k6.mxmhjeup3ya.setup.vu0.19.hbp7@k6.perf.test"
+            },
+            {
+                "email": "k6.mxmhjeup3ya.setup.vu0.20.gjv9@k6.perf.test",
+                "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjEyMCwiaWF0IjoxNzk3MjA1MTQzLCJleHAiOjE3OTcyMzM5NDN9.aA7bVVCWuf5iuzAKXPgZjLyzIs3X10mlmaxvxcch6YE",
+                "userId": 120
+            },
+            {
+                "email": "k6.mxmhjeup3ya.setup.vu0.21.kkco@k6.perf.test",
+                "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjEyMSwiaWF0IjoxNzk3MjA1MTQzLCJleHAiOjE3OTcyMzM5NDN9.4KAHLdEPgdlsRMFKwyuAog82ZLRFfx79fjKH4jcPlcA",
+                "userId": 121
+            },
+            {
+                "userId": 122,
+                "email": "k6.mxmhjeup3ya.setup.vu0.22.d8ct@k6.perf.test",
+                "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjEyMiwiaWF0IjoxNzk3MjA1MTQzLCJleHAiOjE3OTcyMzM5NDN9.G81aq19ThRT4Aj1tJSYG-uCcF23_Gpf1582PoRJ6CjM"
+            },
+            {
+                "email": "k6.mxmhjeup3ya.setup.vu0.23.cnha@k6.perf.test",
+                "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjEyMywiaWF0IjoxNzk3MjA1MTQzLCJleHAiOjE3OTcyMzM5NDN9.DwcttXfB8I0emuTM1lufbxfQCv8JSG2wfehDe7jRJoA",
+                "userId": 123
+            },
+            {
+                "email": "k6.mxmhjeup3ya.setup.vu0.24.yhbu@k6.perf.test",
+                "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjEyNCwiaWF0IjoxNzk3MjA1MTQzLCJleHAiOjE3OTcyMzM5NDN9.rr2MK726sbzJ-H31EZ3YBmvqwPXriCw5c63H_6vy_f8",
+                "userId": 124
+            },
+            {
+                "email": "k6.mxmhjeup3ya.setup.vu0.25.kcp6@k6.perf.test",
+                "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjEyNSwiaWF0IjoxNzk3MjA1MTQzLCJleHAiOjE3OTcyMzM5NDN9.4XMIVPM6srJgs-c2j05T0eEG2qtweFAMQsx0r2yJlC0",
+                "userId": 125
+            },
+            {
+                "userId": 126,
+                "email": "k6.mxmhjeup3ya.setup.vu0.26.y23x@k6.perf.test",
+                "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjEyNiwiaWF0IjoxNzk3MjA1MTQzLCJleHAiOjE3OTcyMzM5NDN9.0gsXTNOTkbTn7MpgLxQlRERxqL2V_iPvCATrwdQS3vE"
+            },
+            {
+                "email": "k6.mxmhjeup3ya.setup.vu0.27.k8pv@k6.perf.test",
+                "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjEyNywiaWF0IjoxNzk3MjA1MTQzLCJleHAiOjE3OTcyMzM5NDN9.nyZBlwcKrpdQaNIU9DL1tazSLVqgyhnIc1TPbKlb4s4",
+                "userId": 127
+            },
+            {
+                "email": "k6.mxmhjeup3ya.setup.vu0.28.3z7l@k6.perf.test",
+                "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjEyOCwiaWF0IjoxNzk3MjA1MTQzLCJleHAiOjE3OTcyMzM5NDN9.qgrhcLlzhvYiSKjsxLoY27XEblZB1rOv0F38gJJgjxk",
+                "userId": 128
+            },
+            {
+                "email": "k6.mxmhjeup3ya.setup.vu0.29.06jf@k6.perf.test",
+                "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjEyOSwiaWF0IjoxNzk3MjA1MTQzLCJleHAiOjE3OTcyMzM5NDN9.KiLGFcjZ4ObmtQKBFFbsEfiRg_in6LORF5qlkM6DEc0",
+                "userId": 129
+            },
+            {
+                "email": "k6.mxmhjeup3ya.setup.vu0.30.0wvg@k6.perf.test",
+                "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjEzMCwiaWF0IjoxNzk3MjA1MTQzLCJleHAiOjE3OTcyMzM5NDN9.Flyo4KP2Dj_e_9Cr7m7OZeuL4To41Mz1rgtIxBnrec4",
+                "userId": 130
+            },
+            {
+                "userId": 131,
+                "email": "k6.mxmhjeup3ya.setup.vu0.31.k40h@k6.perf.test",
+                "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjEzMSwiaWF0IjoxNzk3MjA1MTQzLCJleHAiOjE3OTcyMzM5NDN9.hfAcZiZ0NyTFv-aTXMP5PxP1Y_buOA8DwGBlwrAWOCs"
+            },
+            {
+                "userId": 132,
+                "email": "k6.mxmhjeup3ya.setup.vu0.32.tnn1@k6.perf.test",
+                "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjEzMiwiaWF0IjoxNzk3MjA1MTQzLCJleHAiOjE3OTcyMzM5NDN9.hllgsrJX0ms2ltI_jJc0KdpgiYD2_LDirhiv1J4dTfc"
+            },
+            {
+                "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjEzMywiaWF0IjoxNzk3MjA1MTQzLCJleHAiOjE3OTcyMzM5NDN9.H8amBAkNsZWxUjkdG26PFzpuJcGQ5EX5syZaOUFxsps",
+                "userId": 133,
+                "email": "k6.mxmhjeup3ya.setup.vu0.33.i6i6@k6.perf.test"
+            },
+            {
+                "email": "k6.mxmhjeup3ya.setup.vu0.34.0odk@k6.perf.test",
+                "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjEzNCwiaWF0IjoxNzk3MjA1MTQzLCJleHAiOjE3OTcyMzM5NDN9.O2ujP-gC9h5tvpgIgAhHCGJbGR3nyH4FprDwH1gLpdk",
+                "userId": 134
+            },
+            {
+                "email": "k6.mxmhjeup3ya.setup.vu0.35.m1h6@k6.perf.test",
+                "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjEzNSwiaWF0IjoxNzk3MjA1MTQzLCJleHAiOjE3OTcyMzM5NDN9.But_Lx6C53et1zU3B_A_xGXr4rTNk2CuZ7Xu5hlE6Gg",
+                "userId": 135
+            },
+            {
+                "email": "k6.mxmhjeup3ya.setup.vu0.36.3sxw@k6.perf.test",
+                "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjEzNiwiaWF0IjoxNzk3MjA1MTQzLCJleHAiOjE3OTcyMzM5NDN9.ahbwzClE3y8P-nSzSqCleuAmq8h7QeH_qIQhoymafrs",
+                "userId": 136
+            },
+            {
+                "email": "k6.mxmhjeup3ya.setup.vu0.37.4534@k6.perf.test",
+                "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjEzNywiaWF0IjoxNzk3MjA1MTQzLCJleHAiOjE3OTcyMzM5NDN9.RAN166kkCbwBPEFMv5vyoOrVnPtlGS7gFLy_S9OacKY",
+                "userId": 137
+            },
+            {
+                "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjEzOCwiaWF0IjoxNzk3MjA1MTQzLCJleHAiOjE3OTcyMzM5NDN9.0J0_uT1juV_fG_vaZJQDrBgJTDwC6P49c9776FJhVqE",
+                "userId": 138,
+                "email": "k6.mxmhjeup3ya.setup.vu0.38.41qe@k6.perf.test"
+            },
+            {
+                "email": "k6.mxmhjeup3ya.setup.vu0.39.39uv@k6.perf.test",
+                "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjEzOSwiaWF0IjoxNzk3MjA1MTQzLCJleHAiOjE3OTcyMzM5NDN9.qfrPp3_jHJh87knkHZ_ZIuFNaD4cOnTQa5ooG3QGeXI",
+                "userId": 139
+            },
+            {
+                "email": "k6.mxmhjeup3ya.setup.vu0.40.k06o@k6.perf.test",
+                "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjE0MCwiaWF0IjoxNzk3MjA1MTQzLCJleHAiOjE3OTcyMzM5NDN9.BlF4sIXLi5o9mjXojF7ZgROlfoDfS7TRmxKERynRrbQ",
+                "userId": 140
+            },
+            {
+                "email": "k6.mxmhjeup3ya.setup.vu0.41.wsmb@k6.perf.test",
+                "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjE0MSwiaWF0IjoxNzk3MjA1MTQzLCJleHAiOjE3OTcyMzM5NDN9.jhcPqFLC91TrVye3w1uCDYZJXT_oOh5tDiX-QTK4aqg",
+                "userId": 141
+            },
+            {
+                "userId": 142,
+                "email": "k6.mxmhjeup3ya.setup.vu0.42.poim@k6.perf.test",
+                "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjE0MiwiaWF0IjoxNzk3MjA1MTQzLCJleHAiOjE3OTcyMzM5NDN9.4wediDmsmQd8t3HI8bmQyQdg7tUb0y1WIhKqUBppteU"
+            },
+            {
+                "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjE0MywiaWF0IjoxNzk3MjA1MTQzLCJleHAiOjE3OTcyMzM5NDN9.Z-Ay80Xf6HBQItldpFIQGdQAmSk49VmN7wjm74iZnT4",
+                "userId": 143,
+                "email": "k6.mxmhjeup3ya.setup.vu0.43.psve@k6.perf.test"
+            },
+            {
+                "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjE0NCwiaWF0IjoxNzk3MjA1MTQzLCJleHAiOjE3OTcyMzM5NDN9.fkdKNUBGNwSDuoPh4hE2-k2Nxva_7dCG72c4nZTTXtI",
+                "userId": 144,
+                "email": "k6.mxmhjeup3ya.setup.vu0.44.1vgb@k6.perf.test"
+            },
+            {
+                "email": "k6.mxmhjeup3ya.setup.vu0.45.fig6@k6.perf.test",
+                "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjE0NSwiaWF0IjoxNzk3MjA1MTQzLCJleHAiOjE3OTcyMzM5NDN9.joCpElnoO3zs5r1mOErHIhIVAdmat8n8SB_JTc4gm9M",
+                "userId": 145
+            },
+            {
+                "email": "k6.mxmhjeup3ya.setup.vu0.46.vng0@k6.perf.test",
+                "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjE0NiwiaWF0IjoxNzk3MjA1MTQzLCJleHAiOjE3OTcyMzM5NDN9.R4njbEhS7zQaNIK_fY95n2fhMZK4rBI5sM73JprgIRc",
+                "userId": 146
+            },
+            {
+                "email": "k6.mxmhjeup3ya.setup.vu0.47.g6r6@k6.perf.test",
+                "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjE0NywiaWF0IjoxNzk3MjA1MTQ0LCJleHAiOjE3OTcyMzM5NDR9.t10TTcUY36ZxJsCuUJkNdnbrPMhAp5__DC_8fFuVMSA",
+                "userId": 147
+            },
+            {
+                "email": "k6.mxmhjeup3ya.setup.vu0.48.3qu1@k6.perf.test",
+                "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjE0OCwiaWF0IjoxNzk3MjA1MTQ0LCJleHAiOjE3OTcyMzM5NDR9.ADCocd4iooiJLvS1aEAHAZJHZ-jMJQ-UwavAJTfkIQo",
+                "userId": 148
+            },
+            {
+                "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjE0OSwiaWF0IjoxNzk3MjA1MTQ0LCJleHAiOjE3OTcyMzM5NDR9.cBxP8IUj6XhtzGeZ3Z78XJE4UTH56QsERnrBF14ZY-U",
+                "userId": 149,
+                "email": "k6.mxmhjeup3ya.setup.vu0.49.o0sh@k6.perf.test"
+            },
+            {
+                "email": "k6.mxmhjeup3ya.setup.vu0.50.21dd@k6.perf.test",
+                "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjE1MCwiaWF0IjoxNzk3MjA1MTQ0LCJleHAiOjE3OTcyMzM5NDR9._Bx2lzrueDWSJ1ZxEL8E-MMINE9zTgoEDEArsLoZUOE",
+                "userId": 150
+            },
+            {
+                "email": "k6.mxmhjeup3ya.setup.vu0.51.h587@k6.perf.test",
+                "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjE1MSwiaWF0IjoxNzk3MjA1MTQ0LCJleHAiOjE3OTcyMzM5NDR9.g9Y83VbiLeehDv0KSQoEupZTx2NFlGMH5fN3GalQzd4",
+                "userId": 151
+            },
+            {
+                "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjE1MiwiaWF0IjoxNzk3MjA1MTQ0LCJleHAiOjE3OTcyMzM5NDR9.ZvoOWy7Ijg8z2LSi3sQf8gOWzzRz0wmrxE05PtvPN7k",
+                "userId": 152,
+                "email": "k6.mxmhjeup3ya.setup.vu0.52.vo6p@k6.perf.test"
+            },
+            {
+                "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjE1MywiaWF0IjoxNzk3MjA1MTQ0LCJleHAiOjE3OTcyMzM5NDR9.eiagekVS2g78e_eOrxJmghzpnBGaf3_kDzofJ3Ji1IM",
+                "userId": 153,
+                "email": "k6.mxmhjeup3ya.setup.vu0.53.0k4b@k6.perf.test"
+            },
+            {
+                "email": "k6.mxmhjeup3ya.setup.vu0.54.3few@k6.perf.test",
+                "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjE1NCwiaWF0IjoxNzk3MjA1MTQ0LCJleHAiOjE3OTcyMzM5NDR9.gos9LnRRp2aFfVV7LUiOrPtkvS07-B1cUGUNBBPrICM",
+                "userId": 154
+            },
+            {
+                "email": "k6.mxmhjeup3ya.setup.vu0.55.98z2@k6.perf.test",
+                "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjE1NSwiaWF0IjoxNzk3MjA1MTQ0LCJleHAiOjE3OTcyMzM5NDR9.UCJb0VmKHpi-Bb0WQR8EjBOYIKmlxGKsME6y3LcEBJw",
+                "userId": 155
+            },
+            {
+                "email": "k6.mxmhjeup3ya.setup.vu0.56.qiup@k6.perf.test",
+                "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjE1NiwiaWF0IjoxNzk3MjA1MTQ0LCJleHAiOjE3OTcyMzM5NDR9.Vl_alrTXPLtXl5duXGMMTPNaot33yue84tR9GTPatJA",
+                "userId": 156
+            },
+            {
+                "userId": 157,
+                "email": "k6.mxmhjeup3ya.setup.vu0.57.v5lp@k6.perf.test",
+                "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjE1NywiaWF0IjoxNzk3MjA1MTQ0LCJleHAiOjE3OTcyMzM5NDR9.T6nr0uU0RGNX_DqnkGUoNPqwbPIm5iHJEz0-ePvWiJs"
+            },
+            {
+                "email": "k6.mxmhjeup3ya.setup.vu0.58.697d@k6.perf.test",
+                "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjE1OCwiaWF0IjoxNzk3MjA1MTQ0LCJleHAiOjE3OTcyMzM5NDR9.alyxb2EYml8AAcXbNbEcG5iIL2dMLqieHRd8bar6rq4",
+                "userId": 158
+            },
+            {
+                "email": "k6.mxmhjeup3ya.setup.vu0.59.u3yk@k6.perf.test",
+                "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjE1OSwiaWF0IjoxNzk3MjA1MTQ0LCJleHAiOjE3OTcyMzM5NDR9.NsraQOp4gaUlQnUDW_fALQ_1H8NbRBig7dDJae-37t4",
+                "userId": 159
+            },
+            {
+                "email": "k6.mxmhjeup3ya.setup.vu0.60.ou6k@k6.perf.test",
+                "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjE2MCwiaWF0IjoxNzk3MjA1MTQ0LCJleHAiOjE3OTcyMzM5NDR9.93964Umr6X2L80OXANP4tB7sysOMBPaKiOEefCpJTs8",
+                "userId": 160
+            },
+            {
+                "email": "k6.mxmhjeup3ya.setup.vu0.61.bo8u@k6.perf.test",
+                "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjE2MSwiaWF0IjoxNzk3MjA1MTQ0LCJleHAiOjE3OTcyMzM5NDR9.mLZHHQAklmcP1W3hobVIVw-aWVU0cvTZKz0HOE-bVh8",
+                "userId": 161
+            },
+            {
+                "email": "k6.mxmhjeup3ya.setup.vu0.62.7zjj@k6.perf.test",
+                "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjE2MiwiaWF0IjoxNzk3MjA1MTQ0LCJleHAiOjE3OTcyMzM5NDR9.Zbt51_fRabY_FcnIOL8oMBMipyJLEthCDpIDcg0cCgo",
+                "userId": 162
+            },
+            {
+                "email": "k6.mxmhjeup3ya.setup.vu0.63.pfmq@k6.perf.test",
+                "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjE2MywiaWF0IjoxNzk3MjA1MTQ0LCJleHAiOjE3OTcyMzM5NDR9.amB9WLIW1jtLOG-4LvId0Pz6WgUyg66fZtAwRJo3GMo",
+                "userId": 163
+            },
+            {
+                "email": "k6.mxmhjeup3ya.setup.vu0.64.x897@k6.perf.test",
+                "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjE2NCwiaWF0IjoxNzk3MjA1MTQ0LCJleHAiOjE3OTcyMzM5NDR9.7FXwqXEWErtoTVNw9cpVI_v6NjeBq9d0CCrQRT4CdrQ",
+                "userId": 164
+            },
+            {
+                "email": "k6.mxmhjeup3ya.setup.vu0.65.91qc@k6.perf.test",
+                "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjE2NSwiaWF0IjoxNzk3MjA1MTQ0LCJleHAiOjE3OTcyMzM5NDR9.2at28Q0thh8dn8qpou5tgfECmN6lKccpuC9racErxFY",
+                "userId": 165
+            },
+            {
+                "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjE2NiwiaWF0IjoxNzk3MjA1MTQ0LCJleHAiOjE3OTcyMzM5NDR9.BrR2jMI_UYfVlbQd5bVdRZR683F1NmIGPpcyjzv6BKM",
+                "userId": 166,
+                "email": "k6.mxmhjeup3ya.setup.vu0.66.bpce@k6.perf.test"
+            },
+            {
+                "email": "k6.mxmhjeup3ya.setup.vu0.67.iv8w@k6.perf.test",
+                "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjE2NywiaWF0IjoxNzk3MjA1MTQ0LCJleHAiOjE3OTcyMzM5NDR9.pJtLYEabhZ2UlzIIzOhMT15mjZhJ8W8jqqtbi0cVgl8",
+                "userId": 167
+            },
+            {
+                "email": "k6.mxmhjeup3ya.setup.vu0.68.mjvf@k6.perf.test",
+                "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjE2OCwiaWF0IjoxNzk3MjA1MTQ0LCJleHAiOjE3OTcyMzM5NDR9.rQLCDDuYzn1gZGSNT2vNgxjD5o2nwJnXTP_LUd7_kp0",
+                "userId": 168
+            },
+            {
+                "email": "k6.mxmhjeup3ya.setup.vu0.69.7pdm@k6.perf.test",
+                "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjE2OSwiaWF0IjoxNzk3MjA1MTQ0LCJleHAiOjE3OTcyMzM5NDR9.cx2G3GS7RSRfpJL059PsdMNtL0vFAz8QdWMfXjG-qDQ",
+                "userId": 169
+            },
+            {
+                "email": "k6.mxmhjeup3ya.setup.vu0.70.nh2g@k6.perf.test",
+                "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjE3MCwiaWF0IjoxNzk3MjA1MTQ0LCJleHAiOjE3OTcyMzM5NDR9.Isek0iw5lfvihiZ0RCAe8EbnBEBlxIxcZb3lXrZqtYE",
+                "userId": 170
+            },
+            {
+                "email": "k6.mxmhjeup3ya.setup.vu0.71.m00g@k6.perf.test",
+                "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjE3MSwiaWF0IjoxNzk3MjA1MTQ0LCJleHAiOjE3OTcyMzM5NDR9.9rJOgsun-nIpJ_BIuUmm7C8J-CppwcVnCx5yq4hTJPA",
+                "userId": 171
+            },
+            {
+                "userId": 172,
+                "email": "k6.mxmhjeup3ya.setup.vu0.72.n6sz@k6.perf.test",
+                "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjE3MiwiaWF0IjoxNzk3MjA1MTQ0LCJleHAiOjE3OTcyMzM5NDR9.OM7NdHxuADOMWw7Qx8rRe8DaCsJYFLNpCR9haWyzCeo"
+            },
+            {
+                "email": "k6.mxmhjeup3ya.setup.vu0.73.xh47@k6.perf.test",
+                "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjE3MywiaWF0IjoxNzk3MjA1MTQ0LCJleHAiOjE3OTcyMzM5NDR9.mX7LLJAgrFMCMp76HAIJ-GpgtNYg3pC4atRRAwnLXEY",
+                "userId": 173
+            },
+            {
+                "email": "k6.mxmhjeup3ya.setup.vu0.74.xhvm@k6.perf.test",
+                "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjE3NCwiaWF0IjoxNzk3MjA1MTQ0LCJleHAiOjE3OTcyMzM5NDR9.7z4hHnvdJNdP8aWdUbKjDC0lBG-nfQdiWdX7ot-U4TY",
+                "userId": 174
+            },
+            {
+                "email": "k6.mxmhjeup3ya.setup.vu0.75.l2vq@k6.perf.test",
+                "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjE3NSwiaWF0IjoxNzk3MjA1MTQ1LCJleHAiOjE3OTcyMzM5NDV9.XG-RGhkA1qZ3X-js-XbMncIMrpEN8S7XTWRf-l0AhDM",
+                "userId": 175
+            },
+            {
+                "userId": 176,
+                "email": "k6.mxmhjeup3ya.setup.vu0.76.upjx@k6.perf.test",
+                "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjE3NiwiaWF0IjoxNzk3MjA1MTQ1LCJleHAiOjE3OTcyMzM5NDV9.hTcSQ_DhKpddAD-zlpx2ziVdhCzhpjUVsWGPjJINCP8"
+            },
+            {
+                "email": "k6.mxmhjeup3ya.setup.vu0.77.4yxl@k6.perf.test",
+                "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjE3NywiaWF0IjoxNzk3MjA1MTQ1LCJleHAiOjE3OTcyMzM5NDV9.z4Ry6CAZg9j8kjbAuboSb4SnljlKapamP5-EsMXzPhQ",
+                "userId": 177
+            },
+            {
+                "email": "k6.mxmhjeup3ya.setup.vu0.78.stks@k6.perf.test",
+                "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjE3OCwiaWF0IjoxNzk3MjA1MTQ1LCJleHAiOjE3OTcyMzM5NDV9.Kh611eXHA-Y0vUiTd-nH8bnFXsuFworMOJkhAHkSD3I",
+                "userId": 178
+            },
+            {
+                "email": "k6.mxmhjeup3ya.setup.vu0.79.2vlw@k6.perf.test",
+                "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjE3OSwiaWF0IjoxNzk3MjA1MTQ1LCJleHAiOjE3OTcyMzM5NDV9.dFCYAbkjGmJvXSyx7qtk8x4Oxv8Q9WuXDZU1CgJoZvw",
+                "userId": 179
+            },
+            {
+                "email": "k6.mxmhjeup3ya.setup.vu0.80.welr@k6.perf.test",
+                "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjE4MCwiaWF0IjoxNzk3MjA1MTQ1LCJleHAiOjE3OTcyMzM5NDV9.5C33qxzqhz7rIfDYsUWmqT0sf787BDQuerqobK7J5-4",
+                "userId": 180
+            },
+            {
+                "email": "k6.mxmhjeup3ya.setup.vu0.81.im4n@k6.perf.test",
+                "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjE4MSwiaWF0IjoxNzk3MjA1MTQ1LCJleHAiOjE3OTcyMzM5NDV9.dd9Yx36n_0fDlwHHCFTj8ApKjf6JOQ6pXoKcewcPnO0",
+                "userId": 181
+            },
+            {
+                "email": "k6.mxmhjeup3ya.setup.vu0.82.mu43@k6.perf.test",
+                "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjE4MiwiaWF0IjoxNzk3MjA1MTQ1LCJleHAiOjE3OTcyMzM5NDV9.dhY4whBOFNJonM2U0L_7ByKipLpV524fmudeFHd6-fw",
+                "userId": 182
+            },
+            {
+                "email": "k6.mxmhjeup3ya.setup.vu0.83.zh1a@k6.perf.test",
+                "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjE4MywiaWF0IjoxNzk3MjA1MTQ1LCJleHAiOjE3OTcyMzM5NDV9.ZAx3chvrnzbiqIXW46yYCQbo5kNeScdGiw8Asxs6L3I",
+                "userId": 183
+            },
+            {
+                "email": "k6.mxmhjeup3ya.setup.vu0.84.gjoa@k6.perf.test",
+                "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjE4NCwiaWF0IjoxNzk3MjA1MTQ1LCJleHAiOjE3OTcyMzM5NDV9.yiT9Wy5pYMfy1LxNcyQyGvahXJlETAB9fJkFozZcAOo",
+                "userId": 184
+            },
+            {
+                "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjE4NSwiaWF0IjoxNzk3MjA1MTQ1LCJleHAiOjE3OTcyMzM5NDV9.hfLg4WaF18_JukOiAXi296O4TQhuQuoHqWHQHCXyL_Y",
+                "userId": 185,
+                "email": "k6.mxmhjeup3ya.setup.vu0.85.8otq@k6.perf.test"
+            },
+            {
+                "email": "k6.mxmhjeup3ya.setup.vu0.86.pmot@k6.perf.test",
+                "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjE4NiwiaWF0IjoxNzk3MjA1MTQ1LCJleHAiOjE3OTcyMzM5NDV9.yu35hcwgBb4rnhxH8PQGfchrATYpXNAQyfa3mLRtdn0",
+                "userId": 186
+            },
+            {
+                "email": "k6.mxmhjeup3ya.setup.vu0.87.fgtj@k6.perf.test",
+                "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjE4NywiaWF0IjoxNzk3MjA1MTQ1LCJleHAiOjE3OTcyMzM5NDV9.t8e3RM-cDqWqcLDtqihLiSFeufR_mxVrA1bz90nwhmE",
+                "userId": 187
+            },
+            {
+                "email": "k6.mxmhjeup3ya.setup.vu0.88.7e5o@k6.perf.test",
+                "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjE4OCwiaWF0IjoxNzk3MjA1MTQ1LCJleHAiOjE3OTcyMzM5NDV9.lLZ7-aE4SCFK3kSYl_ytzi_5mtDkJQccFxFMm4Yb9qA",
+                "userId": 188
+            },
+            {
+                "email": "k6.mxmhjeup3ya.setup.vu0.89.mj3h@k6.perf.test",
+                "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjE4OSwiaWF0IjoxNzk3MjA1MTQ1LCJleHAiOjE3OTcyMzM5NDV9.35iKwTrc2LrQaIjR7gx6B3AO12XQ3YwAJygSbvQD1FQ",
+                "userId": 189
+            },
+            {
+                "email": "k6.mxmhjeup3ya.setup.vu0.90.rdp9@k6.perf.test",
+                "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjE5MCwiaWF0IjoxNzk3MjA1MTQ1LCJleHAiOjE3OTcyMzM5NDV9.lyTyQiiYk_D9sNejnpiYNWWRP9UHp2DlgdVzkXT8UwA",
+                "userId": 190
+            },
+            {
+                "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjE5MSwiaWF0IjoxNzk3MjA1MTQ1LCJleHAiOjE3OTcyMzM5NDV9.nlSvgCWldFABp38XI5N_CHYaO0fdA4fsJMUsYYl1WSM",
+                "userId": 191,
+                "email": "k6.mxmhjeup3ya.setup.vu0.91.sh8t@k6.perf.test"
+            },
+            {
+                "userId": 192,
+                "email": "k6.mxmhjeup3ya.setup.vu0.92.9vjq@k6.perf.test",
+                "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjE5MiwiaWF0IjoxNzk3MjA1MTQ1LCJleHAiOjE3OTcyMzM5NDV9.1qUoRLwaNFu0jX9Pgu2i3h-HmZ8yjIg2U4w7wlJZ3kU"
+            },
+            {
+                "email": "k6.mxmhjeup3ya.setup.vu0.93.8ryr@k6.perf.test",
+                "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjE5MywiaWF0IjoxNzk3MjA1MTQ1LCJleHAiOjE3OTcyMzM5NDV9.NK3_aAtXTqLdPbYk81_Lw_udQ_gn8TdN6PFy2jbBrac",
+                "userId": 193
+            },
+            {
+                "email": "k6.mxmhjeup3ya.setup.vu0.94.zd0x@k6.perf.test",
+                "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjE5NCwiaWF0IjoxNzk3MjA1MTQ1LCJleHAiOjE3OTcyMzM5NDV9.m3YNNQHoFnByavRTUrO_5zOkcVQylN5jQ7yWK-oW3ys",
+                "userId": 194
+            },
+            {
+                "email": "k6.mxmhjeup3ya.setup.vu0.95.vs70@k6.perf.test",
+                "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjE5NSwiaWF0IjoxNzk3MjA1MTQ1LCJleHAiOjE3OTcyMzM5NDV9.z--MZ8zxANcX-dg9GnCt0GCvcqMMC6FDSLwMpoSUlaQ",
+                "userId": 195
+            },
+            {
+                "email": "k6.mxmhjeup3ya.setup.vu0.96.z898@k6.perf.test",
+                "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjE5NiwiaWF0IjoxNzk3MjA1MTQ1LCJleHAiOjE3OTcyMzM5NDV9.YitCDzLlMoyjvVwpPHuzqVamyGwSPCbRyoh7kmpnCgg",
+                "userId": 196
+            },
+            {
+                "email": "k6.mxmhjeup3ya.setup.vu0.97.j1el@k6.perf.test",
+                "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjE5NywiaWF0IjoxNzk3MjA1MTQ1LCJleHAiOjE3OTcyMzM5NDV9.MZiFu3B8Erzf26yVpC6aRrAS8S6IbrpCX4z85oAKGU8",
+                "userId": 197
+            },
+            {
+                "email": "k6.mxmhjeup3ya.setup.vu0.98.hopx@k6.perf.test",
+                "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjE5OCwiaWF0IjoxNzk3MjA1MTQ1LCJleHAiOjE3OTcyMzM5NDV9.3Vsh94UpixUS9VdD_k9s5kBxO1cS9CAAc6a6jY_Zv9I",
+                "userId": 198
+            },
+            {
+                "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjE5OSwiaWF0IjoxNzk3MjA1MTQ1LCJleHAiOjE3OTcyMzM5NDV9.UI4qqn4uGycrw0so_30-0wdQeEC6Y9OF2xXUDHAMTjM",
+                "userId": 199,
+                "email": "k6.mxmhjeup3ya.setup.vu0.99.ddrb@k6.perf.test"
+            },
+            {
+                "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjIwMCwiaWF0IjoxNzk3MjA1MTQ1LCJleHAiOjE3OTcyMzM5NDV9.LhKbK2dbLmtwAjXtHmistFEqkxdJRPYKExRN5I9GwtI",
+                "userId": 200,
+                "email": "k6.mxmhjeup3ya.setup.vu0.100.tz4f@k6.perf.test"
+            },
+            {
+                "email": "k6.mxmhjeup3ya.setup.vu0.101.lewe@k6.perf.test",
+                "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjIwMSwiaWF0IjoxNzk3MjA1MTQ1LCJleHAiOjE3OTcyMzM5NDV9.PJl6G2P02SYRwjyZhIb5UPqxeNlznUR5zgza2B78Wh8",
+                "userId": 201
+            },
+            {
+                "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjIwMiwiaWF0IjoxNzk3MjA1MTQ1LCJleHAiOjE3OTcyMzM5NDV9.LL2FZ3Ks6T0UE66U2ZJi6f6PEFi6KiTRHMoBexWuN9I",
+                "userId": 202,
+                "email": "k6.mxmhjeup3ya.setup.vu0.102.bmau@k6.perf.test"
+            },
+            {
+                "email": "k6.mxmhjeup3ya.setup.vu0.103.2ekj@k6.perf.test",
+                "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjIwMywiaWF0IjoxNzk3MjA1MTQ2LCJleHAiOjE3OTcyMzM5NDZ9.blVodUG-eILftzWen-cUDYsaeTPiv_WFVccrNdV13e8",
+                "userId": 203
+            },
+            {
+                "email": "k6.mxmhjeup3ya.setup.vu0.104.a217@k6.perf.test",
+                "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjIwNCwiaWF0IjoxNzk3MjA1MTQ2LCJleHAiOjE3OTcyMzM5NDZ9.9V6WQoH9iC0OryF_GR74RXhfs8Lr3IVcKxnGnEobMwY",
+                "userId": 204
+            },
+            {
+                "email": "k6.mxmhjeup3ya.setup.vu0.105.kk49@k6.perf.test",
+                "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjIwNSwiaWF0IjoxNzk3MjA1MTQ2LCJleHAiOjE3OTcyMzM5NDZ9.zE1WJ_UmsvaO-8Fzucd-T8HH2J8sGeXi3oKVjBloKjA",
+                "userId": 205
+            },
+            {
+                "email": "k6.mxmhjeup3ya.setup.vu0.106.bxxr@k6.perf.test",
+                "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjIwNiwiaWF0IjoxNzk3MjA1MTQ2LCJleHAiOjE3OTcyMzM5NDZ9.iAHJxVBIBPcEz4q8s-YPoRGksSfILq6N5jaDR8Um0Bk",
+                "userId": 206
+            },
+            {
+                "email": "k6.mxmhjeup3ya.setup.vu0.107.vhqm@k6.perf.test",
+                "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjIwNywiaWF0IjoxNzk3MjA1MTQ2LCJleHAiOjE3OTcyMzM5NDZ9.6pRtztpfYfC5L5wFUO5wzL_95OTglWo6-0rJT6dluzE",
+                "userId": 207
+            },
+            {
+                "email": "k6.mxmhjeup3ya.setup.vu0.108.drjr@k6.perf.test",
+                "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjIwOCwiaWF0IjoxNzk3MjA1MTQ2LCJleHAiOjE3OTcyMzM5NDZ9.9CDnra0iYCgluFRE2IAzk-8NmzBo1-UrKarE7iSP05I",
+                "userId": 208
+            },
+            {
+                "email": "k6.mxmhjeup3ya.setup.vu0.109.prvn@k6.perf.test",
+                "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjIwOSwiaWF0IjoxNzk3MjA1MTQ2LCJleHAiOjE3OTcyMzM5NDZ9.QrojoqhxWE8d4EyvDzJKqTBB4_iJMv_nLKu89zhvE1g",
+                "userId": 209
+            },
+            {
+                "email": "k6.mxmhjeup3ya.setup.vu0.110.z4wk@k6.perf.test",
+                "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjIxMCwiaWF0IjoxNzk3MjA1MTQ2LCJleHAiOjE3OTcyMzM5NDZ9.HBVNZVpllPJbMCVq6je7YCR3SCN2M2YJcg9THNG_6E0",
+                "userId": 210
+            },
+            {
+                "userId": 211,
+                "email": "k6.mxmhjeup3ya.setup.vu0.111.7kpo@k6.perf.test",
+                "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjIxMSwiaWF0IjoxNzk3MjA1MTQ2LCJleHAiOjE3OTcyMzM5NDZ9.3U5AV3Ps0BPPqaDt3-GhNEWicuAeD32tljjslTC4prg"
+            },
+            {
+                "userId": 212,
+                "email": "k6.mxmhjeup3ya.setup.vu0.112.zvq5@k6.perf.test",
+                "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjIxMiwiaWF0IjoxNzk3MjA1MTQ2LCJleHAiOjE3OTcyMzM5NDZ9.EtYwE7Xia_PGIG25Oh-JVHK0JvC5F5AB1rb-6PUi7QU"
+            },
+            {
+                "email": "k6.mxmhjeup3ya.setup.vu0.113.iob2@k6.perf.test",
+                "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjIxMywiaWF0IjoxNzk3MjA1MTQ2LCJleHAiOjE3OTcyMzM5NDZ9.qbEOcSSGTDeuvJNe5ih4tjE9JYrzrMX2OpkQyEAYnTU",
+                "userId": 213
+            },
+            {
+                "email": "k6.mxmhjeup3ya.setup.vu0.114.c9p1@k6.perf.test",
+                "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjIxNCwiaWF0IjoxNzk3MjA1MTQ2LCJleHAiOjE3OTcyMzM5NDZ9.x8koPWzSc7vL6raNsFWMd3j_Enbenb92uDpkLcNKk_s",
+                "userId": 214
+            },
+            {
+                "userId": 215,
+                "email": "k6.mxmhjeup3ya.setup.vu0.115.l17s@k6.perf.test",
+                "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjIxNSwiaWF0IjoxNzk3MjA1MTQ2LCJleHAiOjE3OTcyMzM5NDZ9.9M7Ugs2bHXFttTKeqM6yS5-aLTUXmzDTqzQ83K0d7bQ"
+            },
+            {
+                "email": "k6.mxmhjeup3ya.setup.vu0.116.wz0v@k6.perf.test",
+                "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjIxNiwiaWF0IjoxNzk3MjA1MTQ2LCJleHAiOjE3OTcyMzM5NDZ9.hAb5MtjO9jtyLsHwfIJhfqdJ4Ids6uKAr2oNUMFngxY",
+                "userId": 216
+            },
+            {
+                "email": "k6.mxmhjeup3ya.setup.vu0.117.kg1z@k6.perf.test",
+                "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjIxNywiaWF0IjoxNzk3MjA1MTQ2LCJleHAiOjE3OTcyMzM5NDZ9.ibU2G7t0R__4JpJ1aFaskUfve45i1XZzDgT_Pi7RlSc",
+                "userId": 217
+            },
+            {
+                "email": "k6.mxmhjeup3ya.setup.vu0.118.cybx@k6.perf.test",
+                "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjIxOCwiaWF0IjoxNzk3MjA1MTQ2LCJleHAiOjE3OTcyMzM5NDZ9.7fTeRohhdvJZKnApDFax6xHIPJ39zi-E16q90Fq9xKM",
+                "userId": 218
+            },
+            {
+                "email": "k6.mxmhjeup3ya.setup.vu0.119.74s0@k6.perf.test",
+                "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjIxOSwiaWF0IjoxNzk3MjA1MTQ2LCJleHAiOjE3OTcyMzM5NDZ9.2me15nh-i5klIo-6VyZ_rdHsvz95G68HGp1aVBD3COY",
+                "userId": 219
+            },
+            {
+                "userId": 220,
+                "email": "k6.mxmhjeup3ya.setup.vu0.120.2lgo@k6.perf.test",
+                "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjIyMCwiaWF0IjoxNzk3MjA1MTQ2LCJleHAiOjE3OTcyMzM5NDZ9.cL7SX72wA5Pjw5MdbrWH_Ei2X_o6CfVxMKjbOWM5rbE"
+            },
+            {
+                "email": "k6.mxmhjeup3ya.setup.vu0.121.aj2b@k6.perf.test",
+                "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjIyMSwiaWF0IjoxNzk3MjA1MTQ2LCJleHAiOjE3OTcyMzM5NDZ9.IUqbPMf2dv7hpvxM6CHbpBiLYmDnWjrDuPKMn_tT_n8",
+                "userId": 221
+            },
+            {
+                "userId": 222,
+                "email": "k6.mxmhjeup3ya.setup.vu0.122.977s@k6.perf.test",
+                "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjIyMiwiaWF0IjoxNzk3MjA1MTQ2LCJleHAiOjE3OTcyMzM5NDZ9.EoOWuycMFQHZ_FfDk75_xmQuuYDIOo2O8DkvhPAAuyA"
+            },
+            {
+                "email": "k6.mxmhjeup3ya.setup.vu0.123.y90z@k6.perf.test",
+                "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjIyMywiaWF0IjoxNzk3MjA1MTQ2LCJleHAiOjE3OTcyMzM5NDZ9.ygqwKKvtDQ3are5ZahNnqI2Gr4oLIRWa1u54vtTeu5U",
+                "userId": 223
+            },
+            {
+                "userId": 224,
+                "email": "k6.mxmhjeup3ya.setup.vu0.124.5926@k6.perf.test",
+                "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjIyNCwiaWF0IjoxNzk3MjA1MTQ2LCJleHAiOjE3OTcyMzM5NDZ9.h-3_2eumvPfjbvGL8Xy0EVNi52Jr91JmWnar8Mhdvzc"
+            },
+            {
+                "email": "k6.mxmhjeup3ya.setup.vu0.125.5st8@k6.perf.test",
+                "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjIyNSwiaWF0IjoxNzk3MjA1MTQ2LCJleHAiOjE3OTcyMzM5NDZ9.dmk11z7VjUilXJ6OWQeAi9c8mTUzXPJDxhZnIc3y1tY",
+                "userId": 225
+            },
+            {
+                "email": "k6.mxmhjeup3ya.setup.vu0.126.wam2@k6.perf.test",
+                "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjIyNiwiaWF0IjoxNzk3MjA1MTQ2LCJleHAiOjE3OTcyMzM5NDZ9.pBYetym3zj4qyzRgBOL9GuT_h5PkOr_6bC4wyo5rxW0",
+                "userId": 226
+            },
+            {
+                "email": "k6.mxmhjeup3ya.setup.vu0.127.fkn2@k6.perf.test",
+                "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjIyNywiaWF0IjoxNzk3MjA1MTQ2LCJleHAiOjE3OTcyMzM5NDZ9.snm6nCzq_zblFCGtEw8dPAVj12cZFtuEOR9cvYrvqHg",
+                "userId": 227
+            },
+            {
+                "email": "k6.mxmhjeup3ya.setup.vu0.128.ougp@k6.perf.test",
+                "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjIyOCwiaWF0IjoxNzk3MjA1MTQ3LCJleHAiOjE3OTcyMzM5NDd9.zavMlaPEI3u9yqbxHnmDYuKNeiB0DLwrQ91PDOMGBuc",
+                "userId": 228
+            },
+            {
+                "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjIyOSwiaWF0IjoxNzk3MjA1MTQ3LCJleHAiOjE3OTcyMzM5NDd9.GvxNZ0tjuR691xs0jJG7eOJ85kgBukjuXyN918W2YBs",
+                "userId": 229,
+                "email": "k6.mxmhjeup3ya.setup.vu0.129.nyim@k6.perf.test"
+            },
+            {
+                "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjIzMCwiaWF0IjoxNzk3MjA1MTQ3LCJleHAiOjE3OTcyMzM5NDd9._F0sxMV5ye8d1ECA5eLzUFf3iY1YcUiLN-DEE2XVZjI",
+                "userId": 230,
+                "email": "k6.mxmhjeup3ya.setup.vu0.130.l3q8@k6.perf.test"
+            },
+            {
+                "email": "k6.mxmhjeup3ya.setup.vu0.131.3tjg@k6.perf.test",
+                "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjIzMSwiaWF0IjoxNzk3MjA1MTQ3LCJleHAiOjE3OTcyMzM5NDd9.hAA5MCJn6c5i23kthOmev7lhuWBPpBCypctMcqe0DoU",
+                "userId": 231
+            },
+            {
+                "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjIzMiwiaWF0IjoxNzk3MjA1MTQ3LCJleHAiOjE3OTcyMzM5NDd9.dpHhmSEpqk0og6MYBnZzr0t_2e9XlopOu_EvBKnxJb8",
+                "userId": 232,
+                "email": "k6.mxmhjeup3ya.setup.vu0.132.w5gi@k6.perf.test"
+            },
+            {
+                "email": "k6.mxmhjeup3ya.setup.vu0.133.wgbr@k6.perf.test",
+                "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjIzMywiaWF0IjoxNzk3MjA1MTQ3LCJleHAiOjE3OTcyMzM5NDd9.rGAP0TTcnSCTgrz16XqRp44ZPNw01PBkMd5jT85JxcM",
+                "userId": 233
+            },
+            {
+                "email": "k6.mxmhjeup3ya.setup.vu0.134.gvcs@k6.perf.test",
+                "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjIzNCwiaWF0IjoxNzk3MjA1MTQ3LCJleHAiOjE3OTcyMzM5NDd9.qYVj5uHHiR4BYpOc2f9BqFCRcJlQxB7PUe8wRGHas6A",
+                "userId": 234
+            },
+            {
+                "userId": 235,
+                "email": "k6.mxmhjeup3ya.setup.vu0.135.8clx@k6.perf.test",
+                "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjIzNSwiaWF0IjoxNzk3MjA1MTQ3LCJleHAiOjE3OTcyMzM5NDd9.lmC3XrieZG3djR-BLqxb7IN4IesEPm1rC74Wt9LgHEY"
+            },
+            {
+                "email": "k6.mxmhjeup3ya.setup.vu0.136.evq2@k6.perf.test",
+                "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjIzNiwiaWF0IjoxNzk3MjA1MTQ3LCJleHAiOjE3OTcyMzM5NDd9.ajVKOzRrQmrBsoL_LdGE3SLFCsZP6mcV3ds72kD-Vmg",
+                "userId": 236
+            },
+            {
+                "email": "k6.mxmhjeup3ya.setup.vu0.137.wb7e@k6.perf.test",
+                "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjIzNywiaWF0IjoxNzk3MjA1MTQ3LCJleHAiOjE3OTcyMzM5NDd9.DgL-YSeb27nSf-3A5q6Qyxm6JLhaNBDO8UhAc14gJjg",
+                "userId": 237
+            },
+            {
+                "email": "k6.mxmhjeup3ya.setup.vu0.138.6ogn@k6.perf.test",
+                "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjIzOCwiaWF0IjoxNzk3MjA1MTQ3LCJleHAiOjE3OTcyMzM5NDd9.S6IizZ5XjHc_geQJNusAFBglsCIkGx5jiYqwMnEtg58",
+                "userId": 238
+            },
+            {
+                "email": "k6.mxmhjeup3ya.setup.vu0.139.szbq@k6.perf.test",
+                "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjIzOSwiaWF0IjoxNzk3MjA1MTQ3LCJleHAiOjE3OTcyMzM5NDd9.NnaiLOusc13tsvd1WllwfWc-n7Me62b-z6oPIiHIPAI",
+                "userId": 239
+            },
+            {
+                "email": "k6.mxmhjeup3ya.setup.vu0.140.i0aq@k6.perf.test",
+                "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjI0MCwiaWF0IjoxNzk3MjA1MTQ3LCJleHAiOjE3OTcyMzM5NDd9.9EC7hcoxR8UtaFptjbIX2ooZaNysJwmLHdu5RFtxUDY",
+                "userId": 240
+            },
+            {
+                "email": "k6.mxmhjeup3ya.setup.vu0.141.l6fo@k6.perf.test",
+                "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjI0MSwiaWF0IjoxNzk3MjA1MTQ3LCJleHAiOjE3OTcyMzM5NDd9.J2dF4tnobD9ld95TixvwBhjMcMZxCNO1gstMcLJ-sQE",
+                "userId": 241
+            },
+            {
+                "email": "k6.mxmhjeup3ya.setup.vu0.142.sj6i@k6.perf.test",
+                "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjI0MiwiaWF0IjoxNzk3MjA1MTQ3LCJleHAiOjE3OTcyMzM5NDd9.61dEoJ2kaZjRsIFDq5b4Q3OZ88XFdp5CRaCV95qd_2M",
+                "userId": 242
+            },
+            {
+                "email": "k6.mxmhjeup3ya.setup.vu0.143.ki3l@k6.perf.test",
+                "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjI0MywiaWF0IjoxNzk3MjA1MTQ3LCJleHAiOjE3OTcyMzM5NDd9.efriIqSQDYRv5h0QQntI32vBq1B_Pvy7bJ-fLPU3pHo",
+                "userId": 243
+            },
+            {
+                "email": "k6.mxmhjeup3ya.setup.vu0.144.nwx4@k6.perf.test",
+                "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjI0NCwiaWF0IjoxNzk3MjA1MTQ3LCJleHAiOjE3OTcyMzM5NDd9.0LLKR3IHPimjHPkGzx15Y1Xltjm94KVZPJHSl4OQs40",
+                "userId": 244
+            },
+            {
+                "email": "k6.mxmhjeup3ya.setup.vu0.145.pb80@k6.perf.test",
+                "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjI0NSwiaWF0IjoxNzk3MjA1MTQ3LCJleHAiOjE3OTcyMzM5NDd9.aTyboWJH02wxhTaktNKQQAsJ0cuRaFXd8pYwQP-bqcA",
+                "userId": 245
+            },
+            {
+                "userId": 246,
+                "email": "k6.mxmhjeup3ya.setup.vu0.146.tywc@k6.perf.test",
+                "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjI0NiwiaWF0IjoxNzk3MjA1MTQ3LCJleHAiOjE3OTcyMzM5NDd9.RteYIjBybKYlFjZ83Q1BEDqNyYgC5gw5nTv_Sm4S-C0"
+            },
+            {
+                "email": "k6.mxmhjeup3ya.setup.vu0.147.g8n0@k6.perf.test",
+                "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjI0NywiaWF0IjoxNzk3MjA1MTQ3LCJleHAiOjE3OTcyMzM5NDd9.A6IQwy2vC4jwHgW4EUTUYeJrTFICl_mNC9uxp_36yBs",
+                "userId": 247
+            },
+            {
+                "email": "k6.mxmhjeup3ya.setup.vu0.148.ljry@k6.perf.test",
+                "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjI0OCwiaWF0IjoxNzk3MjA1MTQ3LCJleHAiOjE3OTcyMzM5NDd9.v4AC-2SIUuUbJqbzyPQyeJQe8qUOLlZiPoOVfN62usM",
+                "userId": 248
+            },
+            {
+                "email": "k6.mxmhjeup3ya.setup.vu0.149.mgok@k6.perf.test",
+                "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjI0OSwiaWF0IjoxNzk3MjA1MTQ3LCJleHAiOjE3OTcyMzM5NDd9._Ptw05CZLo15N7vpFcSQTex2CCI_OPT0GCEv9cIDJnA",
+                "userId": 249
+            },
+            {
+                "email": "k6.mxmhjeup3ya.setup.vu0.150.jwev@k6.perf.test",
+                "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjI1MCwiaWF0IjoxNzk3MjA1MTQ3LCJleHAiOjE3OTcyMzM5NDd9.4TvRxLXnKc1y6OIt46YBmjUnS3tQ3M0LgRc2NYXwOCc",
+                "userId": 250
+            }
+        ],
+        "iniciadoEm": "2026-12-13T23:39:07.825Z"
+    },
+    "root_group": {
+        "name": "",
+        "path": "",
+        "id": "d41d8cd98f00b204e9800998ecf8427e",
+        "groups": {
+            "setup": {
+                "checks": {
+                    "setup_status: status 200": {
+                        "path": "::setup::setup_status: status 200",
+                        "id": "1317b0f8a068f81992da2f30f0296134",
+                        "passes": 1,
+                        "fails": 0,
+                        "name": "setup_status: status 200"
+                    },
+                    "setup_status: corpo é JSON": {
+                        "passes": 1,
+                        "fails": 0,
+                        "name": "setup_status: corpo é JSON",
+                        "path": "::setup::setup_status: corpo é JSON",
+                        "id": "f86472d4dd9459f7b2b040f508f1ef22"
+                    },
+                    "setup_status: API reporta status ok": {
+                        "passes": 1,
+                        "fails": 0,
+                        "name": "setup_status: API reporta status ok",
+                        "path": "::setup::setup_status: API reporta status ok",
+                        "id": "e528bff1a6761dec551eda653e3e4226"
+                    },
+                    "setup_auth_login: status 200": {
+                        "name": "setup_auth_login: status 200",
+                        "path": "::setup::setup_auth_login: status 200",
+                        "id": "0cbc87913e3606d7ea45d9ec9457a3e7",
+                        "passes": 151,
+                        "fails": 0
+                    },
+                    "setup_auth_login: corpo é JSON": {
+                        "id": "e68bca1817bd1edb0e6e709949e95ecf",
+                        "passes": 151,
+                        "fails": 0,
+                        "name": "setup_auth_login: corpo é JSON",
+                        "path": "::setup::setup_auth_login: corpo é JSON"
+                    },
+                    "setup_auth_login: retorna token JWT": {
+                        "id": "59c71cdc1026d7a7abec8cc76b8a4bf4",
+                        "passes": 151,
+                        "fails": 0,
+                        "name": "setup_auth_login: retorna token JWT",
+                        "path": "::setup::setup_auth_login: retorna token JWT"
+                    },
+                    "setup_auth_login: retorna o usuário autenticado": {
+                        "name": "setup_auth_login: retorna o usuário autenticado",
+                        "path": "::setup::setup_auth_login: retorna o usuário autenticado",
+                        "id": "cd76791a350ed2fff86c7fca49a1f074",
+                        "passes": 151,
+                        "fails": 0
+                    },
+                    "setup_auth_me: status 200": {
+                        "name": "setup_auth_me: status 200",
+                        "path": "::setup::setup_auth_me: status 200",
+                        "id": "ce2b46bbe95692b02a20788d18cdb2b8",
+                        "passes": 1,
+                        "fails": 0
+                    },
+                    "setup_auth_me: corpo é JSON": {
+                        "fails": 0,
+                        "name": "setup_auth_me: corpo é JSON",
+                        "path": "::setup::setup_auth_me: corpo é JSON",
+                        "id": "67404b598eb374aad27e261d42f07bbd",
+                        "passes": 1
+                    },
+                    "setup_auth_me: token identifica o usuário correto": {
+                        "id": "9a4a5f2ea6dc1223252d775ad1c2c829",
+                        "passes": 1,
+                        "fails": 0,
+                        "name": "setup_auth_me: token identifica o usuário correto",
+                        "path": "::setup::setup_auth_me: token identifica o usuário correto"
+                    },
+                    "setup_categories_list: status 200": {
+                        "name": "setup_categories_list: status 200",
+                        "path": "::setup::setup_categories_list: status 200",
+                        "id": "87101a68abd48c4a6dac1db6a2fb79ee",
+                        "passes": 1,
+                        "fails": 0
+                    },
+                    "setup_categories_list: corpo é JSON": {
+                        "name": "setup_categories_list: corpo é JSON",
+                        "path": "::setup::setup_categories_list: corpo é JSON",
+                        "id": "b90100e796341a62fc766583e80f7f6d",
+                        "passes": 1,
+                        "fails": 0
+                    },
+                    "setup_categories_list: retorna categorias": {
+                        "name": "setup_categories_list: retorna categorias",
+                        "path": "::setup::setup_categories_list: retorna categorias",
+                        "id": "2f30618ae5b9144d116b2457c3e5c890",
+                        "passes": 1,
+                        "fails": 0
+                    },
+                    "setup_categories_list: categorias têm id e nome": {
+                        "name": "setup_categories_list: categorias têm id e nome",
+                        "path": "::setup::setup_categories_list: categorias têm id e nome",
+                        "id": "95b706f2b5d4b25bc5d949481819c935",
+                        "passes": 1,
+                        "fails": 0
+                    },
+                    "setup_auth_register: status 201": {
+                        "path": "::setup::setup_auth_register: status 201",
+                        "id": "79a48a9dea9f2f2c1f6d8681072f4ab8",
+                        "passes": 150,
+                        "fails": 0,
+                        "name": "setup_auth_register: status 201"
+                    },
+                    "setup_auth_register: corpo é JSON": {
+                        "id": "10a427e24528e9e588347019cd94d546",
+                        "passes": 150,
+                        "fails": 0,
+                        "name": "setup_auth_register: corpo é JSON",
+                        "path": "::setup::setup_auth_register: corpo é JSON"
+                    },
+                    "setup_auth_register: retorna o id do usuário": {
+                        "path": "::setup::setup_auth_register: retorna o id do usuário",
+                        "id": "f85b18a8995bd0f75275c6efef5bbb9a",
+                        "passes": 150,
+                        "fails": 0,
+                        "name": "setup_auth_register: retorna o id do usuário"
+                    },
+                    "setup_auth_register: e-mail confere com o enviado": {
+                        "name": "setup_auth_register: e-mail confere com o enviado",
+                        "path": "::setup::setup_auth_register: e-mail confere com o enviado",
+                        "id": "256c26f2867585e8dc87daf46c03a7f6",
+                        "passes": 150,
+                        "fails": 0
+                    },
+                    "setup_auth_register: não expõe a senha": {
+                        "id": "22e08ad6b56f27ef2df4a4d794ae57b5",
+                        "passes": 150,
+                        "fails": 0,
+                        "name": "setup_auth_register: não expõe a senha",
+                        "path": "::setup::setup_auth_register: não expõe a senha"
+                    }
+                },
+                "name": "setup",
+                "path": "::setup",
+                "id": "5c0f8025f7e0b6654089e5b00e950f1a",
+                "groups": {}
+            }
+        },
+        "checks": {
+            "categories_list: status 200": {
+                "passes": 1238,
+                "fails": 0,
+                "name": "categories_list: status 200",
+                "path": "::categories_list: status 200",
+                "id": "4acbdc1becbd0626337c451d09637d50"
+            },
+            "categories_list: corpo é JSON": {
+                "name": "categories_list: corpo é JSON",
+                "path": "::categories_list: corpo é JSON",
+                "id": "6000b5e8627575725496c8b4fbeeb1b3",
+                "passes": 1238,
+                "fails": 0
+            },
+            "categories_list: retorna categorias": {
+                "name": "categories_list: retorna categorias",
+                "path": "::categories_list: retorna categorias",
+                "id": "7c57a7865a294c48c617ad64c4815fc6",
+                "passes": 1238,
+                "fails": 0
+            },
+            "categories_list: categorias têm id e nome": {
+                "fails": 0,
+                "name": "categories_list: categorias têm id e nome",
+                "path": "::categories_list: categorias têm id e nome",
+                "id": "4eed6ff27029b343e19f6108764b3819",
+                "passes": 1238
+            },
+            "auth_register: status 201": {
+                "id": "797a2baf66887cd296c510f700bd0b9d",
+                "passes": 453,
+                "fails": 0,
+                "name": "auth_register: status 201",
+                "path": "::auth_register: status 201"
+            },
+            "auth_register: corpo é JSON": {
+                "name": "auth_register: corpo é JSON",
+                "path": "::auth_register: corpo é JSON",
+                "id": "8e369f0b1ef36f89eddec220acc691f0",
+                "passes": 453,
+                "fails": 0
+            },
+            "auth_register: retorna o id do usuário": {
+                "path": "::auth_register: retorna o id do usuário",
+                "id": "2d0dd39ee290143225e466f197add85f",
+                "passes": 453,
+                "fails": 0,
+                "name": "auth_register: retorna o id do usuário"
+            },
+            "auth_register: e-mail confere com o enviado": {
+                "passes": 453,
+                "fails": 0,
+                "name": "auth_register: e-mail confere com o enviado",
+                "path": "::auth_register: e-mail confere com o enviado",
+                "id": "2d8806741d7b5a76a085fde0974b4834"
+            },
+            "auth_register: não expõe a senha": {
+                "name": "auth_register: não expõe a senha",
+                "path": "::auth_register: não expõe a senha",
+                "id": "126efc524c311d661e8273046e3ebfd8",
+                "passes": 453,
+                "fails": 0
+            },
+            "products_list: status 200": {
+                "id": "36ba3e2129d77e15d1ca1f7ec889f3f0",
+                "passes": 1593,
+                "fails": 0,
+                "name": "products_list: status 200",
+                "path": "::products_list: status 200"
+            },
+            "products_list: corpo é JSON": {
+                "id": "e2503e9da7a0a4c1b154c1ed4e55b6b0",
+                "passes": 1593,
+                "fails": 0,
+                "name": "products_list: corpo é JSON",
+                "path": "::products_list: corpo é JSON"
+            },
+            "products_list: retorna página de produtos": {
+                "name": "products_list: retorna página de produtos",
+                "path": "::products_list: retorna página de produtos",
+                "id": "8b76c77e9f8ebee719325cc129bd834e",
+                "passes": 1593,
+                "fails": 0
+            },
+            "products_list: respeita page e limit": {
+                "name": "products_list: respeita page e limit",
+                "path": "::products_list: respeita page e limit",
+                "id": "edfd360a1e7de9a5b51e45e918e47b3c",
+                "passes": 1593,
+                "fails": 0
+            },
+            "products_list: itens são da categoria filtrada": {
+                "passes": 1593,
+                "fails": 0,
+                "name": "products_list: itens são da categoria filtrada",
+                "path": "::products_list: itens são da categoria filtrada",
+                "id": "99bf5ff321ace3336cdb262141ba6052"
+            },
+            "products_list: itens respeitam a faixa de preço": {
+                "name": "products_list: itens respeitam a faixa de preço",
+                "path": "::products_list: itens respeitam a faixa de preço",
+                "id": "ba7ffa3b014f58c40a086ef96c5bf3c8",
+                "passes": 1593,
+                "fails": 0
+            },
+            "search_products: status 200": {
+                "id": "4a488c7dffbcc852757db01fb21f5016",
+                "passes": 2398,
+                "fails": 0,
+                "name": "search_products: status 200",
+                "path": "::search_products: status 200"
+            },
+            "search_products: corpo é JSON": {
+                "name": "search_products: corpo é JSON",
+                "path": "::search_products: corpo é JSON",
+                "id": "334531a14c36420cab62a3a71d1e8aa1",
+                "passes": 2398,
+                "fails": 0
+            },
+            "search_products: retorna página de resultados": {
+                "path": "::search_products: retorna página de resultados",
+                "id": "47f06ce42339ca7f69e2b9cac1b46f38",
+                "passes": 2398,
+                "fails": 0,
+                "name": "search_products: retorna página de resultados"
+            },
+            "search_products: resultados contêm o termo buscado": {
+                "name": "search_products: resultados contêm o termo buscado",
+                "path": "::search_products: resultados contêm o termo buscado",
+                "id": "d4d3fc907802f5fbee42547dc23a73e9",
+                "passes": 2398,
+                "fails": 0
+            },
+            "search_products: total condiz com a massa de dados": {
+                "name": "search_products: total condiz com a massa de dados",
+                "path": "::search_products: total condiz com a massa de dados",
+                "id": "26389f90792d506780ba2f97dac4579e",
+                "passes": 2398,
+                "fails": 0
+            },
+            "products_get: status 200": {
+                "passes": 2398,
+                "fails": 0,
+                "name": "products_get: status 200",
+                "path": "::products_get: status 200",
+                "id": "cc1140f012e11e86861179905c7dcee5"
+            },
+            "products_get: corpo é JSON": {
+                "path": "::products_get: corpo é JSON",
+                "id": "62168085763d26c16436cd0f81f635cd",
+                "passes": 2398,
+                "fails": 0,
+                "name": "products_get: corpo é JSON"
+            },
+            "products_get: retorna o produto solicitado": {
+                "name": "products_get: retorna o produto solicitado",
+                "path": "::products_get: retorna o produto solicitado",
+                "id": "67fd9e973fdcea500fedf250027158ba",
+                "passes": 2398,
+                "fails": 0
+            },
+            "products_get: preço e estoque válidos": {
+                "name": "products_get: preço e estoque válidos",
+                "path": "::products_get: preço e estoque válidos",
+                "id": "77257410f6c8df7cc2b67e4cf101a88c",
+                "passes": 2398,
+                "fails": 0
+            },
+            "auth_login: status 200": {
+                "name": "auth_login: status 200",
+                "path": "::auth_login: status 200",
+                "id": "ce214d820ebdfc87021b25dbe2831de2",
+                "passes": 453,
+                "fails": 0
+            },
+            "auth_login: corpo é JSON": {
+                "name": "auth_login: corpo é JSON",
+                "path": "::auth_login: corpo é JSON",
+                "id": "11340f561c7fd414b90f86acca80e981",
+                "passes": 453,
+                "fails": 0
+            },
+            "auth_login: retorna token JWT": {
+                "path": "::auth_login: retorna token JWT",
+                "id": "3a2635143fc5fb51d0bb663ba9d3ea73",
+                "passes": 453,
+                "fails": 0,
+                "name": "auth_login: retorna token JWT"
+            },
+            "auth_login: retorna o usuário autenticado": {
+                "name": "auth_login: retorna o usuário autenticado",
+                "path": "::auth_login: retorna o usuário autenticado",
+                "id": "c83af5fa518fda91c137b2401e58676e",
+                "passes": 453,
+                "fails": 0
+            },
+            "products_stock: status 200": {
+                "name": "products_stock: status 200",
+                "path": "::products_stock: status 200",
+                "id": "b1597cad6d97ca501517c073a19f2059",
+                "passes": 2336,
+                "fails": 0
+            },
+            "products_stock: corpo é JSON": {
+                "name": "products_stock: corpo é JSON",
+                "path": "::products_stock: corpo é JSON",
+                "id": "2994e36fa22e064ab86abc95753ac339",
+                "passes": 2336,
+                "fails": 0
+            },
+            "products_stock: estoque do produto solicitado": {
+                "id": "8aee84c8ea001feba4517c8137704718",
+                "passes": 2336,
+                "fails": 0,
+                "name": "products_stock: estoque do produto solicitado",
+                "path": "::products_stock: estoque do produto solicitado"
+            },
+            "auth_me: status 200": {
+                "path": "::auth_me: status 200",
+                "id": "449b24d3a1e8cdedd2827afa5b2d86f3",
+                "passes": 453,
+                "fails": 0,
+                "name": "auth_me: status 200"
+            },
+            "auth_me: corpo é JSON": {
+                "fails": 0,
+                "name": "auth_me: corpo é JSON",
+                "path": "::auth_me: corpo é JSON",
+                "id": "af3ff11095fba1e1daf5181a0bf81ae4",
+                "passes": 453
+            },
+            "auth_me: token identifica o usuário correto": {
+                "name": "auth_me: token identifica o usuário correto",
+                "path": "::auth_me: token identifica o usuário correto",
+                "id": "a1f668ddb84253de16cd4932559d9112",
+                "passes": 453,
+                "fails": 0
+            },
+            "cart_add_item: status 201": {
+                "name": "cart_add_item: status 201",
+                "path": "::cart_add_item: status 201",
+                "id": "03b7599e75e9f823a723a6429b8e4acd",
+                "passes": 1515,
+                "fails": 0
+            },
+            "cart_add_item: corpo é JSON": {
+                "name": "cart_add_item: corpo é JSON",
+                "path": "::cart_add_item: corpo é JSON",
+                "id": "f8ef0e99c3e938f865d4d64356e4b97b",
+                "passes": 1515,
+                "fails": 0
+            },
+            "cart_add_item: carrinho contém o produto adicionado": {
+                "fails": 0,
+                "name": "cart_add_item: carrinho contém o produto adicionado",
+                "path": "::cart_add_item: carrinho contém o produto adicionado",
+                "id": "5887490089c5ce124744c11e81085f70",
+                "passes": 1515
+            },
+            "users_me: status 200": {
+                "name": "users_me: status 200",
+                "path": "::users_me: status 200",
+                "id": "9090fdb8f4f1b8d1c202c204db303a1b",
+                "passes": 453,
+                "fails": 0
+            },
+            "users_me: corpo é JSON": {
+                "id": "3a16169613f2c15aebf051c54747269f",
+                "passes": 453,
+                "fails": 0,
+                "name": "users_me: corpo é JSON",
+                "path": "::users_me: corpo é JSON"
+            },
+            "users_me: perfil pertence ao usuário do token": {
+                "path": "::users_me: perfil pertence ao usuário do token",
+                "id": "6ce3dd33eec6d639f9b433db3450947a",
+                "passes": 453,
+                "fails": 0,
+                "name": "users_me: perfil pertence ao usuário do token"
+            },
+            "cart_get: status 200": {
+                "name": "cart_get: status 200",
+                "path": "::cart_get: status 200",
+                "id": "d712671c20dccc04293b363537cf707b",
+                "passes": 1515,
+                "fails": 0
+            },
+            "cart_get: corpo é JSON": {
+                "passes": 1515,
+                "fails": 0,
+                "name": "cart_get: corpo é JSON",
+                "path": "::cart_get: corpo é JSON",
+                "id": "a457fd10eea39082a653d4fd8f079868"
+            },
+            "cart_get: carrinho do usuário contém o item adicionado": {
+                "name": "cart_get: carrinho do usuário contém o item adicionado",
+                "path": "::cart_get: carrinho do usuário contém o item adicionado",
+                "id": "745e7623bbcc5acbf26c17cc7e339b8c",
+                "passes": 1515,
+                "fails": 0
+            },
+            "orders_create: status 201": {
+                "name": "orders_create: status 201",
+                "path": "::orders_create: status 201",
+                "id": "f9e22dc1d18124b45f1310d730d32f4f",
+                "passes": 134,
+                "fails": 1026
+            },
+            "cart_clear: status 204": {
+                "name": "cart_clear: status 204",
+                "path": "::cart_clear: status 204",
+                "id": "fe8b7c53cdbbd3d6af64597b147d642e",
+                "passes": 1381,
+                "fails": 0
+            },
+            "orders_create: corpo é JSON": {
+                "passes": 134,
+                "fails": 0,
+                "name": "orders_create: corpo é JSON",
+                "path": "::orders_create: corpo é JSON",
+                "id": "80e5f84d3cc3a43e7e0946228f3f4694"
+            },
+            "orders_create: retorna o id do pedido": {
+                "fails": 0,
+                "name": "orders_create: retorna o id do pedido",
+                "path": "::orders_create: retorna o id do pedido",
+                "id": "6c356d384c545dc57ebf0f51f4df7367",
+                "passes": 134
+            },
+            "orders_create: pedido pertence ao usuário": {
+                "name": "orders_create: pedido pertence ao usuário",
+                "path": "::orders_create: pedido pertence ao usuário",
+                "id": "91fe4d30e1d28d545923c1d9f7ed4ea7",
+                "passes": 134,
+                "fails": 0
+            },
+            "orders_create: pedido contém o produto do carrinho": {
+                "name": "orders_create: pedido contém o produto do carrinho",
+                "path": "::orders_create: pedido contém o produto do carrinho",
+                "id": "7e8ada64dde967273c2faff264fec4e8",
+                "passes": 134,
+                "fails": 0
+            },
+            "orders_create: status inicial PENDING": {
+                "name": "orders_create: status inicial PENDING",
+                "path": "::orders_create: status inicial PENDING",
+                "id": "63fa90aeddd17972936220a91e49fdbb",
+                "passes": 134,
+                "fails": 0
+            },
+            "orders_create: total confere com os itens": {
+                "name": "orders_create: total confere com os itens",
+                "path": "::orders_create: total confere com os itens",
+                "id": "a618c8328b929136c836212853e90a0e",
+                "passes": 134,
+                "fails": 0
+            },
+            "orders_list: status 200": {
+                "path": "::orders_list: status 200",
+                "id": "06548666298b8c0a9a390c0867a679b7",
+                "passes": 829,
+                "fails": 331,
+                "name": "orders_list: status 200"
+            },
+            "orders_list: corpo é JSON": {
+                "name": "orders_list: corpo é JSON",
+                "path": "::orders_list: corpo é JSON",
+                "id": "845ac01b116cedc8d50f39d83de4bd46",
+                "passes": 829,
+                "fails": 0
+            },
+            "orders_list: pedidos pertencem ao usuário": {
+                "name": "orders_list: pedidos pertencem ao usuário",
+                "path": "::orders_list: pedidos pertencem ao usuário",
+                "id": "cafc7110b74458927a877caf974d4e56",
+                "passes": 829,
+                "fails": 0
+            },
+            "orders_list: histórico contém o pedido recém-criado": {
+                "fails": 0,
+                "name": "orders_list: histórico contém o pedido recém-criado",
+                "path": "::orders_list: histórico contém o pedido recém-criado",
+                "id": "e48844a6e4f7b4accb418c9f7b6483cf",
+                "passes": 829
+            },
+            "orders_get: status 200": {
+                "name": "orders_get: status 200",
+                "path": "::orders_get: status 200",
+                "id": "d24fb60089c8081df4234c2a685754ad",
+                "passes": 134,
+                "fails": 0
+            },
+            "orders_get: corpo é JSON": {
+                "fails": 0,
+                "name": "orders_get: corpo é JSON",
+                "path": "::orders_get: corpo é JSON",
+                "id": "848563715bad8ead925089f9b894a183",
+                "passes": 134
+            },
+            "orders_get: retorna o pedido solicitado": {
+                "id": "473905177a207878db7240cabb9b993a",
+                "passes": 134,
+                "fails": 0,
+                "name": "orders_get: retorna o pedido solicitado",
+                "path": "::orders_get: retorna o pedido solicitado"
+            }
+        }
+    }
+}

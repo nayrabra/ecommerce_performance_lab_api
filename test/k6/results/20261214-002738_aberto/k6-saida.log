@@ -1,0 +1,486 @@
+
+         /\      Grafana   /‾‾/  
+    /\  /  \     |\  __   /  /   
+   /  \/    \    | |/ /  /   ‾‾\ 
+  /          \   |   (  |  (‾)  |
+ / __________ \  |_|\_\  \_____/ 
+
+
+     execution: local
+        script: tests/carga-modelo-aberto.test.js
+ web dashboard: http://0.0.0.0:5665
+        output: json (results/20261214-002738_aberto/metricas-brutas.json.gz)
+
+     scenarios: (100.00%) 1 scenario, 200 max VUs, 1m30s max duration (incl. graceful stop):
+              * modelo_aberto: 12.00 iterations/s for 1m0s (maxVUs: 40-200, exec: modeloAberto, gracefulStop: 30s)
+
+
+Run             [ 100% ] setup()
+modelo_aberto   [   0% ]
+
+Run             [ 100% ] setup()
+modelo_aberto   [   0% ]
+
+Run             [ 100% ] setup()
+modelo_aberto   [   0% ]
+
+Run             [ 100% ] setup()
+modelo_aberto   [   0% ]
+
+Run             [ 100% ] setup()
+modelo_aberto   [   0% ]
+
+Run             [ 100% ] setup()
+modelo_aberto   [   0% ]
+
+Run             [ 100% ] setup()
+modelo_aberto   [   0% ]
+
+Run             [ 100% ] setup()
+modelo_aberto   [   0% ]
+
+Run             [ 100% ] setup()
+modelo_aberto   [   0% ]
+
+Run             [ 100% ] setup()
+modelo_aberto   [   0% ]
+
+running (0m10.9s), 003/040 VUs, 6 complete and 0 interrupted iterations
+modelo_aberto   [   1% ] 003/040 VUs  0m00.7s/1m0s  12.00 iters/s
+
+running (0m11.9s), 005/040 VUs, 16 complete and 0 interrupted iterations
+modelo_aberto   [   3% ] 005/040 VUs  0m01.7s/1m0s  12.00 iters/s
+
+running (0m12.9s), 006/040 VUs, 27 complete and 0 interrupted iterations
+modelo_aberto   [   5% ] 006/040 VUs  0m02.7s/1m0s  12.00 iters/s
+
+running (0m13.9s), 009/040 VUs, 36 complete and 0 interrupted iterations
+modelo_aberto   [   6% ] 009/040 VUs  0m03.7s/1m0s  12.00 iters/s
+
+running (0m14.9s), 014/040 VUs, 43 complete and 0 interrupted iterations
+modelo_aberto   [   8% ] 014/040 VUs  0m04.7s/1m0s  12.00 iters/s
+
+running (0m15.9s), 018/040 VUs, 51 complete and 0 interrupted iterations
+modelo_aberto   [  10% ] 018/040 VUs  0m05.7s/1m0s  12.00 iters/s
+
+running (0m16.9s), 013/040 VUs, 68 complete and 0 interrupted iterations
+modelo_aberto   [  11% ] 013/040 VUs  0m06.7s/1m0s  12.00 iters/s
+
+running (0m17.9s), 013/040 VUs, 80 complete and 0 interrupted iterations
+modelo_aberto   [  13% ] 013/040 VUs  0m07.7s/1m0s  12.00 iters/s
+
+running (0m18.9s), 017/040 VUs, 88 complete and 0 interrupted iterations
+modelo_aberto   [  15% ] 017/040 VUs  0m08.7s/1m0s  12.00 iters/s
+
+running (0m19.9s), 019/040 VUs, 98 complete and 0 interrupted iterations
+modelo_aberto   [  16% ] 019/040 VUs  0m09.7s/1m0s  12.00 iters/s
+
+running (0m20.9s), 020/040 VUs, 109 complete and 0 interrupted iterations
+modelo_aberto   [  18% ] 020/040 VUs  0m10.7s/1m0s  12.00 iters/s
+
+running (0m21.9s), 023/040 VUs, 118 complete and 0 interrupted iterations
+modelo_aberto   [  20% ] 023/040 VUs  0m11.7s/1m0s  12.00 iters/s
+
+running (0m22.9s), 028/040 VUs, 125 complete and 0 interrupted iterations
+modelo_aberto   [  21% ] 028/040 VUs  0m12.7s/1m0s  12.00 iters/s
+
+running (0m23.9s), 020/040 VUs, 145 complete and 0 interrupted iterations
+modelo_aberto   [  23% ] 020/040 VUs  0m13.7s/1m0s  12.00 iters/s
+
+running (0m24.9s), 019/040 VUs, 158 complete and 0 interrupted iterations
+modelo_aberto   [  25% ] 019/040 VUs  0m14.7s/1m0s  12.00 iters/s
+
+running (0m25.9s), 020/040 VUs, 169 complete and 0 interrupted iterations
+modelo_aberto   [  26% ] 020/040 VUs  0m15.7s/1m0s  12.00 iters/s
+
+running (0m26.9s), 021/040 VUs, 180 complete and 0 interrupted iterations
+modelo_aberto   [  28% ] 021/040 VUs  0m16.7s/1m0s  12.00 iters/s
+
+running (0m27.9s), 025/040 VUs, 188 complete and 0 interrupted iterations
+modelo_aberto   [  30% ] 025/040 VUs  0m17.7s/1m0s  12.00 iters/s
+
+running (0m28.9s), 028/040 VUs, 197 complete and 0 interrupted iterations
+modelo_aberto   [  31% ] 028/040 VUs  0m18.7s/1m0s  12.00 iters/s
+
+running (0m29.9s), 024/040 VUs, 213 complete and 0 interrupted iterations
+modelo_aberto   [  33% ] 024/040 VUs  0m19.7s/1m0s  12.00 iters/s
+
+running (0m30.9s), 015/040 VUs, 234 complete and 0 interrupted iterations
+modelo_aberto   [  35% ] 015/040 VUs  0m20.7s/1m0s  12.00 iters/s
+
+running (0m31.9s), 017/040 VUs, 244 complete and 0 interrupted iterations
+modelo_aberto   [  36% ] 017/040 VUs  0m21.7s/1m0s  12.00 iters/s
+
+running (0m32.9s), 019/040 VUs, 254 complete and 0 interrupted iterations
+modelo_aberto   [  38% ] 019/040 VUs  0m22.7s/1m0s  12.00 iters/s
+
+running (0m33.9s), 019/040 VUs, 266 complete and 0 interrupted iterations
+modelo_aberto   [  40% ] 019/040 VUs  0m23.7s/1m0s  12.00 iters/s
+
+running (0m34.9s), 021/040 VUs, 276 complete and 0 interrupted iterations
+modelo_aberto   [  41% ] 021/040 VUs  0m24.7s/1m0s  12.00 iters/s
+
+running (0m35.9s), 022/040 VUs, 287 complete and 0 interrupted iterations
+modelo_aberto   [  43% ] 022/040 VUs  0m25.7s/1m0s  12.00 iters/s
+
+running (0m36.9s), 020/040 VUs, 301 complete and 0 interrupted iterations
+modelo_aberto   [  45% ] 020/040 VUs  0m26.7s/1m0s  12.00 iters/s
+
+running (0m37.9s), 021/040 VUs, 312 complete and 0 interrupted iterations
+modelo_aberto   [  46% ] 021/040 VUs  0m27.7s/1m0s  12.00 iters/s
+
+running (0m38.9s), 023/040 VUs, 322 complete and 0 interrupted iterations
+modelo_aberto   [  48% ] 023/040 VUs  0m28.7s/1m0s  12.00 iters/s
+
+running (0m39.9s), 021/040 VUs, 336 complete and 0 interrupted iterations
+modelo_aberto   [  50% ] 021/040 VUs  0m29.7s/1m0s  12.00 iters/s
+
+running (0m40.9s), 018/040 VUs, 351 complete and 0 interrupted iterations
+modelo_aberto   [  51% ] 018/040 VUs  0m30.7s/1m0s  12.00 iters/s
+
+running (0m41.9s), 017/040 VUs, 364 complete and 0 interrupted iterations
+modelo_aberto   [  53% ] 017/040 VUs  0m31.7s/1m0s  12.00 iters/s
+
+running (0m42.9s), 019/040 VUs, 374 complete and 0 interrupted iterations
+modelo_aberto   [  55% ] 019/040 VUs  0m32.7s/1m0s  12.00 iters/s
+
+running (0m43.9s), 020/040 VUs, 385 complete and 0 interrupted iterations
+modelo_aberto   [  56% ] 020/040 VUs  0m33.7s/1m0s  12.00 iters/s
+
+running (0m44.9s), 024/040 VUs, 393 complete and 0 interrupted iterations
+modelo_aberto   [  58% ] 024/040 VUs  0m34.7s/1m0s  12.00 iters/s
+
+running (0m45.9s), 021/040 VUs, 408 complete and 0 interrupted iterations
+modelo_aberto   [  60% ] 021/040 VUs  0m35.7s/1m0s  12.00 iters/s
+
+running (0m46.9s), 022/040 VUs, 419 complete and 0 interrupted iterations
+modelo_aberto   [  61% ] 022/040 VUs  0m36.7s/1m0s  12.00 iters/s
+
+running (0m47.9s), 021/040 VUs, 432 complete and 0 interrupted iterations
+modelo_aberto   [  63% ] 021/040 VUs  0m37.7s/1m0s  12.00 iters/s
+
+running (0m48.9s), 024/040 VUs, 441 complete and 0 interrupted iterations
+modelo_aberto   [  65% ] 024/040 VUs  0m38.7s/1m0s  12.00 iters/s
+
+running (0m49.9s), 021/040 VUs, 456 complete and 0 interrupted iterations
+modelo_aberto   [  66% ] 021/040 VUs  0m39.7s/1m0s  12.00 iters/s
+
+running (0m50.9s), 015/040 VUs, 474 complete and 0 interrupted iterations
+modelo_aberto   [  68% ] 015/040 VUs  0m40.7s/1m0s  12.00 iters/s
+
+running (0m51.9s), 015/040 VUs, 486 complete and 0 interrupted iterations
+modelo_aberto   [  70% ] 015/040 VUs  0m41.7s/1m0s  12.00 iters/s
+
+running (0m52.9s), 016/040 VUs, 497 complete and 0 interrupted iterations
+modelo_aberto   [  71% ] 016/040 VUs  0m42.7s/1m0s  12.00 iters/s
+
+running (0m53.9s), 015/040 VUs, 510 complete and 0 interrupted iterations
+modelo_aberto   [  73% ] 015/040 VUs  0m43.7s/1m0s  12.00 iters/s
+
+running (0m54.9s), 017/040 VUs, 520 complete and 0 interrupted iterations
+modelo_aberto   [  75% ] 017/040 VUs  0m44.7s/1m0s  12.00 iters/s
+
+running (0m55.9s), 020/040 VUs, 529 complete and 0 interrupted iterations
+modelo_aberto   [  76% ] 020/040 VUs  0m45.7s/1m0s  12.00 iters/s
+
+running (0m56.9s), 020/040 VUs, 541 complete and 0 interrupted iterations
+modelo_aberto   [  78% ] 020/040 VUs  0m46.7s/1m0s  12.00 iters/s
+
+running (0m57.9s), 020/040 VUs, 553 complete and 0 interrupted iterations
+modelo_aberto   [  80% ] 020/040 VUs  0m47.7s/1m0s  12.00 iters/s
+
+running (0m58.9s), 021/040 VUs, 564 complete and 0 interrupted iterations
+modelo_aberto   [  81% ] 021/040 VUs  0m48.7s/1m0s  12.00 iters/s
+
+running (0m59.9s), 020/040 VUs, 577 complete and 0 interrupted iterations
+modelo_aberto   [  83% ] 020/040 VUs  0m49.7s/1m0s  12.00 iters/s
+
+running (1m00.9s), 019/040 VUs, 590 complete and 0 interrupted iterations
+modelo_aberto   [  85% ] 019/040 VUs  0m50.7s/1m0s  12.00 iters/s
+
+running (1m01.9s), 023/040 VUs, 598 complete and 0 interrupted iterations
+modelo_aberto   [  86% ] 023/040 VUs  0m51.7s/1m0s  12.00 iters/s
+
+running (1m02.9s), 018/040 VUs, 615 complete and 0 interrupted iterations
+modelo_aberto   [  88% ] 018/040 VUs  0m52.7s/1m0s  12.00 iters/s
+
+running (1m03.9s), 017/040 VUs, 628 complete and 0 interrupted iterations
+modelo_aberto   [  90% ] 017/040 VUs  0m53.7s/1m0s  12.00 iters/s
+
+running (1m04.9s), 017/040 VUs, 640 complete and 0 interrupted iterations
+modelo_aberto   [  91% ] 017/040 VUs  0m54.7s/1m0s  12.00 iters/s
+
+running (1m05.9s), 017/040 VUs, 652 complete and 0 interrupted iterations
+modelo_aberto   [  93% ] 017/040 VUs  0m55.7s/1m0s  12.00 iters/s
+
+running (1m06.9s), 018/040 VUs, 663 complete and 0 interrupted iterations
+modelo_aberto   [  95% ] 018/040 VUs  0m56.7s/1m0s  12.00 iters/s
+
+running (1m07.9s), 018/040 VUs, 675 complete and 0 interrupted iterations
+modelo_aberto   [  96% ] 018/040 VUs  0m57.7s/1m0s  12.00 iters/s
+
+running (1m08.9s), 022/040 VUs, 683 complete and 0 interrupted iterations
+modelo_aberto   [  98% ] 022/040 VUs  0m58.7s/1m0s  12.00 iters/s
+
+running (1m09.9s), 020/040 VUs, 697 complete and 0 interrupted iterations
+modelo_aberto   [ 100% ] 020/040 VUs  0m59.7s/1m0s  12.00 iters/s
+
+running (1m10.9s), 013/040 VUs, 708 complete and 0 interrupted iterations
+modelo_aberto ↓ [ 100% ] 019/040 VUs  1m0s  12.00 iters/s
+
+running (1m11.9s), 007/040 VUs, 714 complete and 0 interrupted iterations
+modelo_aberto ↓ [ 100% ] 019/040 VUs  1m0s  12.00 iters/s
+
+
+  █ THRESHOLDS 
+
+    dropped_iterations
+    ✓ 'count==0' count=0
+
+    erros_aplicacao{endpoint:auth_login}
+    ✓ 'rate<=0.01' rate=0.00%
+
+    erros_aplicacao{endpoint:auth_me}
+    ✓ 'rate<=0.01' rate=0.00%
+
+    erros_aplicacao{endpoint:auth_register}
+    ✓ 'rate<=0.01' rate=0.00%
+
+    erros_aplicacao{endpoint:cart_add_item}
+    ✓ 'rate<=0.01' rate=0.00%
+
+    erros_aplicacao{endpoint:cart_clear}
+    ✓ 'rate<=0.01' rate=0.00%
+
+    erros_aplicacao{endpoint:cart_get}
+    ✓ 'rate<=0.01' rate=0.00%
+
+    erros_aplicacao{endpoint:categories_list}
+    ✓ 'rate<=0.01' rate=0.00%
+
+    erros_aplicacao{endpoint:orders_create}
+    ✗ 'rate<=0.01' rate=87.40%
+
+    erros_aplicacao{endpoint:orders_get}
+    ✓ 'rate<=0.01' rate=0.00%
+
+    erros_aplicacao{endpoint:orders_list}
+    ✗ 'rate<=0.01' rate=30.53%
+
+    erros_aplicacao{endpoint:products_get}
+    ✓ 'rate<=0.01' rate=0.00%
+
+    erros_aplicacao{endpoint:products_list}
+    ✓ 'rate<=0.01' rate=0.00%
+
+    erros_aplicacao{endpoint:products_stock}
+    ✓ 'rate<=0.01' rate=0.00%
+
+    erros_aplicacao{endpoint:search_products}
+    ✓ 'rate<=0.01' rate=0.00%
+
+    erros_aplicacao{endpoint:users_me}
+    ✓ 'rate<=0.01' rate=0.00%
+
+    erros_script
+    ✓ 'rate==0' rate=0.00%
+
+    falhas_transporte
+    ✓ 'rate<=0.01' rate=0.00%
+
+    http_req_duration{endpoint:auth_login}
+    ✓ 'avg<=400' avg=19.12ms
+
+    http_req_duration{endpoint:auth_me}
+    ✓ 'avg<=400' avg=1ms
+
+    http_req_duration{endpoint:auth_register}
+    ✓ 'avg<=400' avg=19.58ms
+
+    http_req_duration{endpoint:cart_add_item}
+    ✓ 'avg<=400' avg=1.58ms
+
+    http_req_duration{endpoint:cart_clear}
+    ✓ 'avg<=400' avg=859.25µs
+
+    http_req_duration{endpoint:cart_get}
+    ✓ 'avg<=400' avg=801.5µs
+
+    http_req_duration{endpoint:categories_list}
+    ✓ 'avg<=400' avg=980.39µs
+
+    http_req_duration{endpoint:orders_create}
+    ✓ 'avg<=400' avg=51.96ms
+
+    http_req_duration{endpoint:orders_get}
+    ✓ 'avg<=400' avg=1.16ms
+
+    http_req_duration{endpoint:orders_list}
+    ✓ 'avg<=400' avg=52.45ms
+
+    http_req_duration{endpoint:products_get}
+    ✓ 'avg<=400' avg=1.18ms
+
+    http_req_duration{endpoint:products_list}
+    ✗ 'avg<=400' avg=687.81ms
+
+    http_req_duration{endpoint:products_stock}
+    ✓ 'avg<=400' avg=1.07ms
+
+    http_req_duration{endpoint:search_products}
+    ✗ 'avg<=400' avg=1.56s
+
+    http_req_duration{endpoint:users_me}
+    ✓ 'avg<=400' avg=932.09µs
+
+
+  █ TOTAL RESULTS 
+
+    checks_total.......: 16814  231.595158/s
+    checks_succeeded...: 98.16% 16505 out of 16814
+    checks_failed......: 1.83%  309 out of 16814
+
+    ✓ setup_status: status 200
+    ✓ setup_status: corpo é JSON
+    ✓ setup_status: API reporta status ok
+    ✓ setup_auth_login: status 200
+    ✓ setup_auth_login: corpo é JSON
+    ✓ setup_auth_login: retorna token JWT
+    ✓ setup_auth_login: retorna o usuário autenticado
+    ✓ setup_auth_me: status 200
+    ✓ setup_auth_me: corpo é JSON
+    ✓ setup_auth_me: token identifica o usuário correto
+    ✓ setup_categories_list: status 200
+    ✓ setup_categories_list: corpo é JSON
+    ✓ setup_categories_list: retorna categorias
+    ✓ setup_categories_list: categorias têm id e nome
+    ✓ setup_auth_register: status 201
+    ✓ setup_auth_register: corpo é JSON
+    ✓ setup_auth_register: retorna o id do usuário
+    ✓ setup_auth_register: e-mail confere com o enviado
+    ✓ setup_auth_register: não expõe a senha
+    ✓ categories_list: status 200
+    ✓ categories_list: corpo é JSON
+    ✓ categories_list: retorna categorias
+    ✓ categories_list: categorias têm id e nome
+    ✓ products_list: status 200
+    ✓ products_list: corpo é JSON
+    ✓ products_list: retorna página de produtos
+    ✓ products_list: respeita page e limit
+    ✓ products_list: itens são da categoria filtrada
+    ✓ products_list: itens respeitam a faixa de preço
+    ✓ products_get: status 200
+    ✓ products_get: corpo é JSON
+    ✓ products_get: retorna o produto solicitado
+    ✓ products_get: preço e estoque válidos
+    ✓ search_products: status 200
+    ✓ search_products: corpo é JSON
+    ✓ search_products: retorna página de resultados
+    ✓ search_products: resultados contêm o termo buscado
+    ✓ search_products: total condiz com a massa de dados
+    ✓ cart_add_item: status 201
+    ✓ cart_add_item: corpo é JSON
+    ✓ cart_add_item: carrinho contém o produto adicionado
+    ✓ cart_get: status 200
+    ✓ cart_get: corpo é JSON
+    ✓ cart_get: carrinho do usuário contém o item adicionado
+    ✓ cart_clear: status 204
+    ✓ products_stock: status 200
+    ✓ products_stock: corpo é JSON
+    ✓ products_stock: estoque do produto solicitado
+    ✓ auth_register: status 201
+    ✓ auth_register: corpo é JSON
+    ✓ auth_register: retorna o id do usuário
+    ✓ auth_register: e-mail confere com o enviado
+    ✓ auth_register: não expõe a senha
+    ✓ auth_login: status 200
+    ✓ auth_login: corpo é JSON
+    ✓ auth_login: retorna token JWT
+    ✓ auth_login: retorna o usuário autenticado
+    ✗ orders_create: status 201
+      ↳  12% — ✓ 33 / ✗ 229
+    ✓ auth_me: status 200
+    ✓ auth_me: corpo é JSON
+    ✓ auth_me: token identifica o usuário correto
+    ✓ users_me: status 200
+    ✓ users_me: corpo é JSON
+    ✓ users_me: perfil pertence ao usuário do token
+    ✗ orders_list: status 200
+      ↳  69% — ✓ 182 / ✗ 80
+    ✓ orders_list: corpo é JSON
+    ✓ orders_list: pedidos pertencem ao usuário
+    ✓ orders_list: histórico contém o pedido recém-criado
+    ✓ orders_create: corpo é JSON
+    ✓ orders_create: retorna o id do pedido
+    ✓ orders_create: pedido pertence ao usuário
+    ✓ orders_create: pedido contém o produto do carrinho
+    ✓ orders_create: status inicial PENDING
+    ✓ orders_create: total confere com os itens
+    ✓ orders_get: status 200
+    ✓ orders_get: corpo é JSON
+    ✓ orders_get: retorna o pedido solicitado
+
+    CUSTOM
+    duracao_jornada..................: count=721  avg=1.58s       min=35.7ms   med=2.1s     p(90)=2.8s     p(95)=2.8s     p(99)=2.8s      max=2.81s  
+    erros_aplicacao..................: 6.71%  309 out of 4605
+      { endpoint:auth_login }........: 0.00%  0 out of 96
+      { endpoint:auth_me }...........: 0.00%  0 out of 96
+      { endpoint:auth_register }.....: 0.00%  0 out of 96
+      { endpoint:cart_add_item }.....: 0.00%  0 out of 338
+      { endpoint:cart_clear }........: 0.00%  0 out of 305
+      { endpoint:cart_get }..........: 0.00%  0 out of 338
+      { endpoint:categories_list }...: 0.00%  0 out of 287
+      { endpoint:orders_create }.....: 87.40% 229 out of 262
+      { endpoint:orders_get }........: 0.00%  0 out of 33
+      { endpoint:orders_list }.......: 30.53% 80 out of 262
+      { endpoint:products_get }......: 0.00%  0 out of 549
+      { endpoint:products_list }.....: 0.00%  0 out of 363
+      { endpoint:products_stock }....: 0.00%  0 out of 531
+      { endpoint:search_products }...: 0.00%  0 out of 549
+      { endpoint:users_me }..........: 0.00%  0 out of 96
+    erros_script.....................: 0.00%  0 out of 4605
+    falhas_transporte................: 0.00%  0 out of 4605
+    itens_adicionados_carrinho.......: 338    4.655594/s
+    pedidos_criados..................: 33     0.45454/s
+    reuso_token_jwt..................: 1730   23.82893/s
+    usuarios_cadastrados.............: 96     1.322299/s
+    valor_pedido.....................: count=33   avg=2622.361818 min=49.9     med=2183.41  p(90)=5170.324 p(95)=5290.1   p(99)=5453.2948 max=5477.25
+
+    HTTP
+    http_req_duration................: count=4605 avg=249.96ms    min=187.96µs med=1.28ms   p(90)=802.31ms p(95)=2s       p(99)=2s        max=2.5s   
+      { endpoint:auth_login }........: count=96   avg=19.12ms     min=17.03ms  med=18.23ms  p(90)=22ms     p(95)=24.73ms  p(99)=27.35ms   max=28.31ms
+      { endpoint:auth_me }...........: count=96   avg=1ms         min=508.95µs med=852.72µs p(90)=1.56ms   p(95)=2.25ms   p(99)=2.93ms    max=3.2ms  
+      { endpoint:auth_register }.....: count=96   avg=19.58ms     min=17.42ms  med=19.11ms  p(90)=22.15ms  p(95)=23.12ms  p(99)=29.01ms   max=29.97ms
+      { endpoint:cart_add_item }.....: count=338  avg=1.58ms      min=540.22µs med=986.23µs p(90)=1.52ms   p(95)=1.9ms    p(99)=19.42ms   max=26.86ms
+      { endpoint:cart_clear }........: count=305  avg=859.25µs    min=221.41µs med=735.65µs p(90)=1.15ms   p(95)=1.45ms   p(99)=3.15ms    max=9.85ms 
+      { endpoint:cart_get }..........: count=338  avg=801.5µs     min=295.89µs med=639.58µs p(90)=1.02ms   p(95)=1.2ms    p(99)=3.36ms    max=19.98ms
+      { endpoint:categories_list }...: count=287  avg=980.39µs    min=474.1µs  med=864.55µs p(90)=1.26ms   p(95)=1.52ms   p(99)=3.87ms    max=7.42ms 
+      { endpoint:orders_create }.....: count=262  avg=51.96ms     min=50.02ms  med=51.32ms  p(90)=52.24ms  p(95)=53.31ms  p(99)=68.46ms   max=71.03ms
+      { endpoint:orders_get }........: count=33   avg=1.16ms      min=443.28µs med=915.95µs p(90)=2.52ms   p(95)=2.78ms   p(99)=3.16ms    max=3.24ms 
+      { endpoint:orders_list }.......: count=262  avg=52.45ms     min=50ms     med=51.27ms  p(90)=53.19ms  p(95)=62.36ms  p(99)=67.88ms   max=81.55ms
+      { endpoint:products_get }......: count=549  avg=1.18ms      min=216.27µs med=618.76µs p(90)=1.17ms   p(95)=2.3ms    p(99)=18.16ms   max=25.38ms
+      { endpoint:products_list }.....: count=363  avg=687.81ms    min=52.12ms  med=801.26ms p(90)=802.29ms p(95)=802.67ms p(99)=805.12ms  max=2.5s   
+      { endpoint:products_stock }....: count=531  avg=1.07ms      min=187.96µs med=547.73µs p(90)=1.18ms   p(95)=1.78ms   p(99)=17.81ms   max=26.12ms
+      { endpoint:search_products }...: count=549  avg=1.56s       min=50.4ms   med=2s       p(90)=2s       p(95)=2s       p(99)=2.01s     max=2.02s  
+      { endpoint:users_me }..........: count=96   avg=932.09µs    min=291.86µs med=621.1µs  p(90)=1.58ms   p(95)=2.6ms    p(99)=4.84ms    max=9.28ms 
+      { expected_response:true }.....: count=4296 avg=264.18ms    min=187.96µs med=1.08ms   p(90)=805.17ms p(95)=2s       p(99)=2s        max=2.5s   
+    http_req_failed..................: 6.71%  309 out of 4605
+    http_reqs........................: 4605   63.42903/s
+
+    EXECUTION
+    dropped_iterations...............: 0      0/s
+    iteration_duration...............: count=721  avg=1.58s       min=37.03ms  med=2.11s    p(90)=2.8s     p(95)=2.8s     p(99)=2.81s     max=2.82s  
+    iterations.......................: 721    9.931016/s
+    vus..............................: 7      min=0           max=28
+    vus_max..........................: 40     min=40          max=40
+
+    NETWORK
+    data_received....................: 4.0 MB 55 kB/s
+    data_sent........................: 1.0 MB 14 kB/s
+
+
+
+
+running (1m12.6s), 000/040 VUs, 721 complete and 0 interrupted iterations
+modelo_aberto ✓ [ 100% ] 000/040 VUs  1m0s  12.00 iters/s
+time="2026-12-14T00:28:51Z" level=error msg="thresholds on metrics 'erros_aplicacao{endpoint:orders_create}, erros_aplicacao{endpoint:orders_list}, http_req_duration{endpoint:products_list}, http_req_duration{endpoint:search_products}' have been crossed"

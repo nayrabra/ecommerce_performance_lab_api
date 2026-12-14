@@ -1,0 +1,8 @@
+# Validação do Docker Compose neste ambiente
+data=2026-12-13T20:56:03-0300
+docker=29.10.1
+compose=5.8.1
+observacao=registry-1.docker.io bloqueado neste ambiente; imagens grafana/k6:1.8.3 e ecommerce-performance-lab-api:local foram substituídas por imagens locais equivalentes (docker import) com o mesmo k6 v1.8.3 e o mesmo Node 22 + código da API
+
+imagem=grafana/k6:1.8.3 id=eff78e4d4bfa tamanho=114MB
+imagem=ecommerce-performance-lab-api:local id=ad8bb9f38cba tamanho=196MB

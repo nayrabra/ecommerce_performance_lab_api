@@ -1,0 +1,2 @@
+time="2026-12-13T21:02:12-03:00" level=info msg="[setup] runId=mxmid2br7h4 alvo=http://localhost:3000 compradores=200 categorias=50"
+time="2026-12-13T21:02:23-03:00" level=warning msg="{\"categoria\":\"aplicacao\",\"endpoint\":\"orders_create\",\"rota\":\"POST /orders\",\"status\":503,\"error_code\":1503,\"duracao_ms\":52,\"corpo\":\"{\\\"error\\\":\\\"Falha temporária ao processar a solicitação\\\"}\",\"cenario\":\"modelo_aberto\",\"vu\":12,\"iteracao\":0,\"ocorrencia_neste_vu\":1}"

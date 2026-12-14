@@ -1,0 +1,19 @@
+[
+  { "termo": "notebook", "paginasMax": 20, "esperaResultados": true },
+  { "termo": "monitor", "paginasMax": 20, "esperaResultados": true },
+  { "termo": "smartphone", "paginasMax": 20, "esperaResultados": true },
+  { "termo": "headphone", "paginasMax": 20, "esperaResultados": true },
+  { "termo": "keyboard", "paginasMax": 20, "esperaResultados": true },
+  { "termo": "camera", "paginasMax": 20, "esperaResultados": true },
+  { "termo": "javascript", "paginasMax": 20, "esperaResultados": true },
+  { "termo": "cadeira", "paginasMax": 20, "esperaResultados": true },
+  { "termo": "smart tv", "paginasMax": 20, "esperaResultados": true },
+  { "termo": "running", "paginasMax": 20, "esperaResultados": true },
+  { "termo": "notebook", "categoria": "Electronics", "paginasMax": 10, "esperaResultados": true },
+  { "termo": "smartphone", "categoria": "Computers", "precoMin": 500, "precoMax": 3000, "paginasMax": 4, "esperaResultados": true },
+  { "termo": "gaming", "categoria": "Gaming", "precoMax": 2000, "paginasMax": 4, "esperaResultados": true },
+  { "termo": "camera", "categoria": "Audio", "precoMin": 1000, "paginasMax": 7, "esperaResultados": true },
+  { "termo": "monitor", "precoMax": 1500, "paginasMax": 14, "esperaResultados": true },
+  { "termo": "tv", "precoMin": 2000, "paginasMax": 20, "esperaResultados": true },
+  { "termo": "playstation", "paginasMax": 1, "esperaResultados": false }
+]
